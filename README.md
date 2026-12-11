@@ -165,7 +165,7 @@ cd web_application\itrl_project; .venv\Scripts\python manage.py test itrl_wapp
 cd web_application\itrl_frontend; npm test
 ```
 
-Current results: 29 Django tests and 28 frontend tests pass. `eval_codegen.py`: blind Kannada sentences 94% exact (96% same code apart from variable names),
+Current results: 30 Django tests and 28 frontend tests pass. `eval_codegen.py`: blind Kannada sentences 94% exact (96% same code apart from variable names),
 dev Kannada 90.8%, practice-question lines 100%.
 
 # Conclusion

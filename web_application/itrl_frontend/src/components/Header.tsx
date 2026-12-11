@@ -3,6 +3,7 @@ import { Box, Flex, HStack, Image, Text } from "@chakra-ui/react";
 import { Link as RouterLink } from "react-router-dom";
 import headerlogo from "../assets/RVCE NEW-HEADER.jpeg";
 import NavBar from "./NavBar";
+import { TranslateToggle } from "./TranslateToEnglish";
 
 export const Brand = ({ size = "xl" }: { size?: string }) => (
   <Text as="span" fontSize={size} fontWeight="800" whiteSpace="nowrap" data-no-translate data-testid="brand">
@@ -19,7 +20,13 @@ const Header = () => {
           <Image src={headerlogo} alt="RV College of Engineering" h="38px" objectFit="contain" display={{ base: "none", sm: "block" }} />
           <Brand />
         </HStack>
-        <NavBar />
+        {/* the English toggle sits outside the scrollable menu so it is always visible */}
+        <Box order={{ base: 2, lg: 3 }} ml="auto" flexShrink={0}>
+          <TranslateToggle />
+        </Box>
+        <Box order={{ base: 3, lg: 2 }} flex={{ base: "0 0 100%", lg: "1 1 0" }} minW={0} display="flex">
+          <NavBar />
+        </Box>
       </Flex>
     </Box>
   );

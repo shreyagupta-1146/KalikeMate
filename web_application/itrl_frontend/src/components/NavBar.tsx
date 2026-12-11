@@ -2,7 +2,6 @@
 // reach Learn / Practice / Quiz / Help from anywhere.
 import { Box, Button, Flex, HStack, Text } from "@chakra-ui/react";
 import { NavLink as RouterNavLink, useLocation } from "react-router-dom";
-import { TranslateToggle } from "./TranslateToEnglish";
 
 export const NAV_ITEMS = [
   { to: "/", label: "ಮುಖಪುಟ", icon: "🏠", match: (p: string) => p === "/" },
@@ -36,9 +35,6 @@ const NavBar = () => {
           );
         })}
       </HStack>
-      <Box ml={2} flexShrink={0}>
-        <TranslateToggle />
-      </Box>
     </Flex>
   );
 };

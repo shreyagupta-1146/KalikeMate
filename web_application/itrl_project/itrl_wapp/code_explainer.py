@@ -69,10 +69,15 @@ def _explain_stmt(node: ast.AST, raw_line: str) -> str:
         target = _unparse_safe(node.target)
         if isinstance(node.iter, ast.Call) and _unparse_safe(node.iter.func) == "range":
             r_args = [_unparse_safe(a) for a in node.iter.args]
+            # range's end is NOT included: range(3) is 0, 1, 2
+            def _last(end: str) -> str:
+                return str(int(end) - 1) if re.fullmatch(r"-?\d+", end) else f"{end} - 1"
             if len(r_args) == 1:
-                return f"ಲೂಪ್: '{target}' ಅನ್ನು 0 ದಿಂದ {r_args[0]} ರವರೆಗೆ ({r_args[0]} ಬಾರಿ) ಪುನರಾವರ್ತಿಸುತ್ತದೆ."
-            if len(r_args) >= 2:
-                return f"ಲೂಪ್: '{target}' ಅನ್ನು {r_args[0]} ದಿಂದ {r_args[1]} ರವರೆಗೆ ಪುನರಾವರ್ತಿಸುತ್ತದೆ."
+                return f"ಲೂಪ್: '{target}' ಅನ್ನು 0 ದಿಂದ {_last(r_args[0])} ರವರೆಗೆ ({r_args[0]} ಬಾರಿ) ಪುನರಾವರ್ತಿಸುತ್ತದೆ."
+            if len(r_args) == 2:
+                return f"ಲೂಪ್: '{target}' ಅನ್ನು {r_args[0]} ದಿಂದ {_last(r_args[1])} ರವರೆಗೆ ಪುನರಾವರ್ತಿಸುತ್ತದೆ ({r_args[1]} ಸೇರುವುದಿಲ್ಲ)."
+            if len(r_args) >= 3:
+                return f"ಲೂಪ್: '{target}' ಅನ್ನು {r_args[0]} ದಿಂದ ಶುರುಮಾಡಿ ಪ್ರತಿ ಬಾರಿ {r_args[2]} ಬದಲಿಸುತ್ತಾ, {r_args[1]} ತಲುಪುವ ಮೊದಲು ನಿಲ್ಲುತ್ತದೆ."
         it = _unparse_safe(node.iter)
         return f"ಲೂಪ್: '{it}' ನಲ್ಲಿರುವ ಪ್ರತಿಯೊಂದು ಅಂಶಕ್ಕೆ '{target}' ಮೂಲಕ ಪುನರಾವರ್ತನೆ ನಡೆಸುತ್ತದೆ."
 

@@ -204,6 +204,13 @@ class SafetyGuardTests(SimpleTestCase):
         for english, ctx, expected in cases:
             self.assertEqual(codegen.generate_code(english, ctx, use_model=False)["code"], expected, english)
 
+    def test_range_explanation_does_not_include_the_end(self):
+        """range(3) is 0, 1, 2: the explanation used to say '0 to 3'."""
+        from .code_explainer import explain_code_line_by_line
+        first = lambda code: explain_code_line_by_line(code)["lines"][0]["kannada_explanation"]
+        self.assertIn("0 ದಿಂದ 2 ರವರೆಗೆ", first("for i in range(3):\n    pass"))
+        self.assertIn("1 ದಿಂದ 5 ರವರೆಗೆ", first("for i in range(1, 6):\n    pass"))
+
     def test_or_equal_comparisons_make_valid_python(self):
         """'more than or equal to' used to give 'if marks > = 35:' (a SyntaxError)."""
         import ast

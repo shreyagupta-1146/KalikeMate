@@ -183,8 +183,10 @@ export function TranslateToggle() {
         size="sm"
         onClick={toggle}
         isLoading={busy}
-        colorScheme={english ? "orange" : "whiteAlpha"}
-        variant="solid"
+        // the header is white: whiteAlpha (made for the old blue bar) was white-on-white and invisible
+        colorScheme={english ? "orange" : "teal"}
+        variant={english ? "solid" : "outline"}
+        leftIcon={<span aria-hidden>🌐</span>}
         data-no-translate
         data-testid="translate-toggle"
       >

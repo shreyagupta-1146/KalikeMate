@@ -357,11 +357,11 @@ const Editor: React.FC<EditorProps> = ({ initialCode = DEFAULT_CODE }) => {
     setHasError(false);
     setShowOutput(true);
     setOutput("");
+    let capturedOut = "";
+    let capturedErr = "";
 
     try {
       const pyodide = await getPyodide();
-      let capturedOut = "";
-      let capturedErr = "";
 
       pyodide.setStdout({
         batched: (text: string) => {
@@ -433,7 +433,10 @@ await __ns__["__user_main__"]()
       setHasError(true);
       const rawMsg = err?.message ? String(err.message) : String(err);
       const mainPyIndex = rawMsg.indexOf('File "main.py"');
-      setOutput(mainPyIndex !== -1 ? rawMsg.slice(mainPyIndex) : rawMsg);
+      const errText = mainPyIndex !== -1 ? rawMsg.slice(mainPyIndex) : rawMsg;
+      // keep what the program printed before it crashed (it used to be replaced by the error)
+      const before = capturedOut.trimEnd();
+      setOutput(before ? `${before}\n${errText}` : errText);
     } finally {
       setIsRunning(false);
     }
