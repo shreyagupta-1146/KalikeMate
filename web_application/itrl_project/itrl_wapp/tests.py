@@ -198,6 +198,8 @@ class SafetyGuardTests(SimpleTestCase):
             ("Call the greet function", "def greet():", "greet()"),
             ("Create an empty dictionary called counts", "", "counts = {}"),
             ("Define a function area with length and width parameters", "", "def area(length, width):"),
+            ("Define a function called is_even with a n parameter", "", "def is_even(n):"),  # was def is_even(a, n)
+            ("For each row from 1 to 4", "", "for row in range(1, 5):"),
         ]
         for english, ctx, expected in cases:
             self.assertEqual(codegen.generate_code(english, ctx, use_model=False)["code"], expected, english)

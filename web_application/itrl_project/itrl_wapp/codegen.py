@@ -627,6 +627,7 @@ def _rule_control(s: str, known: set[str]) -> str | None:
     m = re.match(rf"^(?:define|create|make|write)\s+(?:a\s+)?function\s+(?:called\s+|named\s+)?({IDENT})(?:\s+(?:with|that takes|taking)\s+(?:the\s+)?(?:parameters?|arguments?|inputs?)?\s*(.+))?$", s.strip(), flags=re.I)
     if m:
         plist = re.sub(r"\s+(?:parameters?|arguments?|inputs?)$", "", (m.group(2) or "").strip(), flags=re.I)
+        plist = re.sub(r"^(?:an?|the)\s+(?=\S+$)", "", plist, flags=re.I)  # "with a n parameter" -> n
         params = ", ".join(_clean_ident(p) for p in _operand_list(plist))
         return f"def {m.group(1).lower()}({params}):"
     m = re.fullmatch(rf"(?:swap|exchange|interchange)\s+(?:the\s+values\s+of\s+)?({IDENT})\s+and\s+({IDENT})", s.strip(), flags=re.I)
@@ -689,6 +690,10 @@ def _rule_control(s: str, known: set[str]) -> str | None:
     if m:
         b = m.group(2)
         return f"for i in range({m.group(1)}, {str(int(b) + 1) if _is_number(b) else b + ' + 1'}):"
+    m = re.match(rf"^(?:for\s+)?(?:each|every)\s+({IDENT})\s+from\s+(\d+|{IDENT})\s+(?:to|till|until)\s+(\d+|{IDENT})$", low)
+    if m:
+        b = m.group(3)
+        return f"for {m.group(1)} in range({m.group(2)}, {str(int(b) + 1) if _is_number(b) else b + ' + 1'}):"
     m = re.match(rf"^(?:loop|for)\s+({IDENT})\s+(\d+|{IDENT})\s+(?:to|till)\s+(\d+|{IDENT})$", low)
     if m and m.group(1) not in ("from", "range"):
         a, b = m.group(2), m.group(3)

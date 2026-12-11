@@ -48,7 +48,7 @@ describe("tutorial content", () => {
       const lines = new Set(b.code.split("\n").map((l) => l.replace(/\s+#.*$/, "").trim()));
       for (const s of b.algo) for (const l of s.code.split("\n")) expect(lines.has(l.trim()), `${b.exId}: ${l}`).toBe(true);
     }
-    expect(withSteps).toBeGreaterThanOrEqual(60);
+    expect(withSteps).toBeGreaterThanOrEqual(110);
   });
   it("ignores unknown example ids", () => {
     expect(findExample("nope.nope.1")).toBeNull();

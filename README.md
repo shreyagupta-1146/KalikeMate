@@ -150,7 +150,7 @@ so its BLEU score is a training-set score, not a test score.
 * **Kanglish keyboard**: type Kannada in English letters (`namaskaara` → ನಮಸ್ಕಾರ, `{a}` stays English) with a live preview.
 * **Tutorial** at `/learn/<chapter>/<page>` (old `/learn/<lesson>` links redirect). The content lives in `itrl_frontend/tools/course/*.py`;
   `tools/make_course.py` builds `src/data/course.json` and refuses to write it unless every example runs, every mistake fails with its real error,
-  every exercise works with its answer, and every Kannada algorithm step (206 of them, `tools/course/algo_steps.py` plus the inline ones)
+  every exercise works with its answer, and every Kannada algorithm step (289 of them, covering 117 of the 136 examples; `tools/course/algo_steps.py` plus the inline ones)
   turns into its code line through the app's own pipeline. `tools/make_pdfs.py` prints the PDF chapters from `/print/<chapter>` (needs the dev server and Edge).
 * **50-question quizzes** for 7 topics (`/Quiz1` … `/Quiz7`). Each attempt shows 10 questions, the same 10 until you press **Shuffle**.
   The code-output answers were computed by running the code (`tools/make_quiz_bank.py`).

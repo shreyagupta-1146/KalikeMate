@@ -305,7 +305,12 @@
        "title": "ಒಂದು ಸಾಲನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಲು",
        "code": "print(\"ಈ ಸಾಲು ಓಡುತ್ತದೆ\")\n# print(\"ಈ ಸಾಲು ಓಡುವುದಿಲ್ಲ\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "\"ಈ ಸಾಲು ಓಡುತ್ತದೆ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಈ ಸಾಲು ಓಡುತ್ತದೆ\")"
+        }
+       ],
        "exId": "intro.comments.2",
        "output": "ಈ ಸಾಲು ಓಡುತ್ತದೆ"
       },
@@ -485,7 +490,12 @@
        "title": "ಕನ್ನಡ ಪಠ್ಯ ಮತ್ತು ಒಂದೇ ಉದ್ಧರಣ ಚಿಹ್ನೆ",
        "code": "print('ನಮಸ್ಕಾರ')\nprint(\"ನನ್ನ ಹೆಸರು ರಾಮ್\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "\"ನನ್ನ ಹೆಸರು ರಾಮ್\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ನನ್ನ ಹೆಸರು ರಾಮ್\")"
+        }
+       ],
        "exId": "print.basics.2",
        "output": "ನಮಸ್ಕಾರ\nನನ್ನ ಹೆಸರು ರಾಮ್"
       },
@@ -636,7 +646,12 @@
        "title": "end ಬಳಕೆ",
        "code": "print(\"ಒಂದು\", end=\" \")\nprint(\"ಎರಡು\", end=\" \")\nprint(\"ಮೂರು\")\nprint(\"ಮುಗಿಯಿತು\", end=\"!\\n\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "\"ಮೂರು\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಮೂರು\")"
+        }
+       ],
        "exId": "print.many-values.3",
        "output": "ಒಂದು ಎರಡು ಮೂರು\nಮುಗಿಯಿತು!"
       },
@@ -784,14 +799,27 @@
       {
        "type": "example",
        "title": "ಆರಂಭಿಕರ ಸಾಮಾನ್ಯ ಗೊಂದಲ: 4 + 6 = 46 ?",
-       "code": "a = input(\"a: \")\nb = input(\"b: \")\nprint(a + b)",
+       "code": "a = input(\"Enter a: \")\nb = input(\"Enter b: \")\nprint(a + b)",
        "inputs": [
         "4",
         "6"
        ],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಬಳಕೆದಾರರು ನೀಡುವ ಪಠ್ಯವನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = input(\"Enter a: \")"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಗೆ ಬಳಕೆದಾರರು ನೀಡುವ ಪಠ್ಯವನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = input(\"Enter b: \")"
+        },
+        {
+         "kn": "a + b ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(a + b)"
+        }
+       ],
        "exId": "print.input.2",
-       "output": "a: 4\nb: 6\n46"
+       "output": "Enter a: 4\nEnter b: 6\n46"
       },
       {
        "type": "h",
@@ -883,7 +911,20 @@
        "title": "ವೇರಿಯಬಲ್ ಮತ್ತು ಲೆಕ್ಕ ಒಳಗೆ",
        "code": "item = \"ಪುಸ್ತಕ\"\nprice = 40\nqty = 3\nprint(f\"{qty} {item} = {price * qty} ರೂಪಾಯಿ\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ item ಗೆ \"ಪುಸ್ತಕ\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "item = \"ಪುಸ್ತಕ\""
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ price ಗೆ ಸಂಖ್ಯೆ 40 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "price = 40"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ qty ಗೆ ಸಂಖ್ಯೆ 3 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "qty = 3"
+        }
+       ],
        "exId": "print.fstrings.1",
        "output": "3 ಪುಸ್ತಕ = 120 ರೂಪಾಯಿ"
       },
@@ -900,7 +941,24 @@
        "title": "ಸರಾಸರಿಯನ್ನು ಎರಡು ದಶಮಾಂಶಕ್ಕೆ",
        "code": "total = 245\ncount = 3\naverage = total / count\nprint(average)\nprint(f\"ಸರಾಸರಿ: {average:.2f}\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ total ಗೆ ಸಂಖ್ಯೆ 245 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "total = 245"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ count ಗೆ ಸಂಖ್ಯೆ 3 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "count = 3"
+        },
+        {
+         "kn": "total ಅನ್ನು count ನಿಂದ ಭಾಗಿಸಿ average ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ",
+         "code": "average = total / count"
+        },
+        {
+         "kn": "average ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(average)"
+        }
+       ],
        "exId": "print.fstrings.2",
        "output": "81.66666666666667\nಸರಾಸರಿ: 81.67"
       },
@@ -909,7 +967,16 @@
        "title": "ಶೇಕಡಾ",
        "code": "marks = 432\nout_of = 500\nprint(f\"ಶೇಕಡಾ: {marks / out_of * 100:.1f}%\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ marks ಗೆ ಸಂಖ್ಯೆ 432 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "marks = 432"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ out_of ಗೆ ಸಂಖ್ಯೆ 500 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "out_of = 500"
+        }
+       ],
        "exId": "print.fstrings.3",
        "output": "ಶೇಕಡಾ: 86.4%"
       },
@@ -1037,7 +1104,12 @@
        "title": "ಮೌಲ್ಯಗಳ ಪ್ರಕಾರ ನೋಡಿ",
        "code": "print(type(15))\nprint(type(3.14))\nprint(type(\"ಕನ್ನಡ\"))\nprint(type(True))\nprint(type([1, 2, 3]))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "15 ರ ಡೇಟಾ ಪ್ರಕಾರವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(type(15))"
+        }
+       ],
        "exId": "datatypes.intro.1",
        "output": "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>\n<class 'list'>"
       },
@@ -1090,7 +1162,20 @@
        "title": "int ಮತ್ತು float",
        "code": "students = 42\nheight = 1.65\nprint(students, type(students))\nprint(height, type(height))\nprint(students + height)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ students ಗೆ ಸಂಖ್ಯೆ 42 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "students = 42"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ height ಗೆ ಸಂಖ್ಯೆ 1.65 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "height = 1.65"
+        },
+        {
+         "kn": "students + height ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(students + height)"
+        }
+       ],
        "exId": "datatypes.numbers.1",
        "output": "42 <class 'int'>\n1.65 <class 'float'>\n43.65"
       },
@@ -1134,7 +1219,12 @@
        "title": "0.1 + 0.2",
        "code": "print(0.1 + 0.2)\nprint(round(0.1 + 0.2, 2))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "0.1 + 0.2 ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(0.1 + 0.2)"
+        }
+       ],
        "exId": "datatypes.numbers.4",
        "output": "0.30000000000000004\n0.3"
       },
@@ -1191,7 +1281,12 @@
        "title": "ಕನ್ನಡ ಪದದ ಉದ್ದ",
        "code": "print(len(\"ಕನ್ನಡ\"))\nprint(list(\"ಕನ್ನಡ\"))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "\"ಕನ್ನಡ\" ದ ಉದ್ದವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(len(\"ಕನ್ನಡ\"))"
+        }
+       ],
        "exId": "datatypes.strings.2",
        "output": "5\n['ಕ', 'ನ', '್', 'ನ', 'ಡ']"
       },
@@ -1278,7 +1373,12 @@
        "title": "ಪಠ್ಯ → ಸಂಖ್ಯೆ",
        "code": "a = \"25\"\nprint(int(a) + 5)\nprint(float(\"3.5\") * 2)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ a ಗೆ \"25\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = \"25\""
+        }
+       ],
        "exId": "datatypes.casting.1",
        "output": "30\n7.0"
       },
@@ -1402,7 +1502,28 @@
        "title": "ಬೇರೆ ಬೇರೆ ಪ್ರಕಾರದ ವೇರಿಯಬಲ್‌ಗಳು",
        "code": "name = \"ಅನು\"\nage = 14\nheight = 1.52\nis_student = True\nprint(name, age, height, is_student)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ name ಗೆ \"ಅನು\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "name = \"ಅನು\""
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ age ಗೆ ಸಂಖ್ಯೆ 14 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "age = 14"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ height ಗೆ ಸಂಖ್ಯೆ 1.52 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "height = 1.52"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ is_student ಗೆ True ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "is_student = True"
+        },
+        {
+         "kn": "name, age, height ಮತ್ತು is_student ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(name, age, height, is_student)"
+        }
+       ],
        "exId": "variables.create.2",
        "output": "ಅನು 14 1.52 True"
       },
@@ -1472,7 +1593,16 @@
        "title": "ಸರಿಯಾದ ಹೆಸರುಗಳು",
        "code": "student_name = \"ರವಿ\"\nmarks2 = 88\n_count = 3\nprint(student_name, marks2, _count)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ student_name ಗೆ \"ರವಿ\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "student_name = \"ರವಿ\""
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ marks2 ಗೆ ಸಂಖ್ಯೆ 88 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "marks2 = 88"
+        }
+       ],
        "exId": "variables.names.1",
        "output": "ರವಿ 88 3"
       },
@@ -1539,7 +1669,12 @@
        "title": "ಪಟ್ಟಿಯನ್ನು ಬಿಡಿಸುವುದು (unpacking)",
        "code": "marks = [78, 85, 92]\nkannada, maths, science = marks\nprint(maths)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ maths ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(maths)"
+        }
+       ],
        "exId": "variables.multiple.3",
        "output": "85"
       },
@@ -1900,7 +2035,16 @@
        "title": "ಕೊನೆಯ ಅಂಕಿ ಮತ್ತು ಉಳಿದ ಭಾಗ",
        "code": "n = 4825\nprint(n % 10)\nprint(n // 10)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ n ಗೆ ಸಂಖ್ಯೆ 4825 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "n = 4825"
+        },
+        {
+         "kn": "n ಅನ್ನು 10 ರಿಂದ ಭಾಗಿಸಿದಾಗ ಬರುವ ಶೇಷವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(n % 10)"
+        }
+       ],
        "exId": "operators.arithmetic.3",
        "output": "5\n482"
       },
@@ -2232,7 +2376,12 @@
        "title": "ಆವರಣದಿಂದ ಉತ್ತರ ಬದಲಾಗುತ್ತದೆ",
        "code": "print(2 + 3 * 4)\nprint((2 + 3) * 4)\nprint(2 ** 3 ** 2)\nprint(-2 ** 2)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "2 + 3 * 4 ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(2 + 3 * 4)"
+        }
+       ],
        "exId": "operators.precedence.1",
        "output": "14\n20\n512\n-4"
       },
@@ -2750,7 +2899,16 @@
        "title": "ಒಂದು ಸಾಲಿನ if ... else",
        "code": "n = 7\nkind = \"ಸಮ\" if n % 2 == 0 else \"ಬೆಸ\"\nprint(kind)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ n ಗೆ ಸಂಖ್ಯೆ 7 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "n = 7"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ kind ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(kind)"
+        }
+       ],
        "exId": "conditionals.short.1",
        "output": "ಬೆಸ"
       },
@@ -3264,7 +3422,24 @@
        "title": "for ... else: ಹುಡುಕಿದೆ, ಸಿಗಲಿಲ್ಲ",
        "code": "for n in [4, 8, 10]:\n    if n % 2 == 1:\n        print(\"ಬೆಸ ಸಿಕ್ಕಿತು\")\n        break\nelse:\n    print(\"ಬೆಸ ಸಂಖ್ಯೆ ಇಲ್ಲ\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "\"ಬೆಸ ಸಿಕ್ಕಿತು\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಬೆಸ ಸಿಕ್ಕಿತು\")"
+        },
+        {
+         "kn": "ಲೂಪ್ ನಿಲ್ಲಿಸಿ",
+         "code": "break"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ",
+         "code": "else:"
+        },
+        {
+         "kn": "\"ಬೆಸ ಸಂಖ್ಯೆ ಇಲ್ಲ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಬೆಸ ಸಂಖ್ಯೆ ಇಲ್ಲ\")"
+        }
+       ],
        "exId": "loops.break-continue.4",
        "output": "ಬೆಸ ಸಂಖ್ಯೆ ಇಲ್ಲ"
       },
@@ -3294,7 +3469,16 @@
        "title": "ನಕ್ಷತ್ರ ತ್ರಿಕೋನ",
        "code": "for row in range(1, 5):\n    print(\"*\" * row)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "1 ರಿಂದ 4 ರವರೆಗಿನ ಪ್ರತಿ row ಗೆ",
+         "code": "for row in range(1, 5):"
+        },
+        {
+         "kn": "\"*\" ಅನ್ನು row ಬಾರಿ ಮುದ್ರಿಸಿ",
+         "code": "print(\"*\" * row)"
+        }
+       ],
        "exId": "loops.patterns.1",
        "output": "*\n**\n***\n****"
       },
@@ -3652,7 +3836,12 @@
        "inputs": [
         "ಹತ್ತು"
        ],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "\"ದಯವಿಟ್ಟು ಅಂಕಿಗಳನ್ನು ಮಾತ್ರ ಬರೆಯಿರಿ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ದಯವಿಟ್ಟು ಅಂಕಿಗಳನ್ನು ಮಾತ್ರ ಬರೆಯಿರಿ\")"
+        }
+       ],
        "exId": "errors.try.1",
        "output": "ಸಂಖ್ಯೆ: ಹತ್ತು\nದಯವಿಟ್ಟು ಅಂಕಿಗಳನ್ನು ಮಾತ್ರ ಬರೆಯಿರಿ"
       },
@@ -3661,7 +3850,12 @@
        "title": "ಹಲವು except ಮತ್ತು finally",
        "code": "for b in [5, 0]:\n    try:\n        print(10 / b)\n    except ZeroDivisionError:\n        print(\"0 ಯಿಂದ ಭಾಗಿಸಲು ಆಗದು\")\n    finally:\n        print(\"ಪರಿಶೀಲನೆ ಮುಗಿಯಿತು\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "\"ಪರಿಶೀಲನೆ ಮುಗಿಯಿತು\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಪರಿಶೀಲನೆ ಮುಗಿಯಿತು\")"
+        }
+       ],
        "exId": "errors.try.2",
        "output": "2.0\nಪರಿಶೀಲನೆ ಮುಗಿಯಿತು\n0 ಯಿಂದ ಭಾಗಿಸಲು ಆಗದು\nಪರಿಶೀಲನೆ ಮುಗಿಯಿತು"
       },
@@ -3673,7 +3867,16 @@
         "abc",
         "15"
        ],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ಲೂಪ್ ನಿಲ್ಲಿಸಿ",
+         "code": "break"
+        },
+        {
+         "kn": "\"ಸಂಖ್ಯೆ ಬರೆಯಿರಿ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಸಂಖ್ಯೆ ಬರೆಯಿರಿ\")"
+        }
+       ],
        "exId": "errors.try.3",
        "output": "ವಯಸ್ಸು: abc\nಸಂಖ್ಯೆ ಬರೆಯಿರಿ\nವಯಸ್ಸು: 15\nಸರಿ: 15"
       },
@@ -3821,7 +4024,12 @@
        "title": "ಸ್ಲೈಸ್‌ಗಳು",
        "code": "word = \"Python\"\nprint(word[0:3])\nprint(word[2:])\nprint(word[:4])\nprint(word[::2])\nprint(word[::-1])",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ word ಗೆ \"Python\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "word = \"Python\""
+        }
+       ],
        "exId": "strings.slicing.1",
        "output": "Pyt\nthon\nPyth\nPto\nnohtyP"
       },
@@ -3830,7 +4038,12 @@
        "title": "Palindrome ಪರೀಕ್ಷೆ",
        "code": "for w in [\"madam\", \"level\", \"python\"]:\n    if w == w[::-1]:\n        print(w, \"palindrome\")\n    else:\n        print(w, \"ಅಲ್ಲ\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ",
+         "code": "else:"
+        }
+       ],
        "exId": "strings.slicing.2",
        "output": "madam palindrome\nlevel palindrome\npython ಅಲ್ಲ"
       },
@@ -3893,7 +4106,12 @@
        "title": "ಹೆಸರನ್ನು ಅಚ್ಚುಕಟ್ಟಾಗಿಸುವುದು",
        "code": "name = \"  ravi kumar  \"\nprint(name.strip().title())\nprint(name.upper())\nprint(name)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "name ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(name)"
+        }
+       ],
        "exId": "strings.methods.1",
        "output": "Ravi Kumar\n  RAVI KUMAR\n  ravi kumar"
       },
@@ -3902,7 +4120,12 @@
        "title": "replace ಮತ್ತು ಪರೀಕ್ಷೆಗಳು",
        "code": "text = \"I like tea\"\nprint(text.replace(\"tea\", \"coffee\"))\nprint(\"2026\".isdigit(), \"20a6\".isdigit())\nprint(\"photo.png\".endswith(\".png\"))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ text ಗೆ \"I like tea\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "text = \"I like tea\""
+        }
+       ],
        "exId": "strings.methods.2",
        "output": "I like coffee\nTrue False\nTrue"
       },
@@ -3937,7 +4160,12 @@
        "title": "in, find(), count()",
        "code": "email = \"student@school.in\"\nprint(\"@\" in email)\nprint(email.find(\"@\"))\nprint(email.find(\"#\"))\nprint(\"banana\".count(\"a\"))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ email ಗೆ \"student@school.in\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "email = \"student@school.in\""
+        }
+       ],
        "exId": "strings.search.1",
        "output": "True\n7\n-1\n3"
       },
@@ -3990,7 +4218,20 @@
        "title": "ಪದಗಳನ್ನು ಎಣಿಸುವುದು",
        "code": "text = \"ನಾನು ಪೈಥಾನ್ ಕಲಿಯುತ್ತಿದ್ದೇನೆ\"\nwords = text.split()\nprint(words)\nprint(len(words))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ text ಗೆ \"ನಾನು ಪೈಥಾನ್ ಕಲಿಯುತ್ತಿದ್ದೇನೆ\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "text = \"ನಾನು ಪೈಥಾನ್ ಕಲಿಯುತ್ತಿದ್ದೇನೆ\""
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ words ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(words)"
+        },
+        {
+         "kn": "words ನ ಉದ್ದವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(len(words))"
+        }
+       ],
        "exId": "strings.split-join.1",
        "output": "['ನಾನು', 'ಪೈಥಾನ್', 'ಕಲಿಯುತ್ತಿದ್ದೇನೆ']\n3"
       },
@@ -3999,7 +4240,16 @@
        "title": "ಚಿಹ್ನೆಯಲ್ಲಿ ಒಡೆಯುವುದು ಮತ್ತು ಜೋಡಿಸುವುದು",
        "code": "date = \"11-12-2026\"\nparts = date.split(\"-\")\nprint(parts)\nprint(\"/\".join(parts))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ date ಗೆ \"11-12-2026\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "date = \"11-12-2026\""
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ parts ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(parts)"
+        }
+       ],
        "exId": "strings.split-join.2",
        "output": "['11', '12', '2026']\n11/12/2026"
       },
@@ -4010,7 +4260,16 @@
        "inputs": [
         "3 7 10"
        ],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ total ಗೆ ಸಂಖ್ಯೆ 0 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "total = 0"
+        },
+        {
+         "kn": "nums ನಲ್ಲಿನ ಪ್ರತಿ n ಗೆ",
+         "code": "for n in nums:"
+        }
+       ],
        "exId": "strings.split-join.3",
        "output": "ಸಂಖ್ಯೆಗಳು: 3 7 10\nಮೊತ್ತ: 20"
       },
@@ -4159,7 +4418,12 @@
        "title": "ಬದಲಿಸು ಮತ್ತು ಸೇರಿಸು",
        "code": "marks = [78, 92, 65]\nmarks[2] = 70\nmarks.append(88)\nmarks.insert(0, 55)\nprint(marks)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "marks ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(marks)"
+        }
+       ],
        "exId": "lists.change.1",
        "output": "[55, 78, 92, 70, 88]"
       },
@@ -4168,7 +4432,12 @@
        "title": "ತೆಗೆಯುವುದು",
        "code": "fruits = [\"ಮಾವು\", \"ಬಾಳೆ\", \"ಸೇಬು\", \"ಬಾಳೆ\"]\nfruits.remove(\"ಬಾಳೆ\")\nprint(fruits)\nlast = fruits.pop()\nprint(last, fruits)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ fruits ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(fruits)"
+        }
+       ],
        "exId": "lists.change.2",
        "output": "['ಮಾವು', 'ಸೇಬು', 'ಬಾಳೆ']\nಬಾಳೆ ['ಮಾವು', 'ಸೇಬು']"
       },
@@ -4177,7 +4446,20 @@
        "title": "ಲೂಪ್‌ನಲ್ಲಿ ಪಟ್ಟಿ ಕಟ್ಟುವುದು",
        "code": "squares = []\nfor i in range(1, 6):\n    squares.append(i * i)\nprint(squares)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ಸ್ಕ್ವೇರ್ಸ್ ಎಂಬ ಖಾಲಿ ಪಟ್ಟಿಯನ್ನು ರಚಿಸಿ",
+         "code": "squares = []"
+        },
+        {
+         "kn": "i 1 ರಿಂದ 5 ರವರೆಗೆ",
+         "code": "for i in range(1, 6):"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ squares ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(squares)"
+        }
+       ],
        "exId": "lists.change.3",
        "output": "[1, 4, 9, 16, 25]"
       },
@@ -4221,7 +4503,12 @@
        "title": "sorted() ಮತ್ತು .sort()",
        "code": "marks = [78, 92, 65, 88]\nprint(sorted(marks))\nprint(sorted(marks, reverse=True))\nprint(marks)\nmarks.sort()\nprint(marks)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "marks ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(marks)"
+        }
+       ],
        "exId": "lists.functions.2",
        "output": "[65, 78, 88, 92]\n[92, 88, 78, 65]\n[78, 92, 65, 88]\n[65, 78, 88, 92]"
       },
@@ -4274,7 +4561,16 @@
        "title": "ವರ್ಗಗಳು ಮತ್ತು ಸಮ ಸಂಖ್ಯೆಗಳು",
        "code": "nums = [1, 2, 3, 4, 5, 6]\nsquares = [n * n for n in nums]\nevens = [n for n in nums if n % 2 == 0]\nprint(squares)\nprint(evens)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ squares ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(squares)"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ evens ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(evens)"
+        }
+       ],
        "exId": "lists.comprehension.1",
        "output": "[1, 4, 9, 16, 25, 36]\n[2, 4, 6]"
       },
@@ -4355,7 +4651,16 @@
        "title": "ಟ್ಯೂಪಲ್ ಓದುವುದು ಮತ್ತು ಬಿಡಿಸುವುದು",
        "code": "point = (3, 4)\nprint(point[0])\nx, y = point\nprint(x + y)\ndate = (11, 12, 2026)\nprint(len(date))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "x + y ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(x + y)"
+        },
+        {
+         "kn": "date ನ ಉದ್ದವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(len(date))"
+        }
+       ],
        "exId": "tuples-dicts.tuples.1",
        "output": "3\n7\n3"
       },
@@ -4403,7 +4708,12 @@
        "title": "ವಿದ್ಯಾರ್ಥಿಗಳ ಅಂಕ",
        "code": "marks = {\"ರವಿ\": 85, \"ಸೀತಾ\": 92}\nprint(marks[\"ಸೀತಾ\"])\nprint(marks.get(\"ರಾಮ\", 0))\nprint(len(marks))\nprint(\"ರವಿ\" in marks)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "marks ನ ಉದ್ದವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(len(marks))"
+        }
+       ],
        "exId": "tuples-dicts.dict-basics.1",
        "output": "92\n0\n2\nTrue"
       },
@@ -4438,7 +4748,12 @@
        "title": "ಸೇರಿಸು, ಬದಲಿಸು, ತೆಗೆ",
        "code": "stock = {\"ಪೆನ್\": 10}\nstock[\"ಪುಸ್ತಕ\"] = 4\nstock[\"ಪೆನ್\"] = 8\nprint(stock)\ndel stock[\"ಪೆನ್\"]\nprint(stock)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ stock ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(stock)"
+        }
+       ],
        "exId": "tuples-dicts.dict-change.1",
        "output": "{'ಪೆನ್': 8, 'ಪುಸ್ತಕ': 4}\n{'ಪುಸ್ತಕ': 4}"
       },
@@ -4576,7 +4891,12 @@
        "title": "ಎರಡು ಪ್ಯಾರಾಮೀಟರ್",
        "code": "def greet(name, city):\n    print(f\"ನಮಸ್ಕಾರ {name}, {city} ಹೇಗಿದೆ?\")\n\ngreet(\"ರವಿ\", \"ಮೈಸೂರು\")\ngreet(\"ಸೀತಾ\", \"ಹುಬ್ಬಳ್ಳಿ\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "name ಮತ್ತು city ಪ್ಯಾರಾಮೀಟರ್‌ಗಳೊಂದಿಗೆ greet ಎಂಬ ಫಂಕ್ಷನ್ ಅನ್ನು ವ್ಯಾಖ್ಯಾನಿಸಿ",
+         "code": "def greet(name, city):"
+        }
+       ],
        "exId": "functions.parameters.1",
        "output": "ನಮಸ್ಕಾರ ರವಿ, ಮೈಸೂರು ಹೇಗಿದೆ?\nನಮಸ್ಕಾರ ಸೀತಾ, ಹುಬ್ಬಳ್ಳಿ ಹೇಗಿದೆ?"
       },
@@ -4642,7 +4962,12 @@
        "title": "ಹಲವು ಮೌಲ್ಯ ಹಿಂತಿರುಗಿಸುವುದು",
        "code": "def min_max(nums):\n    return min(nums), max(nums)\n\nlow, high = min_max([7, 2, 9, 4])\nprint(low, high)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "nums ಪ್ಯಾರಾಮೀಟರ್‌ನೊಂದಿಗೆ min_max ಎಂಬ ಫಂಕ್ಷನ್ ಅನ್ನು ವ್ಯಾಖ್ಯಾನಿಸಿ",
+         "code": "def min_max(nums):"
+        }
+       ],
        "exId": "functions.return.2",
        "output": "2 9"
       },
@@ -4651,7 +4976,24 @@
        "title": "True/False ಹಿಂತಿರುಗಿಸುವ ಫಂಕ್ಷನ್",
        "code": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nprint([n for n in range(1, 30) if is_prime(n)])",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "n ಪ್ಯಾರಾಮೀಟರ್‌ನೊಂದಿಗೆ is_prime ಎಂಬ ಫಂಕ್ಷನ್ ಅನ್ನು ವ್ಯಾಖ್ಯಾನಿಸಿ",
+         "code": "def is_prime(n):"
+        },
+        {
+         "kn": "n 2 ಕ್ಕಿಂತ ಕಡಿಮೆಯಿದ್ದರೆ",
+         "code": "if n < 2:"
+        },
+        {
+         "kn": "False ಅನ್ನು ಹಿಂತಿರುಗಿಸಿ",
+         "code": "return False"
+        },
+        {
+         "kn": "True ಅನ್ನು ಹಿಂತಿರುಗಿಸಿ",
+         "code": "return True"
+        }
+       ],
        "exId": "functions.return.3",
        "output": "[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]"
       },
@@ -4699,7 +5041,12 @@
        "title": "ಡಾಕ್‌ಸ್ಟ್ರಿಂಗ್",
        "code": "def is_even(n):\n    \"\"\"n ಸಮ ಸಂಖ್ಯೆಯಾದರೆ True ಕೊಡುತ್ತದೆ.\"\"\"\n    return n % 2 == 0\n\nprint(is_even(10), is_even(7))\nprint(is_even.__doc__)",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "n ಪ್ಯಾರಾಮೀಟರ್‌ನೊಂದಿಗೆ is_even ಎಂಬ ಫಂಕ್ಷನ್ ಅನ್ನು ವ್ಯಾಖ್ಯಾನಿಸಿ",
+         "code": "def is_even(n):"
+        }
+       ],
        "exId": "functions.scope.1",
        "output": "True False\nn ಸಮ ಸಂಖ್ಯೆಯಾದರೆ True ಕೊಡುತ್ತದೆ."
       },
@@ -4869,7 +5216,12 @@
        "title": "ceil, floor, round",
        "code": "import math\nprint(math.ceil(23 / 5))\nprint(math.floor(7.9))\nprint(round(2.5), round(3.5))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "math ಮಾಡ್ಯೂಲ್ ಅನ್ನು ಆಮದು ಮಾಡಿ",
+         "code": "import math"
+        }
+       ],
        "exId": "modules.math.1",
        "output": "5\n7\n2 4"
       },
@@ -4883,7 +5235,12 @@
        "title": "ಘಾತ, ಅಪವರ್ತನ, ಮ.ಸಾ.ಅ",
        "code": "import math\nprint(math.pow(2, 10), 2 ** 10)\nprint(math.factorial(5))\nprint(math.gcd(36, 48))\nprint(math.log10(1000))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "math ಮಾಡ್ಯೂಲ್ ಅನ್ನು ಆಮದು ಮಾಡಿ",
+         "code": "import math"
+        }
+       ],
        "exId": "modules.math.2",
        "output": "1024.0 1024\n120\n12\n3.0"
       },
@@ -4958,7 +5315,12 @@
        "title": "ಡಿಗ್ರಿ → ರೇಡಿಯನ್",
        "code": "import math\nprint(round(math.sin(math.radians(30)), 2))\nprint(round(math.cos(math.radians(60)), 2))",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "math ಮಾಡ್ಯೂಲ್ ಅನ್ನು ಆಮದು ಮಾಡಿ",
+         "code": "import math"
+        }
+       ],
        "exId": "modules.geometry.3",
        "output": "0.5\n0.5"
       },
@@ -4967,7 +5329,24 @@
        "title": "ವರ್ಗ ಸಮೀಕರಣದ ಮೂಲಗಳು",
        "code": "import math\na, b, c = 1, -5, 6\nd = b * b - 4 * a * c\nif d >= 0:\n    r1 = (-b + math.sqrt(d)) / (2 * a)\n    r2 = (-b - math.sqrt(d)) / (2 * a)\n    print(r1, r2)\nelse:\n    print(\"ನೈಜ ಮೂಲಗಳಿಲ್ಲ\")",
        "inputs": [],
-       "algo": [],
+       "algo": [
+        {
+         "kn": "math ಮಾಡ್ಯೂಲ್ ಅನ್ನು ಆಮದು ಮಾಡಿ",
+         "code": "import math"
+        },
+        {
+         "kn": "d 0 ಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ ಅಥವಾ ಸಮಾನವಾಗಿದ್ದರೆ",
+         "code": "if d >= 0:"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ",
+         "code": "else:"
+        },
+        {
+         "kn": "\"ನೈಜ ಮೂಲಗಳಿಲ್ಲ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ನೈಜ ಮೂಲಗಳಿಲ್ಲ\")"
+        }
+       ],
        "exId": "modules.geometry.4",
        "output": "3.0 2.0"
       },
