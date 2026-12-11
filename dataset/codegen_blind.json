@@ -1,0 +1,302 @@
+[
+ {
+  "text": "Show the total",
+  "kn": "ಒಟ್ಟು ಅನ್ನು ತೋರಿಸಿ",
+  "code": "print(total)",
+  "kind": "print"
+ },
+ {
+  "text": "Print the message well done",
+  "kn": "ಚೆನ್ನಾಗಿದೆ ಎಂಬ ಸಂದೇಶವನ್ನು ಮುದ್ರಿಸಿ",
+  "code": "print(\"well done\")",
+  "kind": "print"
+ },
+ {
+  "text": "Print \"ನಮಸ್ಕಾರ\"",
+  "kn": "\"ನಮಸ್ಕಾರ\" ಎಂದು ಮುದ್ರಿಸಿ",
+  "code": "print(\"ನಮಸ್ಕಾರ\")",
+  "kind": "print"
+ },
+ {
+  "text": "Print the value of variable y",
+  "kn": "ವೇರಿಯಬಲ್ ವೈ ನ ಮೌಲ್ಯವನ್ನು ಮುದ್ರಿಸಿ",
+  "code": "print(y)",
+  "kind": "print"
+ },
+ {
+  "text": "Print the difference of p and q",
+  "kn": "ಪಿ ಮತ್ತು ಕ್ಯೂ ನ ವ್ಯತ್ಯಾಸವನ್ನು ಮುದ್ರಿಸಿ",
+  "code": "print(p - q)",
+  "kind": "print"
+ },
+ {
+  "text": "Print the square of m",
+  "kn": "ಎಮ್ ನ ವರ್ಗವನ್ನು ಮುದ್ರಿಸಿ",
+  "code": "print(m ** 2)",
+  "kind": "print"
+ },
+ {
+  "text": "Display k",
+  "kn": "ಕೆ ಅನ್ನು ಪ್ರದರ್ಶಿಸಿ",
+  "code": "print(k)",
+  "kind": "print"
+ },
+ {
+  "text": "Print 100",
+  "kn": "100 ಅನ್ನು ಮುದ್ರಿಸಿ",
+  "code": "print(100)",
+  "kind": "print"
+ },
+ {
+  "text": "Take an integer input for m from the user",
+  "kn": "ಬಳಕೆದಾರರಿಂದ ಎಮ್ ಗೆ ಪೂರ್ಣಾಂಕ ಇನ್‌ಪುಟ್ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "code": "m = int(input(\"Enter m: \"))",
+  "kind": "input"
+ },
+ {
+  "text": "Read the length from the user as a float",
+  "kn": "ಉದ್ದವನ್ನು ಬಳಕೆದಾರರಿಂದ ಫ್ಲೋಟ್ ಆಗಿ ಓದಿ",
+  "code": "length = float(input(\"Enter length: \"))",
+  "kind": "input"
+ },
+ {
+  "text": "Store the value given by the user in variable z",
+  "kn": "ಬಳಕೆದಾರರು ನೀಡುವ ಮೌಲ್ಯವನ್ನು ವೇರಿಯಬಲ್ ಝಡ್ ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ",
+  "code": "z = input(\"Enter z: \")",
+  "kind": "input"
+ },
+ {
+  "text": "Declare variable k and assign the user input number",
+  "kn": "ವೇರಿಯಬಲ್ ಕೆ ಅನ್ನು ಘೋಷಿಸಿ ಮತ್ತು ಬಳಕೆದಾರರ ಇನ್‌ಪುಟ್ ಸಂಖ್ಯೆಯನ್ನು ನಿಯೋಜಿಸಿ",
+  "code": "k = int(input(\"Enter k: \"))",
+  "kind": "input"
+ },
+ {
+  "text": "Get the price from the user",
+  "kn": "ಬಳಕೆದಾರರಿಂದ ಬೆಲೆಯನ್ನು ಪಡೆಯಿರಿ",
+  "code": "price = input(\"Enter price: \")",
+  "kind": "input"
+ },
+ {
+  "text": "Accept a decimal number w from the user",
+  "kn": "ಬಳಕೆದಾರರಿಂದ ದಶಮಾಂಶ ಸಂಖ್ಯೆ ಡಬ್ಲ್ಯೂ ಅನ್ನು ಸ್ವೀಕರಿಸಿ",
+  "code": "w = float(input(\"Enter w: \"))",
+  "kind": "input"
+ },
+ {
+  "text": "Assign 42 to variable q",
+  "kn": "ವೇರಿಯಬಲ್ ಕ್ಯೂ ಗೆ 42 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+  "code": "q = 42",
+  "kind": "assign"
+ },
+ {
+  "text": "Store the number fifteen in h",
+  "kn": "ಹದಿನೈದು ಸಂಖ್ಯೆಯನ್ನು ಎಚ್ ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ",
+  "code": "h = 15",
+  "kind": "assign"
+ },
+ {
+  "text": "Set rate to 7.5",
+  "kn": "rate ಅನ್ನು 7.5 ಗೆ ಹೊಂದಿಸಿ",
+  "code": "rate = 7.5",
+  "kind": "assign"
+ },
+ {
+  "text": "Assign zero to the variable count",
+  "kn": "count ಎಂಬ ವೇರಿಯಬಲ್ ಗೆ ಸೊನ್ನೆಯನ್ನು ನಿಯೋಜಿಸಿ",
+  "code": "count = 0",
+  "kind": "assign"
+ },
+ {
+  "text": "Store the value of x in y",
+  "kn": "ಎಕ್ಸ್ ನ ಮೌಲ್ಯವನ್ನು ವೈ ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ",
+  "code": "y = x",
+  "kind": "assign"
+ },
+ {
+  "text": "speed = distance / time",
+  "kn": "speed = distance / time",
+  "code": "speed = distance / time",
+  "kind": "assign"
+ },
+ {
+  "text": "Assign p*q to variable r",
+  "kn": "ವೇರಿಯಬಲ್ ಆರ್ ಗೆ ಪಿ*ಕ್ಯೂ ಅನ್ನು ನಿಯೋಜಿಸಿ",
+  "code": "r = p * q",
+  "kind": "assign"
+ },
+ {
+  "text": "Add x and y and store it in s",
+  "kn": "ಎಕ್ಸ್ ಮತ್ತು ವೈ ಅನ್ನು ಸೇರಿಸಿ ಮತ್ತು ಅದನ್ನು ಎಸ್ ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ",
+  "code": "s = x + y",
+  "kind": "arith"
+ },
+ {
+  "text": "Store the product of m and n in p",
+  "kn": "ಎಮ್ ಮತ್ತು ಎನ್ ನ ಗುಣಲಬ್ಧವನ್ನು ಪಿ ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ",
+  "code": "p = m * n",
+  "kind": "arith"
+ },
+ {
+  "text": "Subtract 10 from k",
+  "kn": "ಕೆ ಇಂದ 10 ಅನ್ನು ಕಳೆಯಿರಿ",
+  "code": "k -= 10",
+  "kind": "arith"
+ },
+ {
+  "text": "Add 2 to j",
+  "kn": "ಜೆ ಗೆ 2 ಅನ್ನು ಸೇರಿಸಿ",
+  "code": "j += 2",
+  "kind": "arith"
+ },
+ {
+  "text": "Increase total by 5",
+  "kn": "total ಅನ್ನು 5 ರಿಂದ ಹೆಚ್ಚಿಸಿ",
+  "code": "total += 5",
+  "kind": "arith"
+ },
+ {
+  "text": "Divide x by y and store it in d",
+  "kn": "ಎಕ್ಸ್ ಅನ್ನು ವೈ ಇಂದ ಭಾಗಿಸಿ ಮತ್ತು ಅದನ್ನು ಡಿ ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ",
+  "code": "d = x / y",
+  "kind": "arith"
+ },
+ {
+  "text": "Multiply p by 3",
+  "kn": "ಪಿ ಅನ್ನು 3 ರಿಂದ ಗುಣಿಸಿ",
+  "code": "p *= 3",
+  "kind": "arith"
+ },
+ {
+  "text": "Store the average of a, b and c in avg",
+  "kn": "ಎ, ಬಿ ಮತ್ತು ಸಿ ಯ ಸರಾಸರಿಯನ್ನು avg ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ",
+  "code": "avg = (a + b + c) / 3",
+  "kind": "arith"
+ },
+ {
+  "text": "If m is greater than n",
+  "kn": "ಒಂದು ವೇಳೆ ಎಮ್, ಎನ್ ಗಿಂತ ದೊಡ್ಡದಾಗಿದ್ದರೆ",
+  "code": "if m > n:",
+  "kind": "cond"
+ },
+ {
+  "text": "If k is less than 50",
+  "kn": "ಕೆ 50 ಕ್ಕಿಂತ ಕಡಿಮೆ ಇದ್ದರೆ",
+  "code": "if k < 50:",
+  "kind": "cond"
+ },
+ {
+  "text": "If x is equal to y",
+  "kn": "ಒಂದು ವೇಳೆ ಎಕ್ಸ್ ವೈ ಗೆ ಸಮನಾಗಿದ್ದರೆ",
+  "code": "if x == y:",
+  "kind": "cond"
+ },
+ {
+  "text": "If n is even",
+  "kn": "ಎನ್ ಸಮ ಸಂಖ್ಯೆ ಆಗಿದ್ದರೆ",
+  "code": "if n % 2 == 0:",
+  "kind": "cond"
+ },
+ {
+  "text": "If n is odd, print odd",
+  "kn": "ಎನ್ ಬೆಸ ಸಂಖ್ಯೆ ಆಗಿದ್ದರೆ \"odd\" ಎಂದು ಮುದ್ರಿಸಿ",
+  "code": "if n % 2 != 0:\n    print(\"odd\")",
+  "kind": "cond"
+ },
+ {
+  "text": "Else if m is less than n",
+  "kn": "ಇಲ್ಲದಿದ್ದರೆ ಒಂದು ವೇಳೆ ಎಮ್ ಎನ್ ಗಿಂತ ಚಿಕ್ಕದಾಗಿದ್ದರೆ",
+  "code": "elif m < n:",
+  "kind": "cond"
+ },
+ {
+  "text": "Otherwise",
+  "kn": "ಇಲ್ಲದಿದ್ದರೆ",
+  "code": "else:",
+  "kind": "cond"
+ },
+ {
+  "text": "If score is greater than or equal to 40",
+  "kn": "score 40 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಅಥವಾ ಸಮನಾಗಿದ್ದರೆ",
+  "code": "if score >= 40:",
+  "kind": "cond"
+ },
+ {
+  "text": "If x is not equal to 0",
+  "kn": "ಎಕ್ಸ್ ಸೊನ್ನೆಗೆ ಸಮನಾಗಿಲ್ಲದಿದ್ದರೆ",
+  "code": "if x != 0:",
+  "kind": "cond"
+ },
+ {
+  "text": "If n % 3 == 0",
+  "kn": "ಒಂದು ವೇಳೆ n % 3 == 0 ನಿಜವಾಗಿದ್ದರೆ",
+  "code": "if n % 3 == 0:",
+  "kind": "cond"
+ },
+ {
+  "text": "For k from 1 to 20",
+  "kn": "ಕೆ 1 ರಿಂದ 20 ರವರೆಗೆ",
+  "code": "for k in range(1, 21):",
+  "kind": "loop"
+ },
+ {
+  "text": "Run a for loop with j from 0 to 9",
+  "kn": "ಜೆ 0 ರಿಂದ 9 ರವರೆಗೆ ಫಾರ್ ಲೂಪ್ ಜಾರಿ ಮಾಡಿ",
+  "code": "for j in range(0, 10):",
+  "kind": "loop"
+ },
+ {
+  "text": "Repeat 3 times",
+  "kn": "3 ಬಾರಿ ಪುನರಾವರ್ತಿಸಿ",
+  "code": "for i in range(3):",
+  "kind": "loop"
+ },
+ {
+  "text": "While k is less than 100",
+  "kn": "ಕೆ 100 ಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವಾಗ",
+  "code": "while k < 100:",
+  "kind": "loop"
+ },
+ {
+  "text": "While x is greater than 1",
+  "kn": "ಎಕ್ಸ್ 1 ಕ್ಕಿಂತ ಹೆಚ್ಚಿರುವವರೆಗೆ",
+  "code": "while x > 1:",
+  "kind": "loop"
+ },
+ {
+  "text": "For i from 1 to n",
+  "kn": "ಐ 1 ರಿಂದ ಎನ್ ವರೆಗೆ",
+  "code": "for i in range(1, n + 1):",
+  "kind": "loop"
+ },
+ {
+  "text": "Stop the loop",
+  "kn": "ಲೂಪ್ ನಿಲ್ಲಿಸಿ",
+  "code": "break",
+  "kind": "loop"
+ },
+ {
+  "text": "Find the length of name and store it in size",
+  "kn": "name ನ ಉದ್ದವನ್ನು ಕಂಡುಹಿಡಿದು ಅದನ್ನು size ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ",
+  "code": "size = len(name)",
+  "kind": "misc"
+ },
+ {
+  "text": "Find the smallest of p, q and r and store it in low",
+  "kn": "ಪಿ, ಕ್ಯೂ ಮತ್ತು ಆರ್ ನಲ್ಲಿ ಚಿಕ್ಕದನ್ನು ಕಂಡುಹಿಡಿದು low ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ",
+  "code": "low = min(p, q, r)",
+  "kind": "misc"
+ },
+ {
+  "text": "Print the type of x",
+  "kn": "ಎಕ್ಸ್ ನ ಪ್ರಕಾರವನ್ನು ಮುದ್ರಿಸಿ",
+  "code": "print(type(x))",
+  "kind": "misc"
+ },
+ {
+  "text": "Append k to the list marks",
+  "kn": "marks ಪಟ್ಟಿಗೆ ಕೆ ಅನ್ನು ಸೇರಿಸಿ",
+  "code": "marks.append(k)",
+  "kind": "misc"
+ }
+]

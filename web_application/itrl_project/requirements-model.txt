@@ -1,0 +1,9 @@
+# Optional: run the fine-tuned CodeT5 model locally (about 900 MB of weights).
+# Install with:  pip install -r requirements-model.txt --extra-index-url https://download.pytorch.org/whl/cpu
+# then convert the weights once:  see README "Fine-tuned model".
+torch==2.15.0
+transformers==4.46.3
+tokenizers==0.20.3
+sentencepiece==0.2.3
+safetensors==0.8.0
+huggingface_hub==0.36.2

@@ -141,6 +141,18 @@ def extract_structured_error_features(error_text: str, code: str = "") -> dict[s
     }
 
 
+_ALIASES = {"ModuleNotFoundError": "ImportError", "TabError": "IndentationError"}
+
+
+def _named_exception(error_text: str, classes: list[str]) -> str | None:
+    """'...\nIndexError: pop from empty list' -> 'IndexError' (only for the 10 known classes)."""
+    for line in reversed((error_text or "").strip().splitlines()):
+        m = re.match(r"^\s*([A-Za-z]+(?:Error|Exception))\b", line)
+        if m:
+            return _ALIASES.get(m.group(1), m.group(1))  # may be outside the 10 trained classes
+    return None
+
+
 def _load_error_bundle() -> dict[str, Any]:
     global _ERROR_BUNDLE_CACHE
     if _ERROR_BUNDLE_CACHE is not None:
@@ -174,13 +186,40 @@ def classify_error_hybrid(error_text: str, code: str = "") -> dict[str, Any]:
     hyb_idx = int(np.argmax(hybrid_probs))
 
     hyb_label = classes[hyb_idx]
+    named = _named_exception(error_text, classes)
+    if named is not None and named not in classes:
+        # e.g. RecursionError: the models only know 10 classes, so do not force one of them on it
+        return {
+            "error_type": named,
+            "decided_by": "exception_name",
+            "known_class": False,
+            "uncertain": False,
+            "confidence": 100.0,
+            "kannada_title": f"{named}",
+            "kannada_explanation": "ಈ ದೋಷದ ಪ್ರಕಾರವನ್ನು ನಮ್ಮ ಮಾದರಿಗಳಿಗೆ ಕಲಿಸಿಲ್ಲ. ಕೊನೆಯ ಸಾಲಿನ ಸಂದೇಶವನ್ನು ಓದಿ, ಸೂಚಿಸಿದ ಸಾಲನ್ನು ಪರಿಶೀಲಿಸಿ.",
+            "kannada_fix": "",
+            "models": {k: {"name": k, "label": named, "confidence": 0.0, "weight": 0} for k in ("linear_svm", "random_forest", "hybrid")},
+            "metrics": bundle.get("metrics", {}),
+        }
+    # When Python's own last line names the exception, trust it: the models are a fallback for
+    # partial or unusual messages. 'decided_by' tells the UI which one answered.
+    decided_by = "hybrid_model"
+    if named is not None and named != hyb_label:
+        hyb_label = named
+        decided_by = "exception_name"
+    elif named is not None:
+        decided_by = "exception_name+model"
     guide = KANNADA_ERROR_GUIDE.get(hyb_label, {})
     line_match = re.search(r"line\s+(\d+)", error_text or "", re.IGNORECASE)
     line_prefix = f"ಸಾಲು {line_match.group(1)} ರಲ್ಲಿ — " if line_match else ""
 
     return {
         "error_type": hyb_label,
-        "confidence": round(float(hybrid_probs[hyb_idx]) * 100, 1),
+        "decided_by": decided_by,
+        "known_class": True,
+        # the models alone, under 50%: say so instead of sounding sure
+        "uncertain": decided_by == "hybrid_model" and float(hybrid_probs[hyb_idx]) < 0.5,
+        "confidence": round(float(hybrid_probs[classes.index(hyb_label)]) * 100, 1) if decided_by == "hybrid_model" else 100.0,
         "kannada_title": guide.get("title", hyb_label),
         "kannada_explanation": f"{line_prefix}{guide.get('explanation', '')}",
         "kannada_fix": guide.get("fix", ""),

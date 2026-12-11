@@ -9,6 +9,7 @@ import {
   Text,
   VStack,
 } from "@chakra-ui/react";
+import { API_BASE } from "../utils/api";
 
 interface ErrorTranslationProps {}
 
@@ -18,6 +19,9 @@ interface ErrorClassificationResult {
   kannada_title: string;
   kannada_explanation: string;
   kannada_fix: string;
+  decided_by?: string;
+  known_class?: boolean;
+  uncertain?: boolean;
   models: {
     linear_svm: { name: string; label: string; confidence: number };
     random_forest: { name: string; label: string; confidence: number };
@@ -30,6 +34,8 @@ const ErrorTranslation: React.FC<ErrorTranslationProps> = () => {
   const [classification, setClassification] =
     useState<ErrorClassificationResult | null>(null);
   const [isLoading, setIsLoading] = useState<boolean>(false);
+  // how the Kannada text was made: a hand-written template, machine translation, or nothing matched
+  const [method, setMethod] = useState<string>("");
 
   const translateErrorMessage = async () => {
     const rawError = errorMessage.trim();
@@ -37,14 +43,14 @@ const ErrorTranslation: React.FC<ErrorTranslationProps> = () => {
     setIsLoading(true);
     try {
       const [translateResp, classifyResp] = await Promise.all([
-        fetch("http://127.0.0.1:8001/api/translateError/", {
+        fetch(`${API_BASE}/api/translateError/`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
           },
           body: JSON.stringify({ text: rawError }),
         }),
-        fetch("http://127.0.0.1:8001/api/classify-error/", {
+        fetch(`${API_BASE}/api/classify-error/`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -57,6 +63,7 @@ const ErrorTranslation: React.FC<ErrorTranslationProps> = () => {
       if (translateData.translatedText) {
         setErrorMessage(translateData.translatedText);
       }
+      setMethod(translateData.method ?? "");
 
       if (classifyResp.ok) {
         const classifyData = await classifyResp.json();
@@ -94,6 +101,16 @@ const ErrorTranslation: React.FC<ErrorTranslationProps> = () => {
         </Button>
       </HStack>
 
+      {method && (
+        <Text fontSize="xs" color="gray.600" data-testid="error-method">
+          {method === "template" && <Badge colorScheme="green" mr={1}>ಸಿದ್ಧ ವಿವರಣೆ</Badge>}
+          {method === "machine" && <Badge colorScheme="orange" mr={1}>ಯಂತ್ರ ಅನುವಾದ</Badge>}
+          {method === "none" && <Badge colorScheme="gray" mr={1}>ಅನುವಾದ ಸಿಗಲಿಲ್ಲ</Badge>}
+          {method === "template" && "ಈ ದೋಷಕ್ಕೆ ಮೊದಲೇ ಬರೆದ ಕನ್ನಡ ವಿವರಣೆ."}
+          {method === "machine" && "ಯಂತ್ರ ಅನುವಾದ — ತಪ್ಪಿರಬಹುದು. ದೋಷದ ಹೆಸರು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲೇ ಉಳಿದಿದೆ."}
+        </Text>
+      )}
+
       {classification && (
         <Box
           p={2.5}
@@ -123,6 +140,16 @@ const ErrorTranslation: React.FC<ErrorTranslationProps> = () => {
                 </Text>
               </HStack>
             </Flex>
+            {classification.known_class === false && (
+              <Text fontSize="xs" color="purple.700" data-testid="error-unknown">
+                ಈ ದೋಷ ಮಾದರಿ ಕಲಿತ 10 ಪ್ರಕಾರಗಳಲ್ಲಿ ಇಲ್ಲ; ದೋಷದ ಹೆಸರಿನಿಂದ ಗುರುತಿಸಲಾಗಿದೆ. ಕೆಳಗಿನ SVM/RF ಊಹೆಗಳನ್ನು ಗಮನಿಸಬೇಡಿ.
+              </Text>
+            )}
+            {classification.uncertain && (
+              <Text fontSize="xs" color="orange.700" data-testid="error-uncertain">
+                ⚠️ ಮಾದರಿಗೆ ಖಚಿತವಿಲ್ಲ (ವಿಶ್ವಾಸ 50% ಕ್ಕಿಂತ ಕಡಿಮೆ). ಪೂರ್ಣ ದೋಷ ಸಂದೇಶವನ್ನು (ಕೊನೆಯ ಸಾಲು ಸಹಿತ) ಅಂಟಿಸಿದರೆ ಉತ್ತರ ಸುಧಾರಿಸುತ್ತದೆ.
+              </Text>
+            )}
             <Text fontSize="xs" fontWeight="semibold" color="teal.800">
               {classification.kannada_title}
             </Text>

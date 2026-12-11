@@ -94,6 +94,15 @@ def _build_error_dataset() -> list[tuple[str, str, str]]:
 
 def main():
     samples = _build_error_dataset()
+    # + real tracebacks from actually running generated buggy programs (see real_errors.py).
+    # The hand-written TEST_PROGRAMS in real_errors.py are never used here.
+    try:
+        from real_errors import train_programs
+    except ImportError:
+        from .real_errors import train_programs
+    real = train_programs()
+    print(f"template samples: {len(samples)}, real traceback samples: {len(real)}")
+    samples += [(tb, "", cls) for tb, cls in real]
     texts = [s[0] for s in samples]
     X_struct = np.array(
         [[extract_structured_error_features(err, code)[f] for f in STRUCTURED_FEATURE_NAMES] for err, code, _ in samples],

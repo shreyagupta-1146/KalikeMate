@@ -1,0 +1,5015 @@
+{
+ "checked": "2026-12-11",
+ "sources": {
+  "pydocs": {
+   "title": "The Python Tutorial",
+   "by": "Python Software Foundation",
+   "url": "https://docs.python.org/3/tutorial/",
+   "lang": "English",
+   "free": true,
+   "note": "ಪೈಥಾನ್‌ನ ಅಧಿಕೃತ ಕೈಪಿಡಿ (official)."
+  },
+  "pymath": {
+   "title": "math — Mathematical functions",
+   "by": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/math.html",
+   "lang": "English",
+   "free": true,
+   "note": "math ಮಾಡ್ಯೂಲ್‌ನ ಅಧಿಕೃತ ವಿವರಣೆ."
+  },
+  "thinkpython": {
+   "title": "Think Python, 2nd edition",
+   "by": "Allen B. Downey (Green Tea Press)",
+   "url": "https://greenteapress.com/wp/think-python-2e/",
+   "lang": "English",
+   "free": true,
+   "note": "ಆರಂಭಿಕರಿಗೆ ಸರಳ ಪುಸ್ತಕ; ಉಚಿತವಾಗಿ ಓದಬಹುದು."
+  },
+  "atbs": {
+   "title": "Automate the Boring Stuff with Python, 2nd edition",
+   "by": "Al Sweigart (No Starch Press)",
+   "url": "https://automatetheboringstuff.com/",
+   "lang": "English",
+   "free": true,
+   "note": "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಉಚಿತ; ದಿನನಿತ್ಯದ ಉದಾಹರಣೆಗಳು."
+  },
+  "pcc": {
+   "title": "Python Crash Course",
+   "by": "Eric Matthes (No Starch Press)",
+   "url": "https://nostarch.com/python-crash-course-3rd-edition",
+   "lang": "English",
+   "free": false,
+   "note": "ಮುದ್ರಿತ ಪುಸ್ತಕ (ಬೆಲೆ ಇದೆ)."
+  },
+  "cs50p": {
+   "title": "CS50's Introduction to Programming with Python",
+   "by": "Harvard University",
+   "url": "https://cs50.harvard.edu/python/",
+   "lang": "English",
+   "free": true,
+   "note": "ಉಚಿತ ವಿಡಿಯೋ ಪಾಠಗಳು ಮತ್ತು ಅಭ್ಯಾಸಗಳು."
+  },
+  "ncert": {
+   "title": "Computer Science — Textbook for Class XI",
+   "by": "NCERT",
+   "url": "https://ncert.nic.in/textbook.php",
+   "lang": "English",
+   "free": true,
+   "note": "ಕರ್ನಾಟಕ ಪ್ರಥಮ ಪಿಯುಸಿ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ ಇದೇ NCERT ಪಠ್ಯಕ್ರಮವನ್ನು ಅನುಸರಿಸುತ್ತದೆ ಎಂದು ಪುಸ್ತಕ ಪಟ್ಟಿಗಳು ಹೇಳುತ್ತವೆ; ನಿಮ್ಮ ಕಾಲೇಜಿನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+  },
+  "kn_github": {
+   "title": "learn-python-in-kannada (ಕನ್ನಡ ಟಿಪ್ಪಣಿಗಳು + YouTube ವಿಡಿಯೋ)",
+   "by": "GitHub: chandansgowda",
+   "url": "https://github.com/chandansgowda/learn-python-in-kannada",
+   "lang": "ಕನ್ನಡ",
+   "free": true,
+   "note": "ವೆಬ್ ಹುಡುಕಾಟದಲ್ಲಿ ಸಿಕ್ಕಿದೆ; ಪುಟವನ್ನು ನಾವು ತೆರೆದು ನೋಡಿಲ್ಲ. ಬಳಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ."
+  },
+  "guvi": {
+   "title": "Python course in Kannada",
+   "by": "GUVI",
+   "url": "https://www.guvi.in/courses/kannada/programming/python/",
+   "lang": "ಕನ್ನಡ",
+   "free": true,
+   "note": "ಕನ್ನಡದಲ್ಲಿ ವಿಡಿಯೋ ಕೋರ್ಸ್; ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ (certificate) ಶುಲ್ಕ ಇರಬಹುದು."
+  },
+  "spoken": {
+   "title": "Spoken Tutorial: Python",
+   "by": "IIT Bombay",
+   "url": "https://spoken-tutorial.org/",
+   "lang": "ಹಲವು ಭಾರತೀಯ ಭಾಷೆಗಳು",
+   "free": true,
+   "note": "ಸುಮಾರು 10 ನಿಮಿಷದ ಪರದೆ-ರೆಕಾರ್ಡಿಂಗ್ ಪಾಠಗಳು. ಕೆಲವು ಪಾಠಗಳು ಕನ್ನಡದಲ್ಲಿವೆ; Python ಕನ್ನಡದಲ್ಲಿ ಇದೆಯೇ ಎಂದು ಭಾಷೆ ಫಿಲ್ಟರ್‌ನಲ್ಲಿ ನೋಡಿ."
+  },
+  "pywiki": {
+   "title": "Python Wiki: Kannada language",
+   "by": "python.org",
+   "url": "https://wiki.python.org/moin/KannadaLanguage",
+   "lang": "English / ಕನ್ನಡ",
+   "free": true,
+   "note": "ಕನ್ನಡದಲ್ಲಿರುವ ಪೈಥಾನ್ ಸಂಪನ್ಮೂಲಗಳ ಪಟ್ಟಿ."
+  }
+ },
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "ಪೈಥಾನ್ ಪರಿಚಯ",
+   "english": "Python introduction",
+   "icon": "🐍",
+   "level": "ಆರಂಭ",
+   "intro": "ಪೈಥಾನ್ ಎಂದರೇನು, ಮೊದಲ ಪ್ರೋಗ್ರಾಂ ಹೇಗೆ ಬರೆಯುವುದು, ಮತ್ತು ಕಲಿಕೆಮೇಟ್‌ನಲ್ಲಿ ಕನ್ನಡದಲ್ಲಿ ಅಲ್ಗಾರಿದಮ್ ಬರೆದು ಕೋಡ್ ಪಡೆಯುವುದು ಹೇಗೆ.",
+   "practice": 1,
+   "pages": [
+    {
+     "id": "what",
+     "title": "ಪೈಥಾನ್ ಎಂದರೇನು?",
+     "english": "What is Python?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಪೈಥಾನ್ (Python) ಒಂದು ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆ — ಅಂದರೆ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಏನು ಮಾಡಬೇಕು ಎಂದು ಹೇಳುವ ಭಾಷೆ. ಇದನ್ನು ಗೈಡೋ ವ್ಯಾನ್ ರೋಸಮ್ (Guido van Rossum) ರಚಿಸಿದರು; ಮೊದಲ ಆವೃತ್ತಿ 1991 ರಲ್ಲಿ ಬಂತು."
+      },
+      {
+       "type": "p",
+       "text": "ಪೈಥಾನ್ ಓದಲು ಇಂಗ್ಲಿಷ್ ವಾಕ್ಯಗಳಂತೆಯೇ ಇರುವುದರಿಂದ ಆರಂಭಿಕರಿಗೆ ಅತ್ಯಂತ ಸುಲಭವಾದ ಭಾಷೆಗಳಲ್ಲಿ ಒಂದು. ಶಾಲೆ, ಕಾಲೇಜು (ಪಿಯುಸಿ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ ಸೇರಿ) ಮತ್ತು ದೊಡ್ಡ ಕಂಪನಿಗಳೆಲ್ಲವೂ ಇದನ್ನು ಬಳಸುತ್ತವೆ."
+      },
+      {
+       "type": "h",
+       "text": "ಪೈಥಾನ್‌ನಿಂದ ಏನು ಮಾಡಬಹುದು?"
+      },
+      {
+       "type": "list",
+       "items": [
+        "ಲೆಕ್ಕಾಚಾರಗಳು ಮತ್ತು ಗಣಿತ ಸಮಸ್ಯೆಗಳು",
+        "ವೆಬ್‌ಸೈಟ್‌ಗಳು (ಈ ಕಲಿಕೆಮೇಟ್‌ನ ಸರ್ವರ್ ಕೂಡ ಪೈಥಾನ್‌ನಲ್ಲಿ ಬರೆದಿದೆ)",
+        "ಮಾಹಿತಿ ವಿಶ್ಲೇಷಣೆ (data analysis) ಮತ್ತು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ (AI)",
+        "ಆಟಗಳು ಮತ್ತು ದಿನನಿತ್ಯದ ಕೆಲಸಗಳ ಸ್ವಯಂಚಾಲನೆ"
+       ]
+      },
+      {
+       "type": "example",
+       "title": "ನಿಮ್ಮ ಮೊದಲ ಪೈಥಾನ್ ಪ್ರೋಗ್ರಾಂ",
+       "code": "print(\"ನಮಸ್ಕಾರ, ಜಗತ್ತೇ!\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "\"ನಮಸ್ಕಾರ, ಜಗತ್ತೇ!\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ನಮಸ್ಕಾರ, ಜಗತ್ತೇ!\")"
+        }
+       ],
+       "exId": "intro.what.1",
+       "output": "ನಮಸ್ಕಾರ, ಜಗತ್ತೇ!"
+      },
+      {
+       "type": "note",
+       "kind": "note",
+       "text": "ಕಲಿಕೆಮೇಟ್‌ನ ಅಭ್ಯಾಸ ಪುಟದಲ್ಲಿ ಪೈಥಾನ್ ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲೇ ಓಡುತ್ತದೆ — ಏನನ್ನೂ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬೇಕಿಲ್ಲ. ಪ್ರತಿ ಉದಾಹರಣೆಯ ‘ನೀವೇ ಪ್ರಯತ್ನಿಸಿ’ ಬಟನ್ ಆ ಕೋಡ್ ಅನ್ನು ಅಭ್ಯಾಸ ಪುಟದಲ್ಲಿ ತೆರೆಯುತ್ತದೆ."
+      },
+      {
+       "type": "exercise",
+       "question": "ಪರದೆಯ ಮೇಲೆ ಪಠ್ಯ ತೋರಿಸುವ ಫಂಕ್ಷನ್‌ನ ಹೆಸರನ್ನು ತುಂಬಿ:",
+       "code": "____(\"ಪೈಥಾನ್ ಕಲಿಯೋಣ\")",
+       "answers": [
+        "print"
+       ],
+       "inputs": [],
+       "solutionOutput": "ಪೈಥಾನ್ ಕಲಿಯೋಣ"
+      }
+     ]
+    },
+    {
+     "id": "syntax",
+     "title": "ಪೈಥಾನ್ ಬರೆಯುವ ನಿಯಮಗಳು (Syntax)",
+     "english": "Python syntax",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಪ್ರತಿ ಭಾಷೆಗೂ ವ್ಯಾಕರಣ ಇರುವಂತೆ ಪೈಥಾನ್‌ಗೂ ನಿಯಮಗಳಿವೆ. ಇದನ್ನು ಸಿಂಟ್ಯಾಕ್ಸ್ (syntax) ಎನ್ನುತ್ತಾರೆ. ಪೈಥಾನ್ ಸಾಲು ಸಾಲಾಗಿ, ಮೇಲಿನಿಂದ ಕೆಳಗೆ ಓದುತ್ತದೆ; ಪ್ರತಿ ಸಾಲು ಒಂದು ಸೂಚನೆ (statement)."
+      },
+      {
+       "type": "example",
+       "title": "ಸಾಲುಗಳು ಕ್ರಮವಾಗಿ ಓಡುತ್ತವೆ",
+       "code": "print(\"ಮೊದಲು\")\nprint(\"ನಂತರ\")\nprint(\"ಕೊನೆಗೆ\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "\"ಮೊದಲು\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಮೊದಲು\")"
+        },
+        {
+         "kn": "\"ನಂತರ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ನಂತರ\")"
+        },
+        {
+         "kn": "\"ಕೊನೆಗೆ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಕೊನೆಗೆ\")"
+        }
+       ],
+       "exId": "intro.syntax.1",
+       "output": "ಮೊದಲು\nನಂತರ\nಕೊನೆಗೆ"
+      },
+      {
+       "type": "h",
+       "text": "ಇಂಡೆಂಟೇಶನ್ (Indentation)"
+      },
+      {
+       "type": "p",
+       "text": "ಸಾಲಿನ ಮುಂದೆ ಬಿಡುವ ಸ್ಪೇಸ್‌ಗಳನ್ನು ಇಂಡೆಂಟೇಶನ್ ಎನ್ನುತ್ತಾರೆ. ಬೇರೆ ಭಾಷೆಗಳಲ್ಲಿ ಇದು ಕೇವಲ ಅಂದಕ್ಕಾಗಿ; ಪೈಥಾನ್‌ನಲ್ಲಿ ಇದು ಕಡ್ಡಾಯ. if, for, while, def ಸಾಲುಗಳ ಕೊನೆಯಲ್ಲಿ : ಬರುತ್ತದೆ, ಮತ್ತು ಅವುಗಳ ಒಳಗಿನ ಸಾಲುಗಳು 4 ಸ್ಪೇಸ್ ಒಳಗೆ ಸರಿಯುತ್ತವೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಇಂಡೆಂಟೇಶನ್ ಒಂದು ‘ಬ್ಲಾಕ್’ ಅನ್ನು ತೋರಿಸುತ್ತದೆ",
+       "code": "marks = 80\nif marks > 35:\n    print(\"ಉತ್ತೀರ್ಣ\")\n    print(\"ಅಭಿನಂದನೆಗಳು!\")\nprint(\"ಫಲಿತಾಂಶ ಮುಗಿಯಿತು\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಮಾರ್ಕ್ಸ್ ಗೆ ಸಂಖ್ಯೆ 80 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "marks = 80"
+        },
+        {
+         "kn": "ಮಾರ್ಕ್ಸ್ 35 ಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ",
+         "code": "if marks > 35:"
+        },
+        {
+         "kn": "\"ಉತ್ತೀರ್ಣ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಉತ್ತೀರ್ಣ\")"
+        },
+        {
+         "kn": "\"ಅಭಿನಂದನೆಗಳು!\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಅಭಿನಂದನೆಗಳು!\")"
+        },
+        {
+         "kn": "\"ಫಲಿತಾಂಶ ಮುಗಿಯಿತು\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಫಲಿತಾಂಶ ಮುಗಿಯಿತು\")"
+        }
+       ],
+       "exId": "intro.syntax.2",
+       "output": "ಉತ್ತೀರ್ಣ\nಅಭಿನಂದನೆಗಳು!\nಫಲಿತಾಂಶ ಮುಗಿಯಿತು"
+      },
+      {
+       "type": "mistake",
+       "title": "ಇಂಡೆಂಟೇಶನ್ ಮರೆಯುವುದು",
+       "code": "marks = 80\nif marks > 35:\nprint(\"ಉತ್ತೀರ್ಣ\")",
+       "fix": "if ನ ಒಳಗಿನ ಸಾಲಿನ ಮುಂದೆ 4 ಸ್ಪೇಸ್ ಹಾಕಿ.",
+       "fixedCode": "marks = 80\nif marks > 35:\n    print(\"ಉತ್ತೀರ್ಣ\")",
+       "error": "IndentationError: expected an indented block after 'if' statement on line 2",
+       "fixedOutput": "ಉತ್ತೀರ್ಣ"
+      },
+      {
+       "type": "note",
+       "kind": "tip",
+       "text": "ಎಡಿಟರ್‌ನಲ್ಲಿ Tab ಕೀ ಒತ್ತಿದರೆ 4 ಸ್ಪೇಸ್ ಬರುತ್ತದೆ. ಒಂದೇ ಬ್ಲಾಕ್‌ನಲ್ಲಿ ಎಲ್ಲಾ ಸಾಲುಗಳಿಗೂ ಒಂದೇ ಸಂಖ್ಯೆಯ ಸ್ಪೇಸ್ ಇರಬೇಕು."
+      },
+      {
+       "type": "h",
+       "text": "ದೊಡ್ಡಕ್ಷರ, ಸಣ್ಣಕ್ಷರ ಬೇರೆ ಬೇರೆ"
+      },
+      {
+       "type": "p",
+       "text": "ಪೈಥಾನ್ case-sensitive: print ಸರಿ, Print ತಪ್ಪು. age ಮತ್ತು Age ಎರಡು ಬೇರೆ ಬೇರೆ ವೇರಿಯಬಲ್‌ಗಳು."
+      },
+      {
+       "type": "mistake",
+       "title": "Print ಎಂದು ದೊಡ್ಡಕ್ಷರದಲ್ಲಿ ಬರೆಯುವುದು",
+       "code": "Print(\"ನಮಸ್ಕಾರ\")",
+       "fix": "ಪೈಥಾನ್‌ನ ಸಿದ್ಧ ಫಂಕ್ಷನ್‌ಗಳು ಸಣ್ಣಕ್ಷರದಲ್ಲಿವೆ: print",
+       "fixedCode": "print(\"ನಮಸ್ಕಾರ\")",
+       "error": "NameError: name 'Print' is not defined",
+       "fixedOutput": "ನಮಸ್ಕಾರ"
+      },
+      {
+       "type": "exercise",
+       "question": "if ಸಾಲಿನ ಕೊನೆಯಲ್ಲಿ ಬರಬೇಕಾದ ಚಿಹ್ನೆಯನ್ನು ತುಂಬಿ:",
+       "code": "x = 5\nif x > 2____\n    print(\"ದೊಡ್ಡದು\")",
+       "answers": [
+        ":"
+       ],
+       "inputs": [],
+       "solutionOutput": "ದೊಡ್ಡದು"
+      }
+     ]
+    },
+    {
+     "id": "comments",
+     "title": "ಕಾಮೆಂಟ್‌ಗಳು",
+     "english": "Comments",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "# ಚಿಹ್ನೆಯ ನಂತರ ಬರೆದದ್ದನ್ನು ಪೈಥಾನ್ ಓಡಿಸುವುದಿಲ್ಲ. ಇದನ್ನು ಕಾಮೆಂಟ್ (comment) ಎನ್ನುತ್ತಾರೆ. ಕೋಡ್ ಏನು ಮಾಡುತ್ತದೆ ಎಂದು ಮನುಷ್ಯರಿಗೆ — ನಿಮ್ಮ ಶಿಕ್ಷಕರು, ಸ್ನೇಹಿತರು, ನಾಳೆಯ ನೀವೇ — ತಿಳಿಸಲು ಕಾಮೆಂಟ್ ಬರೆಯುತ್ತೇವೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಸಾಲಿನ ಮೇಲೆ ಮತ್ತು ಸಾಲಿನ ಕೊನೆಯಲ್ಲಿ ಕಾಮೆಂಟ್",
+       "code": "# ಇದು ವಿದ್ಯಾರ್ಥಿಯ ವಯಸ್ಸು\nage = 15\nprint(age)  # ವಯಸ್ಸನ್ನು ತೋರಿಸು",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ವಯಸ್ಸು ಗೆ ಸಂಖ್ಯೆ 15 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "age = 15"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ವಯಸ್ಸು ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(age)"
+        }
+       ],
+       "exId": "intro.comments.1",
+       "output": "15"
+      },
+      {
+       "type": "p",
+       "text": "ಕಾಮೆಂಟ್‌ಗಳನ್ನು ಕನ್ನಡದಲ್ಲೇ ಬರೆಯಬಹುದು. ಕಲಿಕೆಮೇಟ್‌ನ ಅಭ್ಯಾಸ ಪುಟದಲ್ಲಿ ನೀವು ಬರೆದ ಕನ್ನಡ ಹಂತವನ್ನು ಕೋಡ್‌ನ ಮೇಲೆ ಕಾಮೆಂಟ್ ಆಗಿ ಇಡುತ್ತದೆ — ಆದ್ದರಿಂದ ನಿಮ್ಮ ಅಲ್ಗಾರಿದಮ್ ಮತ್ತು ಕೋಡ್ ಒಟ್ಟಿಗೆ ಕಾಣುತ್ತವೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಒಂದು ಸಾಲನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಲು",
+       "code": "print(\"ಈ ಸಾಲು ಓಡುತ್ತದೆ\")\n# print(\"ಈ ಸಾಲು ಓಡುವುದಿಲ್ಲ\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "intro.comments.2",
+       "output": "ಈ ಸಾಲು ಓಡುತ್ತದೆ"
+      },
+      {
+       "type": "note",
+       "kind": "tip",
+       "text": "ಒಳ್ಳೆಯ ಕಾಮೆಂಟ್ ‘ಏಕೆ’ ಎಂದು ಹೇಳುತ್ತದೆ, ‘ಏನು’ ಎಂದು ಕೋಡೇ ಹೇಳುತ್ತದೆ. ಕೋಡ್ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷೆಯೂ ಕಾಮೆಂಟ್‌ಗಳನ್ನು ಗಮನಿಸುತ್ತದೆ."
+      },
+      {
+       "type": "exercise",
+       "question": "ಕಾಮೆಂಟ್ ಶುರು ಮಾಡುವ ಚಿಹ್ನೆಯನ್ನು ತುಂಬಿ:",
+       "code": "____ ಇದು ಒಂದು ಕಾಮೆಂಟ್\nprint(\"ಸರಿ\")",
+       "answers": [
+        "#"
+       ],
+       "inputs": [],
+       "solutionOutput": "ಸರಿ"
+      }
+     ]
+    },
+    {
+     "id": "kalikemate",
+     "title": "ಕನ್ನಡದಲ್ಲಿ ಅಲ್ಗಾರಿದಮ್ ಬರೆಯುವುದು",
+     "english": "Writing algorithms in Kannada",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಅಲ್ಗಾರಿದಮ್ ಎಂದರೆ ಒಂದು ಸಮಸ್ಯೆಯನ್ನು ಬಿಡಿಸುವ ಹಂತಗಳು — ಅಡುಗೆಯ ಪಾಕವಿಧಾನದಂತೆ. ಕಲಿಕೆಮೇಟ್‌ನ ಮುಖ್ಯ ಆಲೋಚನೆ: ನೀವು ಹಂತಗಳನ್ನು ಕನ್ನಡದಲ್ಲಿ ಬರೆಯಿರಿ, ಪ್ರತಿ ಹಂತ ಒಂದು ಪೈಥಾನ್ ಸಾಲಾಗುತ್ತದೆ. ಹೀಗೆ ಭಾಷೆಯ ತೊಂದರೆ ಇಲ್ಲದೆ ತರ್ಕ (logic) ಕಲಿಯಬಹುದು."
+      },
+      {
+       "type": "h",
+       "text": "ಒಂದು ಹಂತ = ಒಂದು ಸಾಲು"
+      },
+      {
+       "type": "p",
+       "text": "ಪ್ರತಿ ಹಂತದಲ್ಲಿ ಒಂದೇ ಕೆಲಸ ಬರೆಯಿರಿ: ವೇರಿಯಬಲ್‌ಗೆ ಮೌಲ್ಯ ಕೊಡು, ಲೆಕ್ಕ ಮಾಡು, ಮುದ್ರಿಸು, ಷರತ್ತು ನೋಡು, ಲೂಪ್ ಶುರು ಮಾಡು. ವೇರಿಯಬಲ್ ಹೆಸರುಗಳನ್ನು ಎ, ಬಿ, ಎನ್ (a, b, n) ಎಂದು ಅಕ್ಷರಗಳಲ್ಲಿ ಹೇಳಬಹುದು."
+      },
+      {
+       "type": "example",
+       "title": "ಎರಡು ಸಂಖ್ಯೆಗಳ ಮೊತ್ತ — ಕನ್ನಡ ಹಂತಗಳಿಂದ ಕೋಡ್",
+       "code": "a = 10\nb = 12\nsum = a + b\nprint(sum)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಸಂಖ್ಯೆ ಹತ್ತನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = 10"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಗೆ ಸಂಖ್ಯೆ ಹನ್ನೆರಡನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = 12"
+        },
+        {
+         "kn": "ಸಮ್ ಎನ್ನುವ ವೇರಿಯಬಲ್ ಗೆ ಎ ಮತ್ತು ಬಿ ಯನ್ನು ಕೂಡಿರುವ ಮೊತ್ತವನ್ನು ಹಾಕಿ",
+         "code": "sum = a + b"
+        },
+        {
+         "kn": "ಸಮ್ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(sum)"
+        }
+       ],
+       "exId": "intro.kalikemate.1",
+       "output": "22"
+      },
+      {
+       "type": "note",
+       "kind": "note",
+       "text": "ಮೇಲಿನ ‘ಕನ್ನಡ ಹಂತಗಳು’ ಪ್ರತಿಯೊಂದನ್ನೂ ಕಲಿಕೆಮೇಟ್‌ನ ಅನುವಾದ ಮತ್ತು ಕೋಡ್ ಜನರೇಟರ್ ಮೂಲಕ ಓಡಿಸಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ: ಅಭ್ಯಾಸ ಪುಟದಲ್ಲಿ ನೀವು ಇದೇ ಹಂತಗಳನ್ನು ಬರೆದರೆ ಇದೇ ಕೋಡ್ ಬರುತ್ತದೆ."
+      },
+      {
+       "type": "h",
+       "text": "ಕನ್ನಡ ಕೀಬೋರ್ಡ್ ಇಲ್ಲದಿದ್ದರೆ — ಕಂಗ್ಲಿಷ್"
+      },
+      {
+       "type": "p",
+       "text": "ಅಭ್ಯಾಸ ಪುಟದಲ್ಲಿ ‘ಕಂಗ್ಲಿಷ್’ ಆಯ್ಕೆ ಮಾಡಿ ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಬರೆಯಬಹುದು: ‘vEriyabal {a} annu mudrisi’ → ‘ವೇರಿಯಬಲ್ a ಅನ್ನು ಮುದ್ರಿಸಿ’. { } ಒಳಗಿನದು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲೇ ಉಳಿಯುತ್ತದೆ — ವೇರಿಯಬಲ್ ಹೆಸರುಗಳಿಗೆ ಇದು ಉಪಯುಕ್ತ."
+      },
+      {
+       "type": "table",
+       "head": [
+        "ಕಂಗ್ಲಿಷ್",
+        "ಕನ್ನಡ"
+       ],
+       "rows": [
+        [
+         "mudrisi",
+         "ಮುದ್ರಿಸಿ"
+        ],
+        [
+         "saMkhye",
+         "ಸಂಖ್ಯೆ"
+        ],
+        [
+         "niyOjisi",
+         "ನಿಯೋಜಿಸಿ"
+        ],
+        [
+         "kUDisi",
+         "ಕೂಡಿಸಿ"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "kind": "warning",
+       "text": "ಅನುವಾದ ಯಂತ್ರ ಮಾಡುವ ಕೆಲಸ; ಕೆಲವೊಮ್ಮೆ ತಪ್ಪಾಗಬಹುದು. ಬಂದ ಕೋಡ್ ಅನ್ನು ಓದಿ ನೋಡಿ — ‘ಅರ್ಥಮಾಡಿಕೊಂಡದ್ದು (English)’ ಸಾಲು ಯಂತ್ರ ನಿಮ್ಮ ವಾಕ್ಯವನ್ನು ಹೇಗೆ ಅರ್ಥಮಾಡಿಕೊಂಡಿತು ಎಂದು ತೋರಿಸುತ್ತದೆ. ಸಂಖ್ಯೆ ಕಳೆದುಹೋದರೆ ಎಚ್ಚರಿಕೆ ಬರುತ್ತದೆ."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "1 Whetting Your Appetite; 3 An Informal Introduction"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 1: The way of the program"
+    },
+    {
+     "id": "atbs",
+     "where": "Introduction; Chapter 1: Python Basics"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 5: Getting Started with Python"
+    },
+    {
+     "id": "kn_github",
+     "where": "Introduction"
+    }
+   ]
+  },
+  {
+   "id": "print",
+   "title": "ಮುದ್ರಿಸಿ ಹೇಳಿಕೆ",
+   "english": "Print statement",
+   "icon": "🖨️",
+   "level": "ಆರಂಭ",
+   "pdf": "print.pdf",
+   "quiz": 1,
+   "practice": 1,
+   "intro": "print() ಪರದೆಯ ಮೇಲೆ ಮಾಹಿತಿ ತೋರಿಸುತ್ತದೆ; input() ಬಳಕೆದಾರರಿಂದ ಮಾಹಿತಿ ಪಡೆಯುತ್ತದೆ. ಪ್ರತಿ ಪ್ರೋಗ್ರಾಂ ಬಳಕೆದಾರರೊಂದಿಗೆ ‘ಮಾತನಾಡುವುದು’ ಇವುಗಳಿಂದಲೇ.",
+   "pages": [
+    {
+     "id": "basics",
+     "title": "print() ಮೂಲಗಳು",
+     "english": "print() basics",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "print() ಪೈಥಾನ್‌ನ ಅಂತರ್ನಿರ್ಮಿತ (built-in) ಫಂಕ್ಷನ್. ಆವರಣ ( ) ಒಳಗೆ ಕೊಟ್ಟದ್ದನ್ನು ಪರದೆಯ ಮೇಲೆ (console) ತೋರಿಸಿ, ನಂತರ ಹೊಸ ಸಾಲಿಗೆ ಹೋಗುತ್ತದೆ."
+      },
+      {
+       "type": "h",
+       "text": "ಪಠ್ಯ ತೋರಿಸುವುದು"
+      },
+      {
+       "type": "p",
+       "text": "ಪಠ್ಯವನ್ನು (string) ಉದ್ಧರಣ ಚಿಹ್ನೆಗಳ ಒಳಗೆ ಬರೆಯಬೇಕು: \"...\" ಅಥವಾ '...'. ಎರಡೂ ಒಂದೇ; ಆದರೆ ಶುರು ಮತ್ತು ಕೊನೆ ಒಂದೇ ರೀತಿಯದಾಗಿರಬೇಕು."
+      },
+      {
+       "type": "example",
+       "title": "ಹಲೋ ವರ್ಲ್ಡ್ ಮುದ್ರಿಸಿ",
+       "code": "print(\"Hello World\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "\"Hello World\" ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(\"Hello World\")"
+        }
+       ],
+       "exId": "print.basics.1",
+       "output": "Hello World"
+      },
+      {
+       "type": "example",
+       "title": "ಕನ್ನಡ ಪಠ್ಯ ಮತ್ತು ಒಂದೇ ಉದ್ಧರಣ ಚಿಹ್ನೆ",
+       "code": "print('ನಮಸ್ಕಾರ')\nprint(\"ನನ್ನ ಹೆಸರು ರಾಮ್\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "print.basics.2",
+       "output": "ನಮಸ್ಕಾರ\nನನ್ನ ಹೆಸರು ರಾಮ್"
+      },
+      {
+       "type": "h",
+       "text": "ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಲೆಕ್ಕ"
+      },
+      {
+       "type": "p",
+       "text": "ಸಂಖ್ಯೆಗಳಿಗೆ ಉದ್ಧರಣ ಚಿಹ್ನೆ ಬೇಡ. ಲೆಕ್ಕವನ್ನು ಕೊಟ್ಟರೆ ಪೈಥಾನ್ ಮೊದಲು ಲೆಕ್ಕ ಮಾಡಿ ಉತ್ತರ ತೋರಿಸುತ್ತದೆ. ಅದೇ ಲೆಕ್ಕವನ್ನು \" \" ಒಳಗೆ ಬರೆದರೆ ಅದು ಕೇವಲ ಪಠ್ಯ."
+      },
+      {
+       "type": "example",
+       "title": "ಲೆಕ್ಕ ಮತ್ತು ಪಠ್ಯದ ವ್ಯತ್ಯಾಸ",
+       "code": "print(25)\nprint(10 + 5)\nprint(\"10 + 5\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ಸಂಖ್ಯೆ 25 ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(25)"
+        },
+        {
+         "kn": "10 ಮತ್ತು 5 ರ ಮೊತ್ತವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(10 + 5)"
+        },
+        {
+         "kn": "\"10 + 5\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"10 + 5\")"
+        }
+       ],
+       "exId": "print.basics.3",
+       "output": "25\n15\n10 + 5"
+      },
+      {
+       "type": "h",
+       "text": "ಖಾಲಿ ಸಾಲು"
+      },
+      {
+       "type": "example",
+       "title": "ಏನೂ ಕೊಡದ print() ಖಾಲಿ ಸಾಲು ಮುದ್ರಿಸುತ್ತದೆ",
+       "code": "print(\"ಮೊದಲ ಸಾಲು\")\nprint()\nprint(\"ಮೂರನೇ ಸಾಲು\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "\"ಮೊದಲ ಸಾಲು\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಮೊದಲ ಸಾಲು\")"
+        },
+        {
+         "kn": "ಖಾಲಿ ಸಾಲನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print()"
+        },
+        {
+         "kn": "\"ಮೂರನೇ ಸಾಲು\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಮೂರನೇ ಸಾಲು\")"
+        }
+       ],
+       "exId": "print.basics.4",
+       "output": "ಮೊದಲ ಸಾಲು\n\nಮೂರನೇ ಸಾಲು"
+      },
+      {
+       "type": "mistake",
+       "title": "ಉದ್ಧರಣ ಚಿಹ್ನೆ ಇಲ್ಲದ ಪಠ್ಯ",
+       "code": "print(ನಮಸ್ಕಾರ)",
+       "fix": "ಪಠ್ಯವನ್ನು \" \" ಒಳಗೆ ಬರೆಯಿರಿ. ಉದ್ಧರಣ ಇಲ್ಲದಿದ್ದರೆ ಪೈಥಾನ್ ಅದನ್ನು ವೇರಿಯಬಲ್ ಹೆಸರೆಂದು ತಿಳಿಯುತ್ತದೆ.",
+       "fixedCode": "print(\"ನಮಸ್ಕಾರ\")",
+       "error": "NameError: name 'ನಮಸ್ಕಾರ' is not defined",
+       "fixedOutput": "ನಮಸ್ಕಾರ"
+      },
+      {
+       "type": "mistake",
+       "title": "ಆವರಣ ಇಲ್ಲದ print (ಹಳೆಯ Python 2 ಶೈಲಿ)",
+       "code": "print \"ನಮಸ್ಕಾರ\"",
+       "fix": "Python 3 ರಲ್ಲಿ print ಒಂದು ಫಂಕ್ಷನ್; ( ) ಬೇಕೇ ಬೇಕು.",
+       "fixedCode": "print(\"ನಮಸ್ಕಾರ\")",
+       "error": "SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?",
+       "fixedOutput": "ನಮಸ್ಕಾರ"
+      },
+      {
+       "type": "exercise",
+       "question": "ಪಠ್ಯ ಮುದ್ರಿಸಲು ಬೇಕಾದ ಚಿಹ್ನೆಗಳನ್ನು ತುಂಬಿ (ಒಂದು ಕಡೆ):",
+       "code": "print(____ಶುಭೋದಯ\")",
+       "answers": [
+        "\""
+       ],
+       "inputs": [],
+       "solutionOutput": "ಶುಭೋದಯ"
+      }
+     ]
+    },
+    {
+     "id": "many-values",
+     "title": "ಹಲವು ಮೌಲ್ಯಗಳು, sep ಮತ್ತು end",
+     "english": "Many values, sep and end",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "print() ಗೆ ಅಲ್ಪವಿರಾಮದಿಂದ (,) ಬೇರ್ಪಡಿಸಿ ಹಲವು ಮೌಲ್ಯಗಳನ್ನು ಕೊಡಬಹುದು. ಅವುಗಳ ನಡುವೆ ತಾನಾಗಿ ಒಂದು ಸ್ಪೇಸ್ ಬರುತ್ತದೆ. ಪಠ್ಯ ಮತ್ತು ಸಂಖ್ಯೆ ಎರಡನ್ನೂ ಹೀಗೆ ಒಟ್ಟಿಗೆ ತೋರಿಸಬಹುದು."
+      },
+      {
+       "type": "example",
+       "title": "ಪಠ್ಯ ಮತ್ತು ವೇರಿಯಬಲ್ ಒಟ್ಟಿಗೆ",
+       "code": "name = \"ರಾಮ್\"\nage = 15\nprint(\"ನನ್ನ ಹೆಸರು\", name)\nprint(\"ವಯಸ್ಸು:\", age, \"ವರ್ಷ\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ನೇಮ್ ಗೆ \"ರಾಮ್\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "name = \"ರಾಮ್\""
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ವಯಸ್ಸು ಗೆ ಸಂಖ್ಯೆ 15 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "age = 15"
+        },
+        {
+         "kn": "\"ನನ್ನ ಹೆಸರು\" ಮತ್ತು name ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ನನ್ನ ಹೆಸರು\", name)"
+        }
+       ],
+       "exId": "print.many-values.1",
+       "output": "ನನ್ನ ಹೆಸರು ರಾಮ್\nವಯಸ್ಸು: 15 ವರ್ಷ"
+      },
+      {
+       "type": "h",
+       "text": "sep — ಮೌಲ್ಯಗಳ ನಡುವೆ ಏನು?"
+      },
+      {
+       "type": "p",
+       "text": "sep= ಮೌಲ್ಯಗಳ ನಡುವಿನ ಸ್ಪೇಸ್ ಅನ್ನು ಬದಲಿಸುತ್ತದೆ. ದಿನಾಂಕ, ಸಮಯ, ಫೋನ್ ಸಂಖ್ಯೆಗಳನ್ನು ತೋರಿಸಲು ಉಪಯುಕ್ತ."
+      },
+      {
+       "type": "example",
+       "title": "sep ಬಳಕೆ",
+       "code": "print(11, 12, 2026, sep=\"/\")\nprint(\"10\", \"30\", sep=\":\")\nprint(\"a\", \"b\", \"c\", sep=\"\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "print.many-values.2",
+       "output": "11/12/2026\n10:30\nabc"
+      },
+      {
+       "type": "h",
+       "text": "end — ಸಾಲಿನ ಕೊನೆಯಲ್ಲಿ ಏನು?"
+      },
+      {
+       "type": "p",
+       "text": "ಸಾಮಾನ್ಯವಾಗಿ print() ಕೊನೆಯಲ್ಲಿ ಹೊಸ ಸಾಲಿಗೆ ಹೋಗುತ್ತದೆ. end=\" \" ಕೊಟ್ಟರೆ ಮುಂದಿನ print() ಅದೇ ಸಾಲಿನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತದೆ. ಲೂಪ್‌ನಲ್ಲಿ ಸಂಖ್ಯೆಗಳನ್ನು ಒಂದೇ ಸಾಲಿನಲ್ಲಿ ತೋರಿಸಲು ಇದನ್ನೇ ಬಳಸುತ್ತೇವೆ."
+      },
+      {
+       "type": "example",
+       "title": "end ಬಳಕೆ",
+       "code": "print(\"ಒಂದು\", end=\" \")\nprint(\"ಎರಡು\", end=\" \")\nprint(\"ಮೂರು\")\nprint(\"ಮುಗಿಯಿತು\", end=\"!\\n\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "print.many-values.3",
+       "output": "ಒಂದು ಎರಡು ಮೂರು\nಮುಗಿಯಿತು!"
+      },
+      {
+       "type": "exercise",
+       "question": "1-2-3 ಎಂದು ಮುದ್ರಿಸಲು ಖಾಲಿ ತುಂಬಿ:",
+       "code": "print(1, 2, 3, ____=\"-\")",
+       "answers": [
+        "sep"
+       ],
+       "inputs": [],
+       "solutionOutput": "1-2-3"
+      }
+     ]
+    },
+    {
+     "id": "special",
+     "title": "ವಿಶೇಷ ಅಕ್ಷರಗಳು ಮತ್ತು ಹಲವು ಸಾಲುಗಳು",
+     "english": "Escape characters and multi-line text",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಪಠ್ಯದೊಳಗೆ \\ (backslash) ನಂತರದ ಅಕ್ಷರಕ್ಕೆ ವಿಶೇಷ ಅರ್ಥ ಇರುತ್ತದೆ. ಇವುಗಳನ್ನು escape ಅಕ್ಷರಗಳು ಎನ್ನುತ್ತಾರೆ."
+      },
+      {
+       "type": "table",
+       "head": [
+        "ಬರೆಯುವುದು",
+        "ಅರ್ಥ"
+       ],
+       "rows": [
+        [
+         "\\n",
+         "ಹೊಸ ಸಾಲು"
+        ],
+        [
+         "\\t",
+         "ಟ್ಯಾಬ್ (ದೊಡ್ಡ ಸ್ಪೇಸ್)"
+        ],
+        [
+         "\\\"",
+         "ಪಠ್ಯದೊಳಗೆ \" ಚಿಹ್ನೆ"
+        ],
+        [
+         "\\\\",
+         "ಒಂದು \\ ಚಿಹ್ನೆ"
+        ]
+       ]
+      },
+      {
+       "type": "example",
+       "title": "\\n ಮತ್ತು \\t",
+       "code": "print(\"ಕನ್ನಡ\\nಗಣಿತ\\nವಿಜ್ಞಾನ\")\nprint(\"ಹೆಸರು\\tಅಂಕ\")\nprint(\"ರವಿ\\t85\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "print.special.1",
+       "output": "ಕನ್ನಡ\nಗಣಿತ\nವಿಜ್ಞಾನ\nಹೆಸರು\tಅಂಕ\nರವಿ\t85"
+      },
+      {
+       "type": "example",
+       "title": "ಪಠ್ಯದೊಳಗೆ ಉದ್ಧರಣ ಚಿಹ್ನೆ",
+       "code": "print(\"ಶಿಕ್ಷಕರು \\\"ಚೆನ್ನಾಗಿದೆ\\\" ಎಂದರು\")\nprint('ಅವನು \"ಹೌದು\" ಎಂದ')",
+       "inputs": [],
+       "algo": [],
+       "exId": "print.special.2",
+       "output": "ಶಿಕ್ಷಕರು \"ಚೆನ್ನಾಗಿದೆ\" ಎಂದರು\nಅವನು \"ಹೌದು\" ಎಂದ"
+      },
+      {
+       "type": "h",
+       "text": "ಮೂರು ಉದ್ಧರಣ ಚಿಹ್ನೆ — ಹಲವು ಸಾಲುಗಳ ಪಠ್ಯ"
+      },
+      {
+       "type": "example",
+       "title": "\"\"\" ... \"\"\" ಒಳಗೆ ಹಲವು ಸಾಲು",
+       "code": "print(\"\"\"ಕಲಿಕೆಮೇಟ್\nಕನ್ನಡದಲ್ಲಿ ಕೋಡಿಂಗ್\nಹ್ಯಾಪಿ ಕೋಡಿಂಗ್!\"\"\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "print.special.3",
+       "output": "ಕಲಿಕೆಮೇಟ್\nಕನ್ನಡದಲ್ಲಿ ಕೋಡಿಂಗ್\nಹ್ಯಾಪಿ ಕೋಡಿಂಗ್!"
+      },
+      {
+       "type": "h",
+       "text": "ಪಠ್ಯವನ್ನು ಪುನರಾವರ್ತಿಸುವುದು"
+      },
+      {
+       "type": "example",
+       "title": "* ನಿಂದ ಗೆರೆ ಎಳೆಯುವುದು",
+       "code": "print(\"=\" * 20)\nprint(\"   ಅಂಕಪಟ್ಟಿ\")\nprint(\"=\" * 20)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "\"=\" ಅನ್ನು 20 ಬಾರಿ ಮುದ್ರಿಸಿ",
+         "code": "print(\"=\" * 20)"
+        }
+       ],
+       "exId": "print.special.4",
+       "output": "====================\n   ಅಂಕಪಟ್ಟಿ\n===================="
+      },
+      {
+       "type": "exercise",
+       "question": "ಎರಡು ಸಾಲುಗಳಲ್ಲಿ ಮುದ್ರಿಸಲು ಹೊಸ ಸಾಲಿನ ಅಕ್ಷರ ತುಂಬಿ:",
+       "code": "print(\"ಮೇಲೆ____ಕೆಳಗೆ\")",
+       "answers": [
+        "\\n"
+       ],
+       "inputs": [],
+       "solutionOutput": "ಮೇಲೆ\nಕೆಳಗೆ"
+      }
+     ]
+    },
+    {
+     "id": "input",
+     "title": "input() — ಬಳಕೆದಾರರಿಂದ ಮಾಹಿತಿ",
+     "english": "input()",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "input() ಬಳಸಿದಾಗ ಪ್ರೋಗ್ರಾಂ ನಿಂತು, ಬಳಕೆದಾರರು ಟೈಪ್ ಮಾಡಿ Enter ಒತ್ತುವವರೆಗೆ ಕಾಯುತ್ತದೆ. ಆವರಣದೊಳಗಿನ ಸಂದೇಶ (prompt) ಏನು ಟೈಪ್ ಮಾಡಬೇಕು ಎಂದು ಹೇಳುತ್ತದೆ. ಬಂದ ಉತ್ತರವನ್ನು ವೇರಿಯಬಲ್‌ನಲ್ಲಿ ಇಡುತ್ತೇವೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಹೆಸರು ಕೇಳಿ ಸ್ವಾಗತಿಸುವುದು",
+       "code": "name = input(\"Enter name: \")\nprint(\"ನಮಸ್ಕಾರ\", name)",
+       "inputs": [
+        "ಸೀತಾ"
+       ],
+       "algo": [
+        {
+         "kn": "ಬಳಕೆದಾರರಿಂದ ಹೆಸರನ್ನು ಇನ್‌ಪುಟ್ ಆಗಿ ತೆಗೆದುಕೊಳ್ಳಿ",
+         "code": "name = input(\"Enter name: \")"
+        },
+        {
+         "kn": "\"ನಮಸ್ಕಾರ\" ಮತ್ತು name ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ನಮಸ್ಕಾರ\", name)"
+        }
+       ],
+       "exId": "print.input.1",
+       "output": "Enter name: ಸೀತಾ\nನಮಸ್ಕಾರ ಸೀತಾ"
+      },
+      {
+       "type": "note",
+       "kind": "warning",
+       "text": "input() ಯಾವಾಗಲೂ ಪಠ್ಯ (str) ಕೊಡುತ್ತದೆ — ಬಳಕೆದಾರರು 4 ಟೈಪ್ ಮಾಡಿದರೂ ಅದು \"4\". ಎರಡು ಪಠ್ಯಗಳನ್ನು + ಮಾಡಿದರೆ ಅವು ಅಂಟಿಕೊಳ್ಳುತ್ತವೆ: \"4\" + \"6\" = \"46\"."
+      },
+      {
+       "type": "example",
+       "title": "ಆರಂಭಿಕರ ಸಾಮಾನ್ಯ ಗೊಂದಲ: 4 + 6 = 46 ?",
+       "code": "a = input(\"a: \")\nb = input(\"b: \")\nprint(a + b)",
+       "inputs": [
+        "4",
+        "6"
+       ],
+       "algo": [],
+       "exId": "print.input.2",
+       "output": "a: 4\nb: 6\n46"
+      },
+      {
+       "type": "h",
+       "text": "ಸಂಖ್ಯೆಯಾಗಿ ಪಡೆಯುವುದು: int(input()) ಮತ್ತು float(input())"
+      },
+      {
+       "type": "p",
+       "text": "ಲೆಕ್ಕಕ್ಕೆ ಪಠ್ಯವನ್ನು int() (ಪೂರ್ಣಾಂಕ) ಅಥವಾ float() (ದಶಮಾಂಶ) ನಿಂದ ಸಂಖ್ಯೆಯಾಗಿಸಬೇಕು. ಸಾಮಾನ್ಯವಾಗಿ ಒಂದೇ ಸಾಲಿನಲ್ಲಿ int(input(...)) ಎಂದು ಬರೆಯುತ್ತೇವೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಬಳಕೆದಾರರ ಎರಡು ಸಂಖ್ಯೆಗಳ ಮೊತ್ತ",
+       "code": "a = int(input(\"Enter a: \"))\nb = int(input(\"Enter b: \"))\nsum = a + b\nprint(sum)",
+       "inputs": [
+        "4",
+        "6"
+       ],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಬಳಕೆದಾರರು ನೀಡುವ ಸಂಖ್ಯೆಯನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = int(input(\"Enter a: \"))"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಗೆ ಬಳಕೆದಾರರು ನೀಡುವ ಸಂಖ್ಯೆಯನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = int(input(\"Enter b: \"))"
+        },
+        {
+         "kn": "ಸಮ್ ಎನ್ನುವ ವೇರಿಯಬಲ್ ಗೆ ಎ ಮತ್ತು ಬಿ ಯನ್ನು ಕೂಡಿರುವ ಮೊತ್ತವನ್ನು ಹಾಕಿ",
+         "code": "sum = a + b"
+        },
+        {
+         "kn": "ಸಮ್ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(sum)"
+        }
+       ],
+       "exId": "print.input.3",
+       "output": "Enter a: 4\nEnter b: 6\n10"
+      },
+      {
+       "type": "example",
+       "title": "ದಶಮಾಂಶ ಸಂಖ್ಯೆ",
+       "code": "price = float(input(\"Enter price: \"))\nprint(\"ಮೂರರ ಬೆಲೆ:\", price * 3)",
+       "inputs": [
+        "12.5"
+       ],
+       "algo": [
+        {
+         "kn": "ಬಳಕೆದಾರರಿಂದ ದಶಮಾಂಶ ಸಂಖ್ಯೆ price ಅನ್ನು ಇನ್‌ಪುಟ್ ಆಗಿ ತೆಗೆದುಕೊಳ್ಳಿ",
+         "code": "price = float(input(\"Enter price: \"))"
+        }
+       ],
+       "exId": "print.input.4",
+       "output": "Enter price: 12.5\nಮೂರರ ಬೆಲೆ: 37.5"
+      },
+      {
+       "type": "mistake",
+       "title": "ದಶಮಾಂಶ ಸಂಖ್ಯೆಗೆ int()",
+       "code": "price = int(\"12.5\")",
+       "fix": "ದಶಮಾಂಶ ಇರುವ ಸಂಖ್ಯೆಗೆ float() ಬಳಸಿ.",
+       "fixedCode": "price = float(\"12.5\")\nprint(price)",
+       "error": "ValueError: invalid literal for int() with base 10: '12.5'",
+       "fixedOutput": "12.5"
+      },
+      {
+       "type": "exercise",
+       "question": "ಬಳಕೆದಾರರಿಂದ ಪೂರ್ಣ ಸಂಖ್ಯೆ ಪಡೆಯಲು ಖಾಲಿ ತುಂಬಿ:",
+       "code": "n = ____(input(\"n: \"))\nprint(n * 2)",
+       "answers": [
+        "int"
+       ],
+       "inputs": [
+        "7"
+       ],
+       "solutionOutput": "n: 7\n14"
+      }
+     ]
+    },
+    {
+     "id": "fstrings",
+     "title": "f-string — ಅಚ್ಚುಕಟ್ಟಾದ ಔಟ್‌ಪುಟ್",
+     "english": "f-strings",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಪಠ್ಯದ ಮುಂದೆ f ಬರೆದು, ಒಳಗೆ { } ನಲ್ಲಿ ವೇರಿಯಬಲ್ ಅಥವಾ ಲೆಕ್ಕ ಬರೆದರೆ ಅದರ ಮೌಲ್ಯ ಅಲ್ಲಿ ಬರುತ್ತದೆ. ಅಲ್ಪವಿರಾಮ ಅಥವಾ + ಗಿಂತ ಇದು ಓದಲು ಸುಲಭ ಮತ್ತು ಸ್ಪೇಸ್‌ಗಳ ಮೇಲೆ ಪೂರ್ಣ ನಿಯಂತ್ರಣ ಕೊಡುತ್ತದೆ."
+      },
+      {
+       "type": "example",
+       "title": "ವೇರಿಯಬಲ್ ಮತ್ತು ಲೆಕ್ಕ ಒಳಗೆ",
+       "code": "item = \"ಪುಸ್ತಕ\"\nprice = 40\nqty = 3\nprint(f\"{qty} {item} = {price * qty} ರೂಪಾಯಿ\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "print.fstrings.1",
+       "output": "3 ಪುಸ್ತಕ = 120 ರೂಪಾಯಿ"
+      },
+      {
+       "type": "h",
+       "text": "ದಶಮಾಂಶ ಸ್ಥಾನಗಳು"
+      },
+      {
+       "type": "p",
+       "text": "{x:.2f} ದಶಮಾಂಶದ ನಂತರ ಎರಡೇ ಅಂಕಿ ತೋರಿಸುತ್ತದೆ (ಸುತ್ತಿ). ಸರಾಸರಿ, ಶೇಕಡಾ, ಹಣದ ಲೆಕ್ಕಕ್ಕೆ ಉಪಯುಕ್ತ."
+      },
+      {
+       "type": "example",
+       "title": "ಸರಾಸರಿಯನ್ನು ಎರಡು ದಶಮಾಂಶಕ್ಕೆ",
+       "code": "total = 245\ncount = 3\naverage = total / count\nprint(average)\nprint(f\"ಸರಾಸರಿ: {average:.2f}\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "print.fstrings.2",
+       "output": "81.66666666666667\nಸರಾಸರಿ: 81.67"
+      },
+      {
+       "type": "example",
+       "title": "ಶೇಕಡಾ",
+       "code": "marks = 432\nout_of = 500\nprint(f\"ಶೇಕಡಾ: {marks / out_of * 100:.1f}%\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "print.fstrings.3",
+       "output": "ಶೇಕಡಾ: 86.4%"
+      },
+      {
+       "type": "note",
+       "kind": "tip",
+       "text": "ಹಳೆಯ ಪುಸ್ತಕಗಳಲ್ಲಿ \"{}\".format(x) ಅಥವಾ % ಶೈಲಿ ಕಾಣಬಹುದು. ಅವು ಈಗಲೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ; ಹೊಸ ಕೋಡ್‌ಗೆ f-string ಸುಲಭ."
+      },
+      {
+       "type": "exercise",
+       "question": "f-string ಮಾಡಲು ಪಠ್ಯದ ಮುಂದೆ ಬರಬೇಕಾದ ಅಕ್ಷರ:",
+       "code": "age = 15\nprint(____\"ವಯಸ್ಸು {age}\")",
+       "answers": [
+        "f"
+       ],
+       "inputs": [],
+       "solutionOutput": "ವಯಸ್ಸು 15"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "3.1 Using Python as a Calculator; 7.1 Fancier Output Formatting"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 2: Variables, expressions and statements"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 1: Python Basics (Your First Program)"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 5: Getting Started with Python"
+    },
+    {
+     "id": "cs50p",
+     "where": "Lecture 0: Functions, Variables"
+    },
+    {
+     "id": "kn_github",
+     "where": "Introduction, Basics"
+    }
+   ]
+  },
+  {
+   "id": "datatypes",
+   "title": "ಡೇಟಾಟೈಪ್",
+   "english": "Data types",
+   "icon": "🔢",
+   "level": "ಆರಂಭ",
+   "pdf": "datatypes.pdf",
+   "quiz": 2,
+   "practice": 2,
+   "intro": "ಪ್ರತಿ ಮೌಲ್ಯಕ್ಕೂ ಒಂದು ಪ್ರಕಾರ (type) ಇದೆ: ಪೂರ್ಣಾಂಕ, ದಶಮಾಂಶ, ಪಠ್ಯ, ಸತ್ಯ/ಸುಳ್ಳು... ಪ್ರಕಾರ ಆ ಮೌಲ್ಯದ ಮೇಲೆ ಏನು ಮಾಡಬಹುದು ಎಂದು ನಿರ್ಧರಿಸುತ್ತದೆ.",
+   "pages": [
+    {
+     "id": "intro",
+     "title": "ಡೇಟಾಟೈಪ್ ಪರಿಚಯ",
+     "english": "Data types introduction",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಕಂಪ್ಯೂಟರ್ 5 ಮತ್ತು \"5\" ಅನ್ನು ಬೇರೆ ಬೇರೆ ರೀತಿಯಲ್ಲಿ ನೋಡುತ್ತದೆ: ಮೊದಲನೆಯದು ಸಂಖ್ಯೆ — ಕೂಡಿಸಬಹುದು; ಎರಡನೆಯದು ಪಠ್ಯ — ಅಕ್ಷರದಂತೆ ಜೋಡಿಸಬಹುದು. ಮೌಲ್ಯದ ಈ ‘ಜಾತಿ’ಯೇ ಡೇಟಾಟೈಪ್."
+      },
+      {
+       "type": "table",
+       "head": [
+        "ಪ್ರಕಾರ",
+        "ಹೆಸರು",
+        "ಉದಾಹರಣೆ"
+       ],
+       "rows": [
+        [
+         "ಪೂರ್ಣಾಂಕ",
+         "int",
+         "15, -3, 0"
+        ],
+        [
+         "ದಶಮಾಂಶ ಸಂಖ್ಯೆ",
+         "float",
+         "3.14, -0.5"
+        ],
+        [
+         "ಪಠ್ಯ",
+         "str",
+         "\"ಕನ್ನಡ\", 'a'"
+        ],
+        [
+         "ಬೂಲಿಯನ್ (ಸತ್ಯ/ಸುಳ್ಳು)",
+         "bool",
+         "True, False"
+        ],
+        [
+         "ಪಟ್ಟಿ",
+         "list",
+         "[1, 2, 3]"
+        ],
+        [
+         "ಟ್ಯೂಪಲ್",
+         "tuple",
+         "(3, 4)"
+        ],
+        [
+         "ಡಿಕ್ಷನರಿ",
+         "dict",
+         "{\"ರವಿ\": 85}"
+        ],
+        [
+         "ಏನೂ ಇಲ್ಲ",
+         "NoneType",
+         "None"
+        ]
+       ]
+      },
+      {
+       "type": "h",
+       "text": "type() — ಪ್ರಕಾರ ತಿಳಿಯುವುದು"
+      },
+      {
+       "type": "example",
+       "title": "ಮೌಲ್ಯಗಳ ಪ್ರಕಾರ ನೋಡಿ",
+       "code": "print(type(15))\nprint(type(3.14))\nprint(type(\"ಕನ್ನಡ\"))\nprint(type(True))\nprint(type([1, 2, 3]))",
+       "inputs": [],
+       "algo": [],
+       "exId": "datatypes.intro.1",
+       "output": "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>\n<class 'list'>"
+      },
+      {
+       "type": "example",
+       "title": "ವೇರಿಯಬಲ್‌ನ ಪ್ರಕಾರ ಅದರ ಮೌಲ್ಯದ್ದು",
+       "code": "x = 10\nprint(type(x))\nx = \"ಹತ್ತು\"\nprint(type(x))",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎಕ್ಸ್ ಗೆ ಸಂಖ್ಯೆ 10 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "x = 10"
+        },
+        {
+         "kn": "x ನ ಪ್ರಕಾರವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(type(x))"
+        }
+       ],
+       "exId": "datatypes.intro.2",
+       "output": "<class 'int'>\n<class 'str'>"
+      },
+      {
+       "type": "note",
+       "kind": "note",
+       "text": "ಪೈಥಾನ್‌ನಲ್ಲಿ ವೇರಿಯಬಲ್‌ಗೆ ಪ್ರಕಾರವನ್ನು ಮೊದಲೇ ಹೇಳಬೇಕಿಲ್ಲ — ಕೊಟ್ಟ ಮೌಲ್ಯದಿಂದ ಪೈಥಾನ್ ತಾನೇ ತಿಳಿಯುತ್ತದೆ (dynamic typing)."
+      },
+      {
+       "type": "exercise",
+       "question": "3.5 ರ ಪ್ರಕಾರ ತಿಳಿಯಲು ಫಂಕ್ಷನ್ ತುಂಬಿ:",
+       "code": "print(____(3.5))",
+       "answers": [
+        "type"
+       ],
+       "inputs": [],
+       "solutionOutput": "<class 'float'>"
+      }
+     ]
+    },
+    {
+     "id": "numbers",
+     "title": "ಸಂಖ್ಯೆಗಳು: int ಮತ್ತು float",
+     "english": "Numbers",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "int ದಶಮಾಂಶ ಇಲ್ಲದ ಪೂರ್ಣ ಸಂಖ್ಯೆ — ಎಷ್ಟು ದೊಡ್ಡದಾದರೂ ಸರಿ. float ಬಿಂದು ಇರುವ ಸಂಖ್ಯೆ. ಒಂದು ಲೆಕ್ಕದಲ್ಲಿ int ಮತ್ತು float ಸೇರಿದರೆ ಉತ್ತರ float ಆಗುತ್ತದೆ."
+      },
+      {
+       "type": "example",
+       "title": "int ಮತ್ತು float",
+       "code": "students = 42\nheight = 1.65\nprint(students, type(students))\nprint(height, type(height))\nprint(students + height)",
+       "inputs": [],
+       "algo": [],
+       "exId": "datatypes.numbers.1",
+       "output": "42 <class 'int'>\n1.65 <class 'float'>\n43.65"
+      },
+      {
+       "type": "example",
+       "title": "/ ಯಾವಾಗಲೂ float ಕೊಡುತ್ತದೆ",
+       "code": "print(10 / 2)\nprint(7 / 2)\nprint(7 // 2)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "10 ಅನ್ನು 2 ರಿಂದ ಭಾಗಿಸಿ ಮುದ್ರಿಸಿ",
+         "code": "print(10 / 2)"
+        },
+        {
+         "kn": "7 ಅನ್ನು 2 ರಿಂದ ಭಾಗಿಸಿ ಮುದ್ರಿಸಿ",
+         "code": "print(7 / 2)"
+        }
+       ],
+       "exId": "datatypes.numbers.2",
+       "output": "5.0\n3.5\n3"
+      },
+      {
+       "type": "example",
+       "title": "ತುಂಬಾ ದೊಡ್ಡ ಪೂರ್ಣಾಂಕ ಕೂಡ ಸರಿ",
+       "code": "print(2 ** 100)",
+       "inputs": [],
+       "algo": [],
+       "exId": "datatypes.numbers.3",
+       "output": "1267650600228229401496703205376"
+      },
+      {
+       "type": "h",
+       "text": "float ಸ್ವಲ್ಪ ಅಂದಾಜು"
+      },
+      {
+       "type": "p",
+       "text": "ಕಂಪ್ಯೂಟರ್ ದಶಮಾಂಶಗಳನ್ನು ಎರಡರ ಆಧಾರದಲ್ಲಿ ಇಡುವುದರಿಂದ ಕೆಲವು ಉತ್ತರಗಳು ಸ್ವಲ್ಪ ಬೇರೆ ಕಾಣುತ್ತವೆ. ಇದು ಪೈಥಾನ್‌ನ ತಪ್ಪಲ್ಲ; round() ಬಳಸಿ."
+      },
+      {
+       "type": "example",
+       "title": "0.1 + 0.2",
+       "code": "print(0.1 + 0.2)\nprint(round(0.1 + 0.2, 2))",
+       "inputs": [],
+       "algo": [],
+       "exId": "datatypes.numbers.4",
+       "output": "0.30000000000000004\n0.3"
+      },
+      {
+       "type": "exercise",
+       "question": "7 ಅನ್ನು 2 ರಿಂದ ಪೂರ್ಣಾಂಕ ಭಾಗ (ಉತ್ತರ 3) ಮಾಡುವ ನಿರ್ವಾಹಕ ತುಂಬಿ:",
+       "code": "print(7 ____ 2)",
+       "answers": [
+        "//"
+       ],
+       "inputs": [],
+       "solutionOutput": "3"
+      }
+     ]
+    },
+    {
+     "id": "strings",
+     "title": "ಪಠ್ಯ (str) ಮೂಲಗಳು",
+     "english": "Strings basics",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಸ್ಟ್ರಿಂಗ್ ಎಂದರೆ ಅಕ್ಷರಗಳ ಸರಣಿ. \" \" ಅಥವಾ ' ' ಒಳಗೆ. len() ಅಕ್ಷರಗಳ ಸಂಖ್ಯೆ ಕೊಡುತ್ತದೆ; + ಜೋಡಿಸುತ್ತದೆ; * ಪುನರಾವರ್ತಿಸುತ್ತದೆ. (ವಿವರವಾಗಿ ‘ಸ್ಟ್ರಿಂಗ್‌ಗಳು’ ಅಧ್ಯಾಯದಲ್ಲಿ.)"
+      },
+      {
+       "type": "example",
+       "title": "ಸ್ಟ್ರಿಂಗ್ ಮೇಲೆ ಮೂಲ ಕೆಲಸಗಳು",
+       "code": "first = \"ಕಲಿಕೆ\"\nsecond = \"ಮೇಟ್\"\nprint(first + second)\nprint(len(\"Python\"))\nprint(\"ಹಾ\" * 3)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ first ಗೆ \"ಕಲಿಕೆ\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "first = \"ಕಲಿಕೆ\""
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ second ಗೆ \"ಮೇಟ್\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "second = \"ಮೇಟ್\""
+        },
+        {
+         "kn": "first + second ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(first + second)"
+        }
+       ],
+       "exId": "datatypes.strings.1",
+       "output": "ಕಲಿಕೆಮೇಟ್\n6\nಹಾಹಾಹಾ"
+      },
+      {
+       "type": "note",
+       "kind": "note",
+       "text": "ಕನ್ನಡ ಅಕ್ಷರಗಳು ಹಲವು ಯೂನಿಕೋಡ್ ಭಾಗಗಳಿಂದ ಮಾಡಿರುವುದರಿಂದ len(\"ಕನ್ನಡ\") 5 ಆಗುತ್ತದೆ, 3 ಅಲ್ಲ: ಕ + ನ + ್ + ನ + ಡ."
+      },
+      {
+       "type": "example",
+       "title": "ಕನ್ನಡ ಪದದ ಉದ್ದ",
+       "code": "print(len(\"ಕನ್ನಡ\"))\nprint(list(\"ಕನ್ನಡ\"))",
+       "inputs": [],
+       "algo": [],
+       "exId": "datatypes.strings.2",
+       "output": "5\n['ಕ', 'ನ', '್', 'ನ', 'ಡ']"
+      },
+      {
+       "type": "exercise",
+       "question": "ಪದದ ಅಕ್ಷರಗಳ ಸಂಖ್ಯೆ ತಿಳಿಯಲು ಫಂಕ್ಷನ್ ತುಂಬಿ:",
+       "code": "print(____(\"ಪೈಥಾನ್\"))",
+       "answers": [
+        "len"
+       ],
+       "inputs": [],
+       "solutionOutput": "6"
+      }
+     ]
+    },
+    {
+     "id": "booleans",
+     "title": "ಬೂಲಿಯನ್: True ಮತ್ತು False",
+     "english": "Booleans",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "bool ಪ್ರಕಾರಕ್ಕೆ ಎರಡೇ ಮೌಲ್ಯಗಳು: True (ಸತ್ಯ) ಮತ್ತು False (ಸುಳ್ಳು). ಹೋಲಿಕೆಗಳು (>, <, ==) ಬೂಲಿಯನ್ ಉತ್ತರ ಕೊಡುತ್ತವೆ, ಮತ್ತು if, while ಇವುಗಳನ್ನೇ ಬಳಸಿ ನಿರ್ಧರಿಸುತ್ತವೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಹೋಲಿಕೆಯ ಉತ್ತರ ಬೂಲಿಯನ್",
+       "code": "print(10 > 5)\nprint(10 == 5)\nage = 17\nis_adult = age >= 18\nprint(is_adult, type(is_adult))",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ವಯಸ್ಸು ಗೆ ಸಂಖ್ಯೆ 17 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "age = 17"
+        }
+       ],
+       "exId": "datatypes.booleans.1",
+       "output": "True\nFalse\nFalse <class 'bool'>"
+      },
+      {
+       "type": "h",
+       "text": "ಯಾವುದು True, ಯಾವುದು False?"
+      },
+      {
+       "type": "p",
+       "text": "bool() ಯಾವುದೇ ಮೌಲ್ಯವನ್ನು True/False ಆಗಿಸುತ್ತದೆ. 0, ಖಾಲಿ ಪಠ್ಯ \"\", ಖಾಲಿ ಪಟ್ಟಿ [], None — ಇವು False; ಉಳಿದವೆಲ್ಲ True."
+      },
+      {
+       "type": "example",
+       "title": "bool() ಪರೀಕ್ಷೆ",
+       "code": "print(bool(0), bool(7))\nprint(bool(\"\"), bool(\"ಹೌದು\"))\nprint(bool([]), bool([1]))",
+       "inputs": [],
+       "algo": [],
+       "exId": "datatypes.booleans.2",
+       "output": "False True\nFalse True\nFalse True"
+      },
+      {
+       "type": "note",
+       "kind": "warning",
+       "text": "True ಮತ್ತು False ಮೊದಲಕ್ಷರ ದೊಡ್ಡದು. true ಎಂದು ಬರೆದರೆ NameError."
+      },
+      {
+       "type": "exercise",
+       "question": "5 == 5 ರ ಉತ್ತರ ಏನು? (True ಅಥವಾ False)",
+       "code": "answer = ____\nprint(answer == (5 == 5))",
+       "answers": [
+        "True"
+       ],
+       "inputs": [],
+       "solutionOutput": "True"
+      }
+     ]
+    },
+    {
+     "id": "casting",
+     "title": "ಪ್ರಕಾರ ಬದಲಾವಣೆ (Casting)",
+     "english": "Type conversion",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "int(), float(), str(), bool() ಒಂದು ಪ್ರಕಾರವನ್ನು ಇನ್ನೊಂದಕ್ಕೆ ಬದಲಿಸುತ್ತವೆ. input() ನಿಂದ ಬಂದ ಪಠ್ಯವನ್ನು ಸಂಖ್ಯೆ ಮಾಡಲು ಮತ್ತು ಸಂಖ್ಯೆಯನ್ನು ಪಠ್ಯಕ್ಕೆ ಜೋಡಿಸಲು ಇವು ಬೇಕು."
+      },
+      {
+       "type": "example",
+       "title": "ಪಠ್ಯ → ಸಂಖ್ಯೆ",
+       "code": "a = \"25\"\nprint(int(a) + 5)\nprint(float(\"3.5\") * 2)",
+       "inputs": [],
+       "algo": [],
+       "exId": "datatypes.casting.1",
+       "output": "30\n7.0"
+      },
+      {
+       "type": "example",
+       "title": "ಸಂಖ್ಯೆ → ಪಠ್ಯ",
+       "code": "age = 15\nprint(\"ವಯಸ್ಸು \" + str(age))",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ವಯಸ್ಸು ಗೆ ಸಂಖ್ಯೆ 15 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "age = 15"
+        }
+       ],
+       "exId": "datatypes.casting.2",
+       "output": "ವಯಸ್ಸು 15"
+      },
+      {
+       "type": "example",
+       "title": "float → int ದಶಮಾಂಶವನ್ನು ಕತ್ತರಿಸುತ್ತದೆ (ಸುತ್ತುವುದಿಲ್ಲ)",
+       "code": "print(int(9.99))\nprint(round(9.99))",
+       "inputs": [],
+       "algo": [],
+       "exId": "datatypes.casting.3",
+       "output": "9\n10"
+      },
+      {
+       "type": "mistake",
+       "title": "ಪಠ್ಯಕ್ಕೆ ಸಂಖ್ಯೆಯನ್ನು + ಮಾಡುವುದು",
+       "code": "age = 15\nprint(\"ವಯಸ್ಸು \" + age)",
+       "fix": "str(age) ಮಾಡಿ, ಅಥವಾ ಅಲ್ಪವಿರಾಮ ಬಳಸಿ.",
+       "fixedCode": "age = 15\nprint(\"ವಯಸ್ಸು \" + str(age))",
+       "error": "TypeError: can only concatenate str (not \"int\") to str",
+       "fixedOutput": "ವಯಸ್ಸು 15"
+      },
+      {
+       "type": "mistake",
+       "title": "ಸಂಖ್ಯೆ ಅಲ್ಲದ ಪಠ್ಯವನ್ನು int() ಮಾಡುವುದು",
+       "code": "n = int(\"ಹತ್ತು\")",
+       "fix": "int() ಗೆ ಅಂಕಿಗಳಿರುವ ಪಠ್ಯ ಮಾತ್ರ ಕೊಡಿ.",
+       "fixedCode": "n = int(\"10\")\nprint(n)",
+       "error": "ValueError: invalid literal for int() with base 10: 'ಹತ್ತು'",
+       "fixedOutput": "10"
+      },
+      {
+       "type": "exercise",
+       "question": "ಸಂಖ್ಯೆಯನ್ನು ಪಠ್ಯವಾಗಿಸುವ ಫಂಕ್ಷನ್ ತುಂಬಿ:",
+       "code": "n = 7\nprint(\"ಸಂಖ್ಯೆ \" + ____(n))",
+       "answers": [
+        "str"
+       ],
+       "inputs": [],
+       "solutionOutput": "ಸಂಖ್ಯೆ 7"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "3.1.1 Numbers; 3.1.2 Text"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 1 (Values and types); Chapter 2"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 1: The Integer, Floating-Point, and String Data Types"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 5: Getting Started with Python (Data Types)"
+    },
+    {
+     "id": "pcc",
+     "where": "Chapter 2: Variables and Simple Data Types"
+    }
+   ]
+  },
+  {
+   "id": "variables",
+   "title": "ವೇರಿಯಬಲ್",
+   "english": "Variables",
+   "icon": "📦",
+   "level": "ಆರಂಭ",
+   "pdf": "variables.pdf",
+   "quiz": 3,
+   "practice": 3,
+   "intro": "ವೇರಿಯಬಲ್ ಎಂದರೆ ಮೌಲ್ಯವನ್ನು ಇಡುವ ಹೆಸರಿನ ಪೆಟ್ಟಿಗೆ. ಒಮ್ಮೆ ಇಟ್ಟು, ಹೆಸರಿನಿಂದ ಮತ್ತೆ ಮತ್ತೆ ಬಳಸಬಹುದು ಮತ್ತು ಬದಲಿಸಬಹುದು.",
+   "pages": [
+    {
+     "id": "create",
+     "title": "ವೇರಿಯಬಲ್ ರಚಿಸುವುದು",
+     "english": "Creating variables",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "= ಚಿಹ್ನೆ ‘ಸಮ’ ಅಲ್ಲ — ‘ನಿಯೋಜಿಸು’ (assign). ಬಲಗಡೆಯ ಮೌಲ್ಯವನ್ನು ಎಡಗಡೆಯ ಹೆಸರಿನ ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ ಇಡು ಎಂದು ಅರ್ಥ. ಪೈಥಾನ್‌ನಲ್ಲಿ ವೇರಿಯಬಲ್ ಅನ್ನು ಮೊದಲೇ ಘೋಷಿಸಬೇಕಿಲ್ಲ; ಮೊದಲ ಬಾರಿ ಮೌಲ್ಯ ಕೊಟ್ಟಾಗಲೇ ಅದು ಹುಟ್ಟುತ್ತದೆ."
+      },
+      {
+       "type": "example",
+       "title": "ವೇರಿಯಬಲ್‌ಗೆ ಮೌಲ್ಯ ನಿಯೋಜಿಸಿ ಮುದ್ರಿಸುವುದು",
+       "code": "a = 10\nprint(a)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಸಂಖ್ಯೆ ಹತ್ತನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = 10"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(a)"
+        }
+       ],
+       "exId": "variables.create.1",
+       "output": "10"
+      },
+      {
+       "type": "example",
+       "title": "ಬೇರೆ ಬೇರೆ ಪ್ರಕಾರದ ವೇರಿಯಬಲ್‌ಗಳು",
+       "code": "name = \"ಅನು\"\nage = 14\nheight = 1.52\nis_student = True\nprint(name, age, height, is_student)",
+       "inputs": [],
+       "algo": [],
+       "exId": "variables.create.2",
+       "output": "ಅನು 14 1.52 True"
+      },
+      {
+       "type": "h",
+       "text": "ವೇರಿಯಬಲ್ ಬಳಸಿ ಲೆಕ್ಕ"
+      },
+      {
+       "type": "example",
+       "title": "ಸೆಲ್ಸಿಯಸ್‌ನಿಂದ ಕೆಲ್ವಿನ್",
+       "code": "celsius = 30\nkelvin = celsius + 273\nprint(kelvin)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಸೆಲ್ಸಿಯಸ್ ಗೆ ಸಂಖ್ಯೆ ಮೂವತ್ತನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "celsius = 30"
+        },
+        {
+         "kn": "ಕೆಲ್ವಿನ್ =  ಸೆಲ್ಸಿಯಸ್ + 273",
+         "code": "kelvin = celsius + 273"
+        },
+        {
+         "kn": "ಕೆಲ್ವಿನ್   ಮುದ್ರಿಸಿ",
+         "code": "print(kelvin)"
+        }
+       ],
+       "exId": "variables.create.3",
+       "output": "303"
+      },
+      {
+       "type": "mistake",
+       "title": "ಮೌಲ್ಯ ಕೊಡುವ ಮುನ್ನ ಬಳಸುವುದು",
+       "code": "print(total)\ntotal = 50",
+       "fix": "ಮೊದಲು ಮೌಲ್ಯ ನಿಯೋಜಿಸಿ, ನಂತರ ಬಳಸಿ — ಪೈಥಾನ್ ಮೇಲಿನಿಂದ ಕೆಳಗೆ ಓದುತ್ತದೆ.",
+       "fixedCode": "total = 50\nprint(total)",
+       "error": "NameError: name 'total' is not defined",
+       "fixedOutput": "50"
+      },
+      {
+       "type": "exercise",
+       "question": "x ಗೆ 5 ನಿಯೋಜಿಸುವ ಚಿಹ್ನೆ ತುಂಬಿ:",
+       "code": "x ____ 5\nprint(x)",
+       "answers": [
+        "="
+       ],
+       "inputs": [],
+       "solutionOutput": "5"
+      }
+     ]
+    },
+    {
+     "id": "names",
+     "title": "ವೇರಿಯಬಲ್ ಹೆಸರಿನ ನಿಯಮಗಳು",
+     "english": "Variable names",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "ಅಕ್ಷರ ಅಥವಾ _ ಯಿಂದ ಶುರುವಾಗಬೇಕು — ಸಂಖ್ಯೆಯಿಂದ ಅಲ್ಲ (2marks ತಪ್ಪು, marks2 ಸರಿ)",
+        "ಅಕ್ಷರ, ಅಂಕಿ, _ ಮಾತ್ರ — ಸ್ಪೇಸ್ ಅಥವಾ - ಬೇಡ (total marks ತಪ್ಪು, total_marks ಸರಿ)",
+        "ದೊಡ್ಡಕ್ಷರ/ಸಣ್ಣಕ್ಷರ ಬೇರೆ: age, Age, AGE ಮೂರು ಬೇರೆ ವೇರಿಯಬಲ್‌ಗಳು",
+        "if, for, while, print ಮುಂತಾದ ಪೈಥಾನ್ ಪದಗಳನ್ನು (keywords) ಹೆಸರಾಗಿ ಬಳಸಬೇಡಿ"
+       ]
+      },
+      {
+       "type": "example",
+       "title": "ಸರಿಯಾದ ಹೆಸರುಗಳು",
+       "code": "student_name = \"ರವಿ\"\nmarks2 = 88\n_count = 3\nprint(student_name, marks2, _count)",
+       "inputs": [],
+       "algo": [],
+       "exId": "variables.names.1",
+       "output": "ರವಿ 88 3"
+      },
+      {
+       "type": "mistake",
+       "title": "ಸಂಖ್ಯೆಯಿಂದ ಶುರುವಾಗುವ ಹೆಸರು",
+       "code": "2marks = 88",
+       "fix": "ಅಕ್ಷರದಿಂದ ಶುರು ಮಾಡಿ: marks2",
+       "fixedCode": "marks2 = 88\nprint(marks2)",
+       "error": "SyntaxError: invalid decimal literal",
+       "fixedOutput": "88"
+      },
+      {
+       "type": "mistake",
+       "title": "ಹೆಸರಿನಲ್ಲಿ ಸ್ಪೇಸ್",
+       "code": "total marks = 88",
+       "fix": "ಸ್ಪೇಸ್ ಬದಲು _ ಬಳಸಿ: total_marks",
+       "fixedCode": "total_marks = 88\nprint(total_marks)",
+       "error": "SyntaxError: invalid syntax",
+       "fixedOutput": "88"
+      },
+      {
+       "type": "note",
+       "kind": "tip",
+       "text": "ಅರ್ಥವಿರುವ ಹೆಸರು ಕೊಡಿ: x ಗಿಂತ marks, a ಗಿಂತ area ಓದಲು ಸುಲಭ. ಪೈಥಾನ್‌ನಲ್ಲಿ ಪದಗಳನ್ನು _ ನಿಂದ ಜೋಡಿಸುವುದು ರೂಢಿ (snake_case)."
+      },
+      {
+       "type": "exercise",
+       "question": "‘ಒಟ್ಟು ಅಂಕ’ಕ್ಕೆ ಸರಿಯಾದ ವೇರಿಯಬಲ್ ಹೆಸರು ತುಂಬಿ:",
+       "code": "____ = 450\nprint(total_marks)",
+       "answers": [
+        "total_marks"
+       ],
+       "inputs": [],
+       "solutionOutput": "450"
+      }
+     ]
+    },
+    {
+     "id": "multiple",
+     "title": "ಹಲವು ವೇರಿಯಬಲ್‌ಗಳಿಗೆ ಒಮ್ಮೆಲೇ",
+     "english": "Assigning many values",
+     "blocks": [
+      {
+       "type": "example",
+       "title": "ಒಂದೇ ಸಾಲಿನಲ್ಲಿ ಹಲವು ಮೌಲ್ಯ",
+       "code": "x, y, z = 4, 5, 6\nprint(x, y, z)",
+       "inputs": [],
+       "algo": [],
+       "exId": "variables.multiple.1",
+       "output": "4 5 6"
+      },
+      {
+       "type": "example",
+       "title": "ಹಲವು ವೇರಿಯಬಲ್‌ಗಳಿಗೆ ಒಂದೇ ಮೌಲ್ಯ",
+       "code": "a = b = c = 0\nprint(a, b, c)",
+       "inputs": [],
+       "algo": [],
+       "exId": "variables.multiple.2",
+       "output": "0 0 0"
+      },
+      {
+       "type": "example",
+       "title": "ಪಟ್ಟಿಯನ್ನು ಬಿಡಿಸುವುದು (unpacking)",
+       "code": "marks = [78, 85, 92]\nkannada, maths, science = marks\nprint(maths)",
+       "inputs": [],
+       "algo": [],
+       "exId": "variables.multiple.3",
+       "output": "85"
+      },
+      {
+       "type": "note",
+       "kind": "note",
+       "text": "ಎಡಗಡೆಯ ಹೆಸರುಗಳ ಸಂಖ್ಯೆ ಮತ್ತು ಬಲಗಡೆಯ ಮೌಲ್ಯಗಳ ಸಂಖ್ಯೆ ಸಮವಾಗಿರಬೇಕು."
+      },
+      {
+       "type": "mistake",
+       "title": "ಸಂಖ್ಯೆ ಹೊಂದದಿರುವುದು",
+       "code": "x, y = 1, 2, 3",
+       "fix": "ಮೂರು ಮೌಲ್ಯಕ್ಕೆ ಮೂರು ಹೆಸರು ಕೊಡಿ.",
+       "fixedCode": "x, y, z = 1, 2, 3\nprint(x, y, z)",
+       "error": "ValueError: too many values to unpack (expected 2)",
+       "fixedOutput": "1 2 3"
+      },
+      {
+       "type": "exercise",
+       "question": "ಮೂರು ವೇರಿಯಬಲ್‌ಗಳಿಗೆ ಒಮ್ಮೆಲೇ ಮೌಲ್ಯ ಕೊಡಲು ಖಾಲಿ ತುಂಬಿ:",
+       "code": "p, q, ____ = 1, 2, 3\nprint(r)",
+       "answers": [
+        "r"
+       ],
+       "inputs": [],
+       "solutionOutput": "3"
+      }
+     ]
+    },
+    {
+     "id": "update",
+     "title": "ಮೌಲ್ಯ ಬದಲಿಸುವುದು ಮತ್ತು ಅದಲು-ಬದಲು",
+     "english": "Updating and swapping",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ವೇರಿಯಬಲ್‌ಗೆ ಹೊಸ ಮೌಲ್ಯ ಕೊಟ್ಟರೆ ಹಳೆಯದು ಹೋಗುತ್ತದೆ. ತನ್ನದೇ ಹಳೆಯ ಮೌಲ್ಯ ಬಳಸಿ ಹೊಸದು ಮಾಡಬಹುದು: count = count + 1. ಇದರ ಚಿಕ್ಕ ರೂಪ count += 1."
+      },
+      {
+       "type": "example",
+       "title": "ಹಳೆಯ ಮೌಲ್ಯದಿಂದ ಹೊಸದು",
+       "code": "score = 10\nscore = score + 5\nprint(score)\nscore += 5\nprint(score)\nscore *= 2\nprint(score)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಸ್ಕೋರ್ ಗೆ ಸಂಖ್ಯೆ 10 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "score = 10"
+        },
+        {
+         "kn": "ಸ್ಕೋರ್ ಗೆ 5 ಅನ್ನು ಕೂಡಿಸಿ",
+         "code": "score += 5"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಸ್ಕೋರ್ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(score)"
+        }
+       ],
+       "exId": "variables.update.1",
+       "output": "15\n20\n40"
+      },
+      {
+       "type": "h",
+       "text": "ಎರಡು ವೇರಿಯಬಲ್‌ಗಳ ಅದಲು-ಬದಲು (swap)"
+      },
+      {
+       "type": "p",
+       "text": "ಸಾಮಾನ್ಯ ವಿಧಾನ ಮೂರನೇ ತಾತ್ಕಾಲಿಕ ವೇರಿಯಬಲ್ ಬಳಸುತ್ತದೆ. ಪೈಥಾನ್‌ನಲ್ಲಿ a, b = b, a ಒಂದೇ ಸಾಲು ಸಾಕು."
+      },
+      {
+       "type": "example",
+       "title": "ತಾತ್ಕಾಲಿಕ ವೇರಿಯಬಲ್‌ನಿಂದ",
+       "code": "a = 5\nb = 9\ntemp = a\na = b\nb = temp\nprint(a, b)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಸಂಖ್ಯೆ 5 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = 5"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಗೆ ಸಂಖ್ಯೆ 9 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = 9"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಟೆಂಪ್ ಗೆ a ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "temp = a"
+        },
+        {
+         "kn": "a ಗೆ b ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = b"
+        },
+        {
+         "kn": "b ಗೆ temp ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = temp"
+        },
+        {
+         "kn": "a ಮತ್ತು b ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(a, b)"
+        }
+       ],
+       "exId": "variables.update.2",
+       "output": "9 5"
+      },
+      {
+       "type": "example",
+       "title": "ಪೈಥಾನ್ ವಿಧಾನ",
+       "code": "a = 5\nb = 9\na, b = b, a\nprint(a, b)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಸಂಖ್ಯೆ 5 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = 5"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಗೆ ಸಂಖ್ಯೆ 9 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = 9"
+        },
+        {
+         "kn": "a ಮತ್ತು b ಅನ್ನು ಸ್ವಾಪ್ ಮಾಡಿ",
+         "code": "a, b = b, a"
+        },
+        {
+         "kn": "a ಮತ್ತು b ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(a, b)"
+        }
+       ],
+       "exId": "variables.update.3",
+       "output": "9 5"
+      },
+      {
+       "type": "exercise",
+       "question": "count ಅನ್ನು 1 ರಿಂದ ಹೆಚ್ಚಿಸುವ ಚಿಕ್ಕ ರೂಪ ತುಂಬಿ:",
+       "code": "count = 0\ncount ____ 1\nprint(count)",
+       "answers": [
+        "+="
+       ],
+       "inputs": [],
+       "solutionOutput": "1"
+      }
+     ]
+    },
+    {
+     "id": "constants",
+     "title": "ಸ್ಥಿರಾಂಕಗಳು ಮತ್ತು ಒಳ್ಳೆಯ ಅಭ್ಯಾಸ",
+     "english": "Constants and good habits",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಬದಲಾಗಬಾರದ ಮೌಲ್ಯಗಳನ್ನು (ಉದಾ: ಪೈ, ತೆರಿಗೆ ಶೇಕಡಾ) ದೊಡ್ಡಕ್ಷರದ ಹೆಸರಿನಲ್ಲಿ ಇಡುವುದು ರೂಢಿ. ಪೈಥಾನ್ ಇದನ್ನು ತಡೆಯುವುದಿಲ್ಲ; ಇದು ಓದುವವರಿಗೆ ಸೂಚನೆ."
+      },
+      {
+       "type": "example",
+       "title": "ವೃತ್ತದ ಸುತ್ತಳತೆ",
+       "code": "PI = 3.14\nradius = 7\ncircumference = 2 * PI * radius\nprint(circumference)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ರೇಡಿಯಸ್ ಗೆ ಸಂಖ್ಯೆ 7 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "radius = 7"
+        }
+       ],
+       "exId": "variables.constants.1",
+       "output": "43.96"
+      },
+      {
+       "type": "example",
+       "title": "ಸರಳ ಬಡ್ಡಿ",
+       "code": "p = 10000\nt = 2\nr = 5\ninterest = p * t * r / 100\nprint(interest)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಪಿ ಗೆ ಸಂಖ್ಯೆ 10000 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "p = 10000"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಟಿ ಗೆ ಸಂಖ್ಯೆ 2 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "t = 2"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಆರ್ ಗೆ ಸಂಖ್ಯೆ 5 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "r = 5"
+        },
+        {
+         "kn": "ಬಡ್ಡಿ= (ಪಿ*ಟಿ*ಆರ್)/100",
+         "code": "interest = p * t * r / 100"
+        },
+        {
+         "kn": "ಬಡ್ಡಿ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(interest)"
+        }
+       ],
+       "exId": "variables.constants.2",
+       "output": "1000.0"
+      },
+      {
+       "type": "note",
+       "kind": "tip",
+       "text": "ಒಂದು ವೇರಿಯಬಲ್‌ಗೆ ಒಂದೇ ಅರ್ಥ ಇರಲಿ. total ನಲ್ಲಿ ಮೊದಲು ಅಂಕ, ನಂತರ ಹೆಸರು ಇಡಬೇಡಿ — ಗೊಂದಲವಾಗುತ್ತದೆ."
+      },
+      {
+       "type": "exercise",
+       "question": "ಪೈ ಸ್ಥಿರಾಂಕಕ್ಕೆ ರೂಢಿಯ ಹೆಸರು ತುಂಬಿ:",
+       "code": "____ = 3.14\nprint(PI * 2)",
+       "answers": [
+        "PI"
+       ],
+       "inputs": [],
+       "solutionOutput": "6.28"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "3.1.1 Numbers (variables and =)"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 2: Variables, expressions and statements"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 1: Storing Values in Variables"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 5: Getting Started with Python (Variables)"
+    },
+    {
+     "id": "pcc",
+     "where": "Chapter 2: Variables and Simple Data Types"
+    },
+    {
+     "id": "guvi",
+     "where": "Variables section"
+    }
+   ]
+  },
+  {
+   "id": "operators",
+   "title": "ನಿರ್ವಾಹಕಗಳು",
+   "english": "Operators",
+   "icon": "➗",
+   "level": "ಆರಂಭ",
+   "pdf": "operators.pdf",
+   "quiz": 4,
+   "practice": 4,
+   "intro": "ನಿರ್ವಾಹಕಗಳು (operators) ಮೌಲ್ಯಗಳ ಮೇಲೆ ಕೆಲಸ ಮಾಡುವ ಚಿಹ್ನೆಗಳು: ಲೆಕ್ಕ ಮಾಡುವುದು, ಹೋಲಿಸುವುದು, ಷರತ್ತುಗಳನ್ನು ಜೋಡಿಸುವುದು.",
+   "pages": [
+    {
+     "id": "arithmetic",
+     "title": "ಅಂಕಗಣಿತ ನಿರ್ವಾಹಕಗಳು",
+     "english": "Arithmetic operators",
+     "blocks": [
+      {
+       "type": "table",
+       "head": [
+        "ಚಿಹ್ನೆ",
+        "ಹೆಸರು",
+        "ಉದಾಹರಣೆ",
+        "ಉತ್ತರ"
+       ],
+       "rows": [
+        [
+         "+",
+         "ಕೂಡುವುದು",
+         "7 + 2",
+         "9"
+        ],
+        [
+         "-",
+         "ಕಳೆಯುವುದು",
+         "7 - 2",
+         "5"
+        ],
+        [
+         "*",
+         "ಗುಣಿಸುವುದು",
+         "7 * 2",
+         "14"
+        ],
+        [
+         "/",
+         "ಭಾಗಿಸುವುದು",
+         "7 / 2",
+         "3.5"
+        ],
+        [
+         "//",
+         "ಪೂರ್ಣಾಂಕ ಭಾಗಾಕಾರ",
+         "7 // 2",
+         "3"
+        ],
+        [
+         "%",
+         "ಶೇಷ",
+         "7 % 2",
+         "1"
+        ],
+        [
+         "**",
+         "ಘಾತ",
+         "7 ** 2",
+         "49"
+        ]
+       ]
+      },
+      {
+       "type": "example",
+       "title": "ಎಲ್ಲಾ ಅಂಕಗಣಿತ ನಿರ್ವಾಹಕಗಳು",
+       "code": "a = 7\nb = 2\nprint(a + b, a - b, a * b)\nprint(a / b, a // b, a % b)\nprint(a ** b)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಸಂಖ್ಯೆ 7 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = 7"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಗೆ ಸಂಖ್ಯೆ 2 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = 2"
+        }
+       ],
+       "exId": "operators.arithmetic.1",
+       "output": "9 5 14\n3.5 3 1\n49"
+      },
+      {
+       "type": "h",
+       "text": "% ಶೇಷ — ಯಾಕೆ ಇಷ್ಟು ಮುಖ್ಯ?"
+      },
+      {
+       "type": "p",
+       "text": "n % 2 ಶೇಷ 0 ಆದರೆ n ಸಮ ಸಂಖ್ಯೆ. n % 10 ಕೊನೆಯ ಅಂಕಿ ಕೊಡುತ್ತದೆ. ಸಮ/ಬೆಸ, ಭಾಗವಾಗುವಿಕೆ, ಅಂಕಿಗಳನ್ನು ಬಿಡಿಸುವುದು — ಎಲ್ಲಕ್ಕೂ % ಬೇಕು."
+      },
+      {
+       "type": "example",
+       "title": "ಶೇಷ ಕಂಡುಹಿಡಿಯುವುದು",
+       "code": "n = 17\nresult = n % 2\nprint(result)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎನ್ ಗೆ ಸಂಖ್ಯೆ 17 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "n = 17"
+        },
+        {
+         "kn": "n ಅನ್ನು 2 ರಿಂದ ಭಾಗಿಸಿದಾಗ ಶೇಷವನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ",
+         "code": "result = n % 2"
+        },
+        {
+         "kn": "ಫಲಿತಾಂಶವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(result)"
+        }
+       ],
+       "exId": "operators.arithmetic.2",
+       "output": "1"
+      },
+      {
+       "type": "example",
+       "title": "ಕೊನೆಯ ಅಂಕಿ ಮತ್ತು ಉಳಿದ ಭಾಗ",
+       "code": "n = 4825\nprint(n % 10)\nprint(n // 10)",
+       "inputs": [],
+       "algo": [],
+       "exId": "operators.arithmetic.3",
+       "output": "5\n482"
+      },
+      {
+       "type": "example",
+       "title": "ವರ್ಗ ಮತ್ತು ವರ್ಗಮೂಲ",
+       "code": "n = 9\nresult = n ** 2\nprint(result)\nprint(n ** 0.5)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎನ್ ಗೆ ಸಂಖ್ಯೆ 9 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "n = 9"
+        },
+        {
+         "kn": "n ನ ಸ್ಕ್ವೇರ್ ಅನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ",
+         "code": "result = n ** 2"
+        },
+        {
+         "kn": "ಫಲಿತಾಂಶವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(result)"
+        }
+       ],
+       "exId": "operators.arithmetic.4",
+       "output": "81\n3.0"
+      },
+      {
+       "type": "note",
+       "kind": "warning",
+       "text": "ಅನುವಾದದ ಎಚ್ಚರಿಕೆ: ‘ವರ್ಗ’ ಪದಕ್ಕೆ ‘category/class’ ಎಂಬ ಅರ್ಥವೂ ಇರುವುದರಿಂದ ಯಂತ್ರ ಅನುವಾದ ಅದನ್ನು ತಪ್ಪಾಗಿ ತಿಳಿಯಬಹುದು (ನಾವು ಪರೀಕ್ಷಿಸಿದಾಗ ‘Find the category of n’ ಎಂದಾಯಿತು). ಅಭ್ಯಾಸ ಪುಟದಲ್ಲಿ ‘ಸ್ಕ್ವೇರ್’ ಎಂದು ಬರೆಯಿರಿ, ಅಥವಾ ಸೂತ್ರವನ್ನೇ ಬರೆಯಿರಿ: ಫಲಿತಾಂಶ = n ** 2."
+      },
+      {
+       "type": "mistake",
+       "title": "0 ಯಿಂದ ಭಾಗಿಸುವುದು",
+       "code": "print(10 / 0)",
+       "fix": "ಭಾಗಿಸುವ ಮುನ್ನ ಭಾಜಕ 0 ಅಲ್ಲ ಎಂದು if ನಿಂದ ಪರಿಶೀಲಿಸಿ.",
+       "fixedCode": "b = 0\nif b != 0:\n    print(10 / b)\nelse:\n    print(\"0 ಯಿಂದ ಭಾಗಿಸಲು ಆಗದು\")",
+       "error": "ZeroDivisionError: division by zero",
+       "fixedOutput": "0 ಯಿಂದ ಭಾಗಿಸಲು ಆಗದು"
+      },
+      {
+       "type": "exercise",
+       "question": "17 ಅನ್ನು 5 ರಿಂದ ಭಾಗಿಸಿದಾಗ ಶೇಷ (2) ಕೊಡುವ ನಿರ್ವಾಹಕ ತುಂಬಿ:",
+       "code": "print(17 ____ 5)",
+       "answers": [
+        "%"
+       ],
+       "inputs": [],
+       "solutionOutput": "2"
+      }
+     ]
+    },
+    {
+     "id": "assignment",
+     "title": "ನಿಯೋಜನೆ ನಿರ್ವಾಹಕಗಳು",
+     "english": "Assignment operators",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "= ಮೌಲ್ಯ ಕೊಡುತ್ತದೆ. +=, -=, *=, /=, //=, %= ಇವು ‘ಲೆಕ್ಕ ಮಾಡಿ ಅದೇ ವೇರಿಯಬಲ್‌ಗೆ ಮತ್ತೆ ಇಡು’ ಎಂಬುದರ ಚಿಕ್ಕ ರೂಪಗಳು."
+      },
+      {
+       "type": "table",
+       "head": [
+        "ಚಿಕ್ಕ ರೂಪ",
+        "ಅರ್ಥ"
+       ],
+       "rows": [
+        [
+         "x += 3",
+         "x = x + 3"
+        ],
+        [
+         "x -= 3",
+         "x = x - 3"
+        ],
+        [
+         "x *= 3",
+         "x = x * 3"
+        ],
+        [
+         "x //= 3",
+         "x = x // 3"
+        ],
+        [
+         "x %= 3",
+         "x = x % 3"
+        ]
+       ]
+      },
+      {
+       "type": "example",
+       "title": "ಹಂತ ಹಂತವಾಗಿ ಬದಲಾಗುವ x",
+       "code": "x = 10\nx += 5\nprint(x)\nx -= 3\nprint(x)\nx *= 2\nprint(x)\nx //= 5\nprint(x)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎಕ್ಸ್ ಗೆ ಸಂಖ್ಯೆ 10 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "x = 10"
+        },
+        {
+         "kn": "x ಗೆ 5 ಅನ್ನು ಕೂಡಿಸಿ",
+         "code": "x += 5"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎಕ್ಸ್ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(x)"
+        },
+        {
+         "kn": "x ನಿಂದ 3 ಅನ್ನು ಕಳೆಯಿರಿ",
+         "code": "x -= 3"
+        },
+        {
+         "kn": "x ಅನ್ನು 2 ರಿಂದ ಗುಣಿಸಿ",
+         "code": "x *= 2"
+        }
+       ],
+       "exId": "operators.assignment.1",
+       "output": "15\n12\n24\n4"
+      },
+      {
+       "type": "example",
+       "title": "ಸಂಖ್ಯೆಯ ಕೊನೆಯ ಅಂಕಿ ತೆಗೆಯುವುದು",
+       "code": "n = 4825\nn //= 10\nprint(n)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎನ್ ಗೆ ಸಂಖ್ಯೆ 4825 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "n = 4825"
+        },
+        {
+         "kn": "n ಅನ್ನು 10 ರಿಂದ ಪೂರ್ಣಾಂಕ ಭಾಗಾಕಾರ ಮಾಡಿ",
+         "code": "n //= 10"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎನ್ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(n)"
+        }
+       ],
+       "exId": "operators.assignment.2",
+       "output": "482"
+      },
+      {
+       "type": "exercise",
+       "question": "total ಗೆ 10 ಸೇರಿಸುವ ಚಿಕ್ಕ ರೂಪ ತುಂಬಿ:",
+       "code": "total = 5\ntotal ____ 10\nprint(total)",
+       "answers": [
+        "+="
+       ],
+       "inputs": [],
+       "solutionOutput": "15"
+      }
+     ]
+    },
+    {
+     "id": "comparison",
+     "title": "ಹೋಲಿಕೆ ನಿರ್ವಾಹಕಗಳು",
+     "english": "Comparison operators",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಹೋಲಿಕೆ ನಿರ್ವಾಹಕಗಳು ಎರಡು ಮೌಲ್ಯಗಳನ್ನು ಹೋಲಿಸಿ True ಅಥವಾ False ಕೊಡುತ್ತವೆ. if ಮತ್ತು while ಇವುಗಳನ್ನು ಬಳಸಿಯೇ ನಿರ್ಧರಿಸುತ್ತವೆ."
+      },
+      {
+       "type": "table",
+       "head": [
+        "ಚಿಹ್ನೆ",
+        "ಅರ್ಥ",
+        "ಉದಾಹರಣೆ"
+       ],
+       "rows": [
+        [
+         "==",
+         "ಸಮವೇ",
+         "a == b"
+        ],
+        [
+         "!=",
+         "ಸಮವಲ್ಲವೇ",
+         "a != b"
+        ],
+        [
+         ">",
+         "ದೊಡ್ಡದೇ",
+         "a > b"
+        ],
+        [
+         "<",
+         "ಚಿಕ್ಕದೇ",
+         "a < b"
+        ],
+        [
+         ">=",
+         "ದೊಡ್ಡದು ಅಥವಾ ಸಮ",
+         "a >= b"
+        ],
+        [
+         "<=",
+         "ಚಿಕ್ಕದು ಅಥವಾ ಸಮ",
+         "a <= b"
+        ]
+       ]
+      },
+      {
+       "type": "example",
+       "title": "ಹೋಲಿಕೆಗಳ ಉತ್ತರ",
+       "code": "a = 10\nb = 7\nprint(a == b, a != b)\nprint(a > b, a < b)\nprint(a >= 10, b <= 6)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಸಂಖ್ಯೆ 10 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = 10"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಗೆ ಸಂಖ್ಯೆ 7 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = 7"
+        }
+       ],
+       "exId": "operators.comparison.1",
+       "output": "False True\nTrue False\nTrue False"
+      },
+      {
+       "type": "example",
+       "title": "ಪಠ್ಯವನ್ನೂ ಹೋಲಿಸಬಹುದು",
+       "code": "print(\"ರವಿ\" == \"ರವಿ\")\nprint(\"apple\" < \"banana\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "operators.comparison.2",
+       "output": "True\nTrue"
+      },
+      {
+       "type": "note",
+       "kind": "warning",
+       "text": "= ಮತ್ತು == ಬೇರೆ ಬೇರೆ! = ಮೌಲ್ಯ ಕೊಡುತ್ತದೆ; == ಹೋಲಿಸುತ್ತದೆ. if ನಲ್ಲಿ ಯಾವಾಗಲೂ ==."
+      },
+      {
+       "type": "exercise",
+       "question": "a ಮತ್ತು b ಸಮವಲ್ಲವೇ ಎಂದು ನೋಡುವ ನಿರ್ವಾಹಕ ತುಂಬಿ:",
+       "code": "a = 3\nb = 4\nprint(a ____ b)",
+       "answers": [
+        "!="
+       ],
+       "inputs": [],
+       "solutionOutput": "True"
+      }
+     ]
+    },
+    {
+     "id": "logical",
+     "title": "ತಾರ್ಕಿಕ ನಿರ್ವಾಹಕಗಳು: and, or, not",
+     "english": "Logical operators",
+     "blocks": [
+      {
+       "type": "table",
+       "head": [
+        "ನಿರ್ವಾಹಕ",
+        "ಯಾವಾಗ True?"
+       ],
+       "rows": [
+        [
+         "and",
+         "ಎರಡೂ ಷರತ್ತು True ಆದಾಗ"
+        ],
+        [
+         "or",
+         "ಯಾವುದಾದರೂ ಒಂದು True ಆದಾಗ"
+        ],
+        [
+         "not",
+         "ಷರತ್ತು False ಆದಾಗ (ತಿರುಗಿಸುತ್ತದೆ)"
+        ]
+       ]
+      },
+      {
+       "type": "example",
+       "title": "and, or, not",
+       "code": "age = 20\nhas_id = True\nprint(age >= 18 and has_id)\nprint(age < 13 or age > 60)\nprint(not has_id)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ವಯಸ್ಸು ಗೆ ಸಂಖ್ಯೆ 20 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "age = 20"
+        }
+       ],
+       "exId": "operators.logical.1",
+       "output": "True\nFalse\nFalse"
+      },
+      {
+       "type": "example",
+       "title": "ವ್ಯಾಪ್ತಿಯಲ್ಲಿದೆಯೇ? (ಸರಪಳಿ ಹೋಲಿಕೆ)",
+       "code": "marks = 72\nprint(marks >= 60 and marks < 85)\nprint(60 <= marks < 85)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಮಾರ್ಕ್ಸ್ ಗೆ ಸಂಖ್ಯೆ 72 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "marks = 72"
+        }
+       ],
+       "exId": "operators.logical.2",
+       "output": "True\nTrue"
+      },
+      {
+       "type": "note",
+       "kind": "tip",
+       "text": "ಪೈಥಾನ್ ಮಾತ್ರ 60 <= marks < 85 ಎಂಬ ಗಣಿತದಂತಹ ರೂಪವನ್ನು ಒಪ್ಪುತ್ತದೆ — ಓದಲು ಸುಲಭ."
+      },
+      {
+       "type": "exercise",
+       "question": "ಎರಡೂ ಷರತ್ತು ನಿಜವಾದಾಗ ಮಾತ್ರ True ಕೊಡುವ ಪದ ತುಂಬಿ:",
+       "code": "x = 5\nprint(x > 0 ____ x < 10)",
+       "answers": [
+        "and"
+       ],
+       "inputs": [],
+       "solutionOutput": "True"
+      }
+     ]
+    },
+    {
+     "id": "precedence",
+     "title": "ಆದ್ಯತೆ ಮತ್ತು membership",
+     "english": "Precedence and membership",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಒಂದು ಲೆಕ್ಕದಲ್ಲಿ ಹಲವು ನಿರ್ವಾಹಕಗಳಿದ್ದರೆ ಪೈಥಾನ್ ಗಣಿತದ ನಿಯಮ (BODMAS) ಅನುಸರಿಸುತ್ತದೆ: ಆವರಣ → ** → * / // % → + -. ಸಂಶಯವಿದ್ದರೆ ಆವರಣ ಹಾಕಿ."
+      },
+      {
+       "type": "example",
+       "title": "ಆವರಣದಿಂದ ಉತ್ತರ ಬದಲಾಗುತ್ತದೆ",
+       "code": "print(2 + 3 * 4)\nprint((2 + 3) * 4)\nprint(2 ** 3 ** 2)\nprint(-2 ** 2)",
+       "inputs": [],
+       "algo": [],
+       "exId": "operators.precedence.1",
+       "output": "14\n20\n512\n-4"
+      },
+      {
+       "type": "h",
+       "text": "in ಮತ್ತು not in"
+      },
+      {
+       "type": "p",
+       "text": "x in ಸಂಗ್ರಹ — x ಆ ಪಠ್ಯ/ಪಟ್ಟಿಯಲ್ಲಿ ಇದೆಯೇ? ಸ್ವರ ಪರೀಕ್ಷೆ, ಪಟ್ಟಿಯಲ್ಲಿ ಹುಡುಕಾಟಕ್ಕೆ ತುಂಬಾ ಉಪಯುಕ್ತ."
+      },
+      {
+       "type": "example",
+       "title": "in ಬಳಕೆ",
+       "code": "print(\"a\" in \"banana\")\nprint(5 in [1, 2, 3])\nprint(\"ಮಾವು\" not in [\"ಬಾಳೆ\", \"ಸೇಬು\"])",
+       "inputs": [],
+       "algo": [],
+       "exId": "operators.precedence.2",
+       "output": "True\nFalse\nTrue"
+      },
+      {
+       "type": "exercise",
+       "question": "2 + 3 ಮೊದಲು ಆಗಿ ನಂತರ 4 ರಿಂದ ಗುಣಿಸಲು (ಉತ್ತರ 20) ಖಾಲಿ ತುಂಬಿ:",
+       "code": "print(____2 + 3) * 4)",
+       "answers": [
+        "("
+       ],
+       "inputs": [],
+       "solutionOutput": "20"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "3.1.1 Numbers"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 2 (Expressions; Order of operations); Chapter 5 (Floor division and modulus)"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 1: Entering Expressions"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 5: Getting Started with Python (Operators)"
+    },
+    {
+     "id": "pcc",
+     "where": "Chapter 2 (Numbers)"
+    }
+   ]
+  },
+  {
+   "id": "conditionals",
+   "title": "ಷರತ್ತುಬದ್ಧ ಹೇಳಿಕೆಗಳು",
+   "english": "Conditional statements",
+   "icon": "🔀",
+   "level": "ಆರಂಭ",
+   "pdf": "conditional.pdf",
+   "quiz": 5,
+   "practice": 5,
+   "intro": "if, elif, else ಪ್ರೋಗ್ರಾಂಗೆ ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳುವ ಶಕ್ತಿ ಕೊಡುತ್ತವೆ: ‘ಹೀಗಿದ್ದರೆ ಇದು ಮಾಡು, ಇಲ್ಲದಿದ್ದರೆ ಅದು ಮಾಡು’.",
+   "pages": [
+    {
+     "id": "if",
+     "title": "if ಹೇಳಿಕೆ",
+     "english": "The if statement",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "if ನಂತರ ಒಂದು ಷರತ್ತು, ಕೊನೆಯಲ್ಲಿ :. ಷರತ್ತು True ಆದರೆ ಮಾತ್ರ ಒಳಗೆ ಸರಿಸಿದ (indent) ಸಾಲುಗಳು ಓಡುತ್ತವೆ; False ಆದರೆ ಬಿಡಲ್ಪಡುತ್ತವೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಉತ್ತೀರ್ಣವೇ?",
+       "code": "marks = 72\nif marks >= 35:\n    print(\"ಉತ್ತೀರ್ಣ\")\nprint(\"ಪರಿಶೀಲನೆ ಮುಗಿಯಿತು\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಮಾರ್ಕ್ಸ್ ಗೆ ಸಂಖ್ಯೆ 72 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "marks = 72"
+        },
+        {
+         "kn": "ಮಾರ್ಕ್ಸ್ 35 ಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ ಅಥವಾ ಸಮಾನವಾಗಿದ್ದರೆ",
+         "code": "if marks >= 35:"
+        },
+        {
+         "kn": "\"ಉತ್ತೀರ್ಣ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಉತ್ತೀರ್ಣ\")"
+        }
+       ],
+       "exId": "conditionals.if.1",
+       "output": "ಉತ್ತೀರ್ಣ\nಪರಿಶೀಲನೆ ಮುಗಿಯಿತು"
+      },
+      {
+       "type": "note",
+       "kind": "tip",
+       "text": "ವೇರಿಯಬಲ್ ಹೆಸರಿಗೆ ಕನ್ನಡ ನಾಮಪದ ಬಳಸಿದರೆ ಅನುವಾದ ಬೇರೆ ಇಂಗ್ಲಿಷ್ ಪದ ಆರಿಸಬಹುದು (ಪರೀಕ್ಷೆಯಲ್ಲಿ ‘ಅಂಕಗಳು’ → points ಆಯಿತು, marks ಅಲ್ಲ). ಕೋಡ್‌ನಲ್ಲಿ ಬೇಕಾದ ಹೆಸರನ್ನೇ ಉಚ್ಚರಿಸಿ ಬರೆಯಿರಿ (‘ಮಾರ್ಕ್ಸ್’), ಅಥವಾ ಕಂಗ್ಲಿಷ್‌ನಲ್ಲಿ {marks} ಎಂದು ಬರೆಯಿರಿ. ‘ಅರ್ಥಮಾಡಿಕೊಂಡದ್ದು (English)’ ಸಾಲನ್ನು ಯಾವಾಗಲೂ ನೋಡಿ."
+      },
+      {
+       "type": "example",
+       "title": "ಋಣ ಸಂಖ್ಯೆ ಪರೀಕ್ಷೆ",
+       "code": "x = -4\nif x < 0:\n    print(\"ಋಣ ಸಂಖ್ಯೆ\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎಕ್ಸ್ ಗೆ ಸಂಖ್ಯೆ -4 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "x = -4"
+        },
+        {
+         "kn": "x 0 ಕ್ಕಿಂತ ಕಡಿಮೆಯಿದ್ದರೆ",
+         "code": "if x < 0:"
+        },
+        {
+         "kn": "\"ಋಣ ಸಂಖ್ಯೆ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಋಣ ಸಂಖ್ಯೆ\")"
+        }
+       ],
+       "exId": "conditionals.if.2",
+       "output": "ಋಣ ಸಂಖ್ಯೆ"
+      },
+      {
+       "type": "mistake",
+       "title": ": ಮರೆಯುವುದು",
+       "code": "x = 5\nif x > 3\n    print(x)",
+       "fix": "if ಸಾಲಿನ ಕೊನೆಯಲ್ಲಿ : ಹಾಕಿ.",
+       "fixedCode": "x = 5\nif x > 3:\n    print(x)",
+       "error": "SyntaxError: expected ':'",
+       "fixedOutput": "5"
+      },
+      {
+       "type": "mistake",
+       "title": "ಹೋಲಿಕೆಗೆ =",
+       "code": "x = 5\nif x = 5:\n    print(x)",
+       "fix": "ಹೋಲಿಕೆಗೆ == ಬಳಸಿ.",
+       "fixedCode": "x = 5\nif x == 5:\n    print(x)",
+       "error": "SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?",
+       "fixedOutput": "5"
+      },
+      {
+       "type": "exercise",
+       "question": "x 10 ಕ್ಕಿಂತ ದೊಡ್ಡದಾದರೆ ಮುದ್ರಿಸಲು ಖಾಲಿ ತುಂಬಿ:",
+       "code": "x = 12\n____ x > 10:\n    print(\"ದೊಡ್ಡದು\")",
+       "answers": [
+        "if"
+       ],
+       "inputs": [],
+       "solutionOutput": "ದೊಡ್ಡದು"
+      }
+     ]
+    },
+    {
+     "id": "else",
+     "title": "if ... else",
+     "english": "if ... else",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "else ‘ಇಲ್ಲದಿದ್ದರೆ’. if ನ ಷರತ್ತು False ಆದಾಗ else ಭಾಗ ಓಡುತ್ತದೆ. else ಗೆ ಷರತ್ತು ಇರುವುದಿಲ್ಲ — ಉಳಿದ ಎಲ್ಲಾ ಸಂದರ್ಭಗಳೂ ಅದರದ್ದೇ."
+      },
+      {
+       "type": "example",
+       "title": "ಸಮ ಅಥವಾ ಬೆಸ",
+       "code": "n = 7\nif n % 2 == 0:\n    print(\"ಸಮ ಸಂಖ್ಯೆ\")\nelse:\n    print(\"ಬೆಸ ಸಂಖ್ಯೆ\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎನ್ ಗೆ ಸಂಖ್ಯೆ 7 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "n = 7"
+        },
+        {
+         "kn": "ಎನ್ ಸಮ ಸಂಖ್ಯೆ ಆಗಿದ್ದರೆ",
+         "code": "if n % 2 == 0:"
+        },
+        {
+         "kn": "\"ಸಮ ಸಂಖ್ಯೆ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಸಮ ಸಂಖ್ಯೆ\")"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ \"ಬೆಸ ಸಂಖ್ಯೆ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "else:\n    print(\"ಬೆಸ ಸಂಖ್ಯೆ\")"
+        }
+       ],
+       "exId": "conditionals.else.1",
+       "output": "ಬೆಸ ಸಂಖ್ಯೆ"
+      },
+      {
+       "type": "example",
+       "title": "ದೊಡ್ಡ ಸಂಖ್ಯೆ",
+       "code": "a = 8\nb = 13\nif a > b:\n    print(a)\nelse:\n    print(b)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಸಂಖ್ಯೆ 8 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = 8"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಗೆ ಸಂಖ್ಯೆ 13 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = 13"
+        },
+        {
+         "kn": "ಒಂದು ವೇಳೆ a, b ಗಿಂತ ದೊಡ್ಡದಾಗಿದ್ದರೆ",
+         "code": "if a > b:"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(a)"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ",
+         "code": "else:"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(b)"
+        }
+       ],
+       "exId": "conditionals.else.2",
+       "output": "13"
+      },
+      {
+       "type": "example",
+       "title": "ಬಳಕೆದಾರರಿಂದ ವಯಸ್ಸು",
+       "code": "age = int(input(\"Enter age: \"))\nif age >= 18:\n    print(\"ಮತ ಹಾಕಬಹುದು\")\nelse:\n    print(\"ಇನ್ನೂ\", 18 - age, \"ವರ್ಷ ಕಾಯಬೇಕು\")",
+       "inputs": [
+        "15"
+       ],
+       "algo": [
+        {
+         "kn": "ಬಳಕೆದಾರರಿಂದ ಸಂಖ್ಯೆ age ಅನ್ನು ಇನ್‌ಪುಟ್ ಆಗಿ ತೆಗೆದುಕೊಳ್ಳಿ",
+         "code": "age = int(input(\"Enter age: \"))"
+        },
+        {
+         "kn": "ವಯಸ್ಸು 18 ಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ ಅಥವಾ ಸಮಾನವಾಗಿದ್ದರೆ",
+         "code": "if age >= 18:"
+        },
+        {
+         "kn": "\"ಮತ ಹಾಕಬಹುದು\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಮತ ಹಾಕಬಹುದು\")"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ",
+         "code": "else:"
+        }
+       ],
+       "exId": "conditionals.else.3",
+       "output": "Enter age: 15\nಇನ್ನೂ 3 ವರ್ಷ ಕಾಯಬೇಕು"
+      },
+      {
+       "type": "mistake",
+       "title": "else ಗೆ ಷರತ್ತು ಬರೆಯುವುದು",
+       "code": "n = 4\nif n > 0:\n    print(\"ಧನ\")\nelse n < 0:\n    print(\"ಋಣ\")",
+       "fix": "else ಗೆ ಷರತ್ತು ಬೇಡ; ಷರತ್ತು ಬೇಕಾದರೆ elif ಬಳಸಿ.",
+       "fixedCode": "n = 4\nif n > 0:\n    print(\"ಧನ\")\nelse:\n    print(\"ಋಣ ಅಥವಾ ಸೊನ್ನೆ\")",
+       "error": "SyntaxError: expected ':'",
+       "fixedOutput": "ಧನ"
+      },
+      {
+       "type": "exercise",
+       "question": "ಷರತ್ತು ಸುಳ್ಳಾದಾಗ ಓಡುವ ಭಾಗದ ಪದ ತುಂಬಿ:",
+       "code": "x = 2\nif x > 5:\n    print(\"ದೊಡ್ಡದು\")\n____:\n    print(\"ಚಿಕ್ಕದು\")",
+       "answers": [
+        "else"
+       ],
+       "inputs": [],
+       "solutionOutput": "ಚಿಕ್ಕದು"
+      }
+     ]
+    },
+    {
+     "id": "elif",
+     "title": "elif — ಹಲವು ಆಯ್ಕೆಗಳು",
+     "english": "elif",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "elif ಎಂದರೆ ‘else if’ — ಇಲ್ಲದಿದ್ದರೆ, ಈ ಷರತ್ತು ನಿಜವಾದರೆ. ಪೈಥಾನ್ ಮೇಲಿನಿಂದ ಕೆಳಗೆ ಪರಿಶೀಲಿಸುತ್ತದೆ ಮತ್ತು ಮೊದಲು True ಆದ ಒಂದೇ ಭಾಗವನ್ನು ಓಡಿಸುತ್ತದೆ. ಎಷ್ಟು elif ಬೇಕಾದರೂ ಇರಬಹುದು; else ಕೊನೆಯಲ್ಲಿ ಐಚ್ಛಿಕ."
+      },
+      {
+       "type": "example",
+       "title": "ಧನ, ಋಣ ಅಥವಾ ಸೊನ್ನೆ",
+       "code": "n = 0\nif n > 0:\n    print(\"ಧನ ಸಂಖ್ಯೆ\")\nelif n < 0:\n    print(\"ಋಣ ಸಂಖ್ಯೆ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎನ್ ಗೆ ಸಂಖ್ಯೆ 0 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "n = 0"
+        },
+        {
+         "kn": "n ಧನಾತ್ಮಕವಾಗಿದ್ದರೆ",
+         "code": "if n > 0:"
+        },
+        {
+         "kn": "\"ಧನ ಸಂಖ್ಯೆ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಧನ ಸಂಖ್ಯೆ\")"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ ಎನ್ ಸೊನ್ನೆಗಿಂತ ಕಡಿಮೆ ಇದ್ದರೆ",
+         "code": "elif n < 0:"
+        },
+        {
+         "kn": "\"ಋಣ ಸಂಖ್ಯೆ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಋಣ ಸಂಖ್ಯೆ\")"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ \"ಸೊನ್ನೆ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "else:\n    print(\"ಸೊನ್ನೆ\")"
+        }
+       ],
+       "exId": "conditionals.elif.1",
+       "output": "ಸೊನ್ನೆ"
+      },
+      {
+       "type": "example",
+       "title": "ಗ್ರೇಡ್",
+       "code": "score = 72\nif score >= 85:\n    print(\"A\")\nelif score >= 70:\n    print(\"B\")\nelif score >= 50:\n    print(\"C\")\nelse:\n    print(\"ಅನುತ್ತೀರ್ಣ\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಸ್ಕೋರ್ ಗೆ ಸಂಖ್ಯೆ 72 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "score = 72"
+        },
+        {
+         "kn": "ಸ್ಕೋರ್ 85 ಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ ಅಥವಾ ಸಮಾನವಾಗಿದ್ದರೆ",
+         "code": "if score >= 85:"
+        },
+        {
+         "kn": "\"A\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"A\")"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ ಸ್ಕೋರ್ 70 ಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ ಅಥವಾ ಸಮಾನವಾಗಿದ್ದರೆ",
+         "code": "elif score >= 70:"
+        },
+        {
+         "kn": "\"B\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"B\")"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ ಸ್ಕೋರ್ 50 ಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ ಅಥವಾ ಸಮಾನವಾಗಿದ್ದರೆ",
+         "code": "elif score >= 50:"
+        },
+        {
+         "kn": "\"C\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"C\")"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ \"ಅನುತ್ತೀರ್ಣ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "else:\n    print(\"ಅನುತ್ತೀರ್ಣ\")"
+        }
+       ],
+       "exId": "conditionals.elif.2",
+       "output": "B"
+      },
+      {
+       "type": "note",
+       "kind": "warning",
+       "text": "ಕ್ರಮ ಮುಖ್ಯ: ಮೊದಲು score >= 50 ಬರೆದರೆ 90 ಅಂಕಕ್ಕೂ \"C\" ಬರುತ್ತದೆ, ಏಕೆಂದರೆ ಮೊದಲು True ಆದ ಭಾಗ ಮಾತ್ರ ಓಡುತ್ತದೆ. ದೊಡ್ಡ ಷರತ್ತನ್ನು ಮೊದಲು ಬರೆಯಿರಿ."
+      },
+      {
+       "type": "exercise",
+       "question": "‘ಇಲ್ಲದಿದ್ದರೆ, ಈ ಷರತ್ತು ನಿಜವಾದರೆ’ ಎಂಬ ಪದ ತುಂಬಿ:",
+       "code": "x = 5\nif x > 10:\n    print(\"ದೊಡ್ಡದು\")\n____ x > 3:\n    print(\"ಮಧ್ಯಮ\")",
+       "answers": [
+        "elif"
+       ],
+       "inputs": [],
+       "solutionOutput": "ಮಧ್ಯಮ"
+      }
+     ]
+    },
+    {
+     "id": "nested",
+     "title": "ನೆಸ್ಟೆಡ್ if ಮತ್ತು ಜೋಡಿ ಷರತ್ತುಗಳು",
+     "english": "Nested if and combined conditions",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "if ಒಳಗೆ ಇನ್ನೊಂದು if ಬರೆಯಬಹುದು (nested). ಒಳಗಿನ if ಇನ್ನೂ 4 ಸ್ಪೇಸ್ ಒಳಗೆ ಸರಿಯುತ್ತದೆ. ಬಹಳ ಸಲ and/or ಬಳಸಿ ಒಂದೇ if ನಲ್ಲಿ ಬರೆಯಬಹುದು — ಓದಲು ಸುಲಭ."
+      },
+      {
+       "type": "example",
+       "title": "ಮೂರು ಸಂಖ್ಯೆಗಳಲ್ಲಿ ದೊಡ್ಡದು (and)",
+       "code": "a = 12\nb = 30\nc = 7\nif a > b and a > c:\n    print(a)\nelif b > c:\n    print(b)\nelse:\n    print(c)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಸಂಖ್ಯೆ 12 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = 12"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಗೆ ಸಂಖ್ಯೆ 30 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = 30"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಸಿ ಗೆ ಸಂಖ್ಯೆ 7 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "c = 7"
+        },
+        {
+         "kn": "a b ಗಿಂತ ದೊಡ್ಡದಾಗಿದ್ದರೆ ಮತ್ತು a c ಗಿಂತ ಹೆಚ್ಚಿದ್ದರೆ",
+         "code": "if a > b and a > c:"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(a)"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ b c ಗಿಂತ ಹೆಚ್ಚಿದ್ದರೆ",
+         "code": "elif b > c:"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(b)"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ",
+         "code": "else:"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಸಿ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(c)"
+        }
+       ],
+       "exId": "conditionals.nested.1",
+       "output": "30"
+      },
+      {
+       "type": "example",
+       "title": "ನೆಸ್ಟೆಡ್: ಋಣ ಸಮ / ಋಣ ಬೆಸ",
+       "code": "n = -8\nif n < 0:\n    if n % 2 == 0:\n        print(\"ಋಣ ಸಮ ಸಂಖ್ಯೆ\")\n    else:\n        print(\"ಋಣ ಬೆಸ ಸಂಖ್ಯೆ\")\nelse:\n    print(\"ಋಣ ಅಲ್ಲ\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎನ್ ಗೆ ಸಂಖ್ಯೆ -8 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "n = -8"
+        },
+        {
+         "kn": "n 0 ಕ್ಕಿಂತ ಕಡಿಮೆಯಿದ್ದರೆ",
+         "code": "if n < 0:"
+        },
+        {
+         "kn": "ಎನ್ ಸಮ ಸಂಖ್ಯೆ ಆಗಿದ್ದರೆ",
+         "code": "if n % 2 == 0:"
+        },
+        {
+         "kn": "\"ಋಣ ಸಮ ಸಂಖ್ಯೆ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಋಣ ಸಮ ಸಂಖ್ಯೆ\")"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ \"ಋಣ ಬೆಸ ಸಂಖ್ಯೆ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "else:\n    print(\"ಋಣ ಬೆಸ ಸಂಖ್ಯೆ\")"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ \"ಋಣ ಅಲ್ಲ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "else:\n    print(\"ಋಣ ಅಲ್ಲ\")"
+        }
+       ],
+       "exId": "conditionals.nested.2",
+       "output": "ಋಣ ಸಮ ಸಂಖ್ಯೆ"
+      },
+      {
+       "type": "example",
+       "title": "or: ರಿಯಾಯಿತಿ ಟಿಕೆಟ್",
+       "code": "age = 65\nif age < 18 or age > 60:\n    print(\"ರಿಯಾಯಿತಿ ಟಿಕೆಟ್\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ವಯಸ್ಸು ಗೆ ಸಂಖ್ಯೆ 65 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "age = 65"
+        },
+        {
+         "kn": "ವಯಸ್ಸು 18 ಕ್ಕಿಂತ ಕಡಿಮೆ ಇದ್ದರೆ ಅಥವಾ ವಯಸ್ಸು 60 ಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ",
+         "code": "if age < 18 or age > 60:"
+        },
+        {
+         "kn": "\"ರಿಯಾಯಿತಿ ಟಿಕೆಟ್\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ರಿಯಾಯಿತಿ ಟಿಕೆಟ್\")"
+        }
+       ],
+       "exId": "conditionals.nested.3",
+       "output": "ರಿಯಾಯಿತಿ ಟಿಕೆಟ್"
+      },
+      {
+       "type": "example",
+       "title": "ಅಧಿಕ ವರ್ಷ (leap year)",
+       "code": "for year in [1900, 2000, 2024, 2026]:\n    if (year % 4 == 0 and year % 100 != 0) or year % 400 == 0:\n        print(year, \"ಅಧಿಕ ವರ್ಷ\")\n    else:\n        print(year, \"ಸಾಮಾನ್ಯ ವರ್ಷ\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "conditionals.nested.4",
+       "output": "1900 ಸಾಮಾನ್ಯ ವರ್ಷ\n2000 ಅಧಿಕ ವರ್ಷ\n2024 ಅಧಿಕ ವರ್ಷ\n2026 ಸಾಮಾನ್ಯ ವರ್ಷ"
+      },
+      {
+       "type": "exercise",
+       "question": "ಯಾವುದಾದರೂ ಒಂದು ನಿಜವಾದರೆ ಸಾಕು — ಪದ ತುಂಬಿ:",
+       "code": "day = \"ಭಾನುವಾರ\"\nif day == \"ಶನಿವಾರ\" ____ day == \"ಭಾನುವಾರ\":\n    print(\"ರಜೆ\")",
+       "answers": [
+        "or"
+       ],
+       "inputs": [],
+       "solutionOutput": "ರಜೆ"
+      }
+     ]
+    },
+    {
+     "id": "short",
+     "title": "ಚಿಕ್ಕ if ರೂಪಗಳು ಮತ್ತು pass",
+     "english": "Short if and pass",
+     "blocks": [
+      {
+       "type": "example",
+       "title": "ಒಂದು ಸಾಲಿನ if ... else",
+       "code": "n = 7\nkind = \"ಸಮ\" if n % 2 == 0 else \"ಬೆಸ\"\nprint(kind)",
+       "inputs": [],
+       "algo": [],
+       "exId": "conditionals.short.1",
+       "output": "ಬೆಸ"
+      },
+      {
+       "type": "p",
+       "text": "if ಒಳಗೆ ಇನ್ನೂ ಏನು ಬರೆಯಬೇಕು ಎಂದು ತೀರ್ಮಾನಿಸದಿದ್ದರೆ pass ಬರೆಯಿರಿ — ‘ಏನೂ ಮಾಡಬೇಡ’. ಖಾಲಿ if ಅನ್ನು ಪೈಥಾನ್ ಒಪ್ಪುವುದಿಲ್ಲ."
+      },
+      {
+       "type": "example",
+       "title": "pass",
+       "code": "x = 5\nif x > 0:\n    pass  # ನಂತರ ಬರೆಯುತ್ತೇನೆ\nprint(\"ಮುಂದುವರಿಯಿತು\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎಕ್ಸ್ ಗೆ ಸಂಖ್ಯೆ 5 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "x = 5"
+        },
+        {
+         "kn": "x 0 ಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ",
+         "code": "if x > 0:"
+        },
+        {
+         "kn": "\"ಮುಂದುವರಿಯಿತು\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಮುಂದುವರಿಯಿತು\")"
+        }
+       ],
+       "exId": "conditionals.short.2",
+       "output": "ಮುಂದುವರಿಯಿತು"
+      },
+      {
+       "type": "example",
+       "title": "ಸ್ವರವೇ? (in + if)",
+       "code": "ch = \"e\"\nif ch in \"aeiou\":\n    print(\"ಸ್ವರ\")\nelse:\n    print(\"ವ್ಯಂಜನ\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಸಿಎಚ್ ಗೆ \"e\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "ch = \"e\""
+        },
+        {
+         "kn": "ch \"aeiou\" ನಲ್ಲಿ ಇದ್ದರೆ",
+         "code": "if ch in \"aeiou\":"
+        },
+        {
+         "kn": "\"ಸ್ವರ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಸ್ವರ\")"
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ \"ವ್ಯಂಜನ\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "else:\n    print(\"ವ್ಯಂಜನ\")"
+        }
+       ],
+       "exId": "conditionals.short.3",
+       "output": "ಸ್ವರ"
+      },
+      {
+       "type": "exercise",
+       "question": "ಖಾಲಿ if ಬ್ಲಾಕ್‌ಗೆ ಬರೆಯುವ ಪದ ತುಂಬಿ:",
+       "code": "x = 1\nif x > 0:\n    ____\nprint(\"ಸರಿ\")",
+       "answers": [
+        "pass"
+       ],
+       "inputs": [],
+       "solutionOutput": "ಸರಿ"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "4.1 if Statements"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 5: Conditionals and recursion"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 2: Flow Control"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 6: Flow of Control"
+    },
+    {
+     "id": "cs50p",
+     "where": "Lecture 1: Conditionals"
+    },
+    {
+     "id": "pcc",
+     "where": "Chapter 5: if Statements"
+    }
+   ]
+  },
+  {
+   "id": "loops",
+   "title": "ಲೂಪ್ ಹೇಳಿಕೆಗಳು",
+   "english": "Loop statements",
+   "icon": "🔁",
+   "level": "ಮಧ್ಯಮ",
+   "pdf": "loops.pdf",
+   "quiz": 6,
+   "practice": 6,
+   "intro": "ಲೂಪ್ ಒಂದು ಕೋಡ್ ಬ್ಲಾಕ್ ಅನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಓಡಿಸುತ್ತದೆ. ‘ಹಾಯ್’ ಅನ್ನು 100 ಬಾರಿ ಮುದ್ರಿಸಲು 100 ಸಾಲು ಬೇಡ — ಒಂದು ಲೂಪ್ ಸಾಕು. ಪೈಥಾನ್‌ನಲ್ಲಿ ಎರಡು ಲೂಪ್‌ಗಳು: for ಮತ್ತು while.",
+   "pages": [
+    {
+     "id": "for-range",
+     "title": "for ಲೂಪ್ ಮತ್ತು range()",
+     "english": "for loops and range()",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಎಷ್ಟು ಬಾರಿ ಪುನರಾವರ್ತಿಸಬೇಕು ಎಂದು ಗೊತ್ತಿದ್ದಾಗ for ಬಳಸುತ್ತೇವೆ. range() ಸಂಖ್ಯೆಗಳ ಸರಣಿಯನ್ನು ಕೊಡುತ್ತದೆ; for ಅದರ ಪ್ರತಿ ಸಂಖ್ಯೆಯನ್ನು ಒಂದೊಂದಾಗಿ ವೇರಿಯಬಲ್‌ಗೆ ಕೊಡುತ್ತದೆ."
+      },
+      {
+       "type": "table",
+       "head": [
+        "ಬರೆಯುವುದು",
+        "ಸಂಖ್ಯೆಗಳು"
+       ],
+       "rows": [
+        [
+         "range(5)",
+         "0, 1, 2, 3, 4"
+        ],
+        [
+         "range(1, 6)",
+         "1, 2, 3, 4, 5"
+        ],
+        [
+         "range(2, 11, 2)",
+         "2, 4, 6, 8, 10"
+        ],
+        [
+         "range(5, 0, -1)",
+         "5, 4, 3, 2, 1"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "kind": "warning",
+       "text": "range(1, 6) ನಲ್ಲಿ 6 ಸೇರುವುದಿಲ್ಲ! ಕೊನೆಯ ಸಂಖ್ಯೆ ಯಾವಾಗಲೂ ‘ಅದಕ್ಕಿಂತ ಒಂದು ಕಡಿಮೆ’."
+      },
+      {
+       "type": "example",
+       "title": "1 ರಿಂದ 10 ರವರೆಗೆ ಮುದ್ರಿಸಿ",
+       "code": "for i in range(1, 11):\n    print(i, end=\" \")\nprint()",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "i 1 ರಿಂದ 10 ರವರೆಗೆ",
+         "code": "for i in range(1, 11):"
+        }
+       ],
+       "exId": "loops.for-range.1",
+       "output": "1 2 3 4 5 6 7 8 9 10"
+      },
+      {
+       "type": "example",
+       "title": "ಹಾಯ್ ಅನ್ನು 3 ಬಾರಿ",
+       "code": "for i in range(3):\n    print(\"Hi\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "3 ಬಾರಿ ಪುನರಾವರ್ತಿಸಿ",
+         "code": "for i in range(3):"
+        },
+        {
+         "kn": "\"Hi\" ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(\"Hi\")"
+        }
+       ],
+       "exId": "loops.for-range.2",
+       "output": "Hi\nHi\nHi"
+      },
+      {
+       "type": "example",
+       "title": "10 ರಿಂದ 1 ರವರೆಗೆ ಹಿಮ್ಮುಖ ಎಣಿಕೆ",
+       "code": "for i in range(10, 0, -1):\n    print(i, end=\" \")\nprint(\"ಉಡಾವಣೆ!\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "i ಬಳಸಿಕೊಂಡು 10 ರಿಂದ 1 ರವರೆಗೆ ಎಣಿಸಿ",
+         "code": "for i in range(10, 0, -1):"
+        }
+       ],
+       "exId": "loops.for-range.3",
+       "output": "10 9 8 7 6 5 4 3 2 1 ಉಡಾವಣೆ!"
+      },
+      {
+       "type": "example",
+       "title": "ಗುಣಾಕಾರ ಕೋಷ್ಟಕ",
+       "code": "n = int(input(\"Enter n: \"))\nfor i in range(1, 11):\n    print(n, \"x\", i, \"=\", n * i)",
+       "inputs": [
+        "7"
+       ],
+       "algo": [
+        {
+         "kn": "ಬಳಕೆದಾರರಿಂದ ಸಂಖ್ಯೆ ಎನ್ ಅನ್ನು ಇನ್‌ಪುಟ್ ಆಗಿ ತೆಗೆದುಕೊಳ್ಳಿ",
+         "code": "n = int(input(\"Enter n: \"))"
+        },
+        {
+         "kn": "i 1 ರಿಂದ 10 ರವರೆಗೆ",
+         "code": "for i in range(1, 11):"
+        }
+       ],
+       "exId": "loops.for-range.4",
+       "output": "Enter n: 7\n7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35\n7 x 6 = 42\n7 x 7 = 49\n7 x 8 = 56\n7 x 9 = 63\n7 x 10 = 70"
+      },
+      {
+       "type": "exercise",
+       "question": "0 ರಿಂದ 4 ರವರೆಗೆ ಮುದ್ರಿಸಲು ಖಾಲಿ ತುಂಬಿ:",
+       "code": "for i in ____(5):\n    print(i)",
+       "answers": [
+        "range"
+       ],
+       "inputs": [],
+       "solutionOutput": "0\n1\n2\n3\n4"
+      }
+     ]
+    },
+    {
+     "id": "for-items",
+     "title": "ಪಠ್ಯ ಮತ್ತು ಪಟ್ಟಿಯ ಮೇಲೆ for",
+     "english": "Looping over strings and lists",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "for ಕೇವಲ range ಮೇಲಷ್ಟೇ ಅಲ್ಲ; ಪಠ್ಯದ ಪ್ರತಿ ಅಕ್ಷರ, ಪಟ್ಟಿಯ ಪ್ರತಿ ಅಂಶದ ಮೇಲೂ ಓಡುತ್ತದೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಪಟ್ಟಿಯ ಪ್ರತಿ ಅಂಶ",
+       "code": "numbers = [4, 8, 15]\nfor item in numbers:\n    print(item * 2)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "numbers ಪಟ್ಟಿಯಲ್ಲಿನ ಪ್ರತಿ item ಗೆ",
+         "code": "for item in numbers:"
+        }
+       ],
+       "exId": "loops.for-items.1",
+       "output": "8\n16\n30"
+      },
+      {
+       "type": "example",
+       "title": "ಪದದ ಪ್ರತಿ ಅಕ್ಷರ",
+       "code": "word = \"Python\"\nfor ch in word:\n    print(ch, end=\"-\")\nprint()",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "word ನಲ್ಲಿನ ಪ್ರತಿ ch ಗೆ",
+         "code": "for ch in word:"
+        }
+       ],
+       "exId": "loops.for-items.2",
+       "output": "P-y-t-h-o-n-"
+      },
+      {
+       "type": "example",
+       "title": "ಸ್ವರಗಳನ್ನು ಎಣಿಸುವುದು",
+       "code": "word = \"education\"\ncount = 0\nfor ch in word:\n    if ch in \"aeiou\":\n        count += 1\nprint(count)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ವರ್ಡ್ ಗೆ \"education\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "word = \"education\""
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಕೌಂಟ್ ಗೆ ಸಂಖ್ಯೆ 0 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "count = 0"
+        },
+        {
+         "kn": "word ನಲ್ಲಿನ ಪ್ರತಿ ch ಗೆ",
+         "code": "for ch in word:"
+        },
+        {
+         "kn": "ch \"aeiou\" ನಲ್ಲಿ ಇದ್ದರೆ",
+         "code": "if ch in \"aeiou\":"
+        },
+        {
+         "kn": "ಕೌಂಟ್ ಗೆ ಒಂದನ್ನು ಕೂಡಿಸಿ",
+         "code": "count += 1"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಕೌಂಟ್ ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(count)"
+        }
+       ],
+       "exId": "loops.for-items.3",
+       "output": "5"
+      },
+      {
+       "type": "example",
+       "title": "ಸ್ಥಾನ ಸಂಖ್ಯೆಯೊಂದಿಗೆ — enumerate()",
+       "code": "subjects = [\"ಕನ್ನಡ\", \"ಗಣಿತ\", \"ವಿಜ್ಞಾನ\"]\nfor i, s in enumerate(subjects, start=1):\n    print(i, s)",
+       "inputs": [],
+       "algo": [],
+       "exId": "loops.for-items.4",
+       "output": "1 ಕನ್ನಡ\n2 ಗಣಿತ\n3 ವಿಜ್ಞಾನ"
+      },
+      {
+       "type": "exercise",
+       "question": "ಪಟ್ಟಿಯ ಪ್ರತಿ ಹಣ್ಣು ಮುದ್ರಿಸಲು ಖಾಲಿ ತುಂಬಿ:",
+       "code": "fruits = [\"ಮಾವು\", \"ಬಾಳೆ\"]\nfor f ____ fruits:\n    print(f)",
+       "answers": [
+        "in"
+       ],
+       "inputs": [],
+       "solutionOutput": "ಮಾವು\nಬಾಳೆ"
+      }
+     ]
+    },
+    {
+     "id": "while",
+     "title": "while ಲೂಪ್",
+     "english": "while loops",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಷರತ್ತು True ಇರುವವರೆಗೆ while ಓಡುತ್ತದೆ. ಎಷ್ಟು ಸುತ್ತು ಎಂದು ಮೊದಲೇ ಗೊತ್ತಿಲ್ಲದಾಗ ಸೂಕ್ತ. ಮೂರು ಭಾಗ ನೆನಪಿಡಿ: (1) ಲೂಪ್‌ಗೆ ಮೊದಲು ಆರಂಭದ ಮೌಲ್ಯ, (2) ಷರತ್ತು, (3) ಒಳಗೆ ಬದಲಾವಣೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಹಾಯ್ ಅನ್ನು 5 ಬಾರಿ (while)",
+       "code": "j = 0\nwhile j < 5:\n    print(\"Hi\")\n    j += 1",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಜೆ ಗೆ ಸಂಖ್ಯೆ 0 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "j = 0"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಜೆ ಐದಕ್ಕಿಂತ ಕಡಿಮೆ ಇರಬೇಕು ಎಂಬ ಷರತ್ತಿನೊಂದಿಗೆ ವೈಲ್ ಲೂಪ್ ಅನ್ನು ಜಾರಿ ಮಾಡಿ",
+         "code": "while j < 5:"
+        },
+        {
+         "kn": "\"Hi\" ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(\"Hi\")"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಜೆ ಗೆ ಒಂದನ್ನು ಕೂಡಿಸಿ",
+         "code": "j += 1"
+        }
+       ],
+       "exId": "loops.while.1",
+       "output": "Hi\nHi\nHi\nHi\nHi"
+      },
+      {
+       "type": "note",
+       "kind": "note",
+       "text": "ಹಳೆಯ PDF ಟಿಪ್ಪಣಿಯ while ಉದಾಹರಣೆಯಲ್ಲಿ j = 0 ಮತ್ತು result = 0 ಆರಂಭದ ಸಾಲುಗಳು ಇರಲಿಲ್ಲ; ಅವು ಇಲ್ಲದೆ ಪೈಥಾನ್ NameError ಕೊಡುತ್ತದೆ. ಇಲ್ಲಿನ ಉದಾಹರಣೆಗಳಲ್ಲಿ ಅವನ್ನು ಸೇರಿಸಲಾಗಿದೆ."
+      },
+      {
+       "type": "example",
+       "title": "1 ರಿಂದ n ರವರೆಗಿನ ಮೊತ್ತ (ಹಿಮ್ಮುಖವಾಗಿ)",
+       "code": "n = 5\nresult = 0\nwhile n > 0:\n    result += n\n    n -= 1\nprint(result)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎನ್ ಗೆ ಸಂಖ್ಯೆ 5 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "n = 5"
+        },
+        {
+         "kn": "ಫಲಿತಾಂಶ ಎಂಬ ವೇರಿಯಬಲ್‌ಗೆ ಸೊನ್ನೆಯನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "result = 0"
+        },
+        {
+         "kn": "ಈಗ ವೈಲ್ ಲೂಪ್ ಅನ್ನು  ವೇರಿಯಬಲ್ ಎನ್ ಸೊನ್ನೆಗಿಂತ ದೊಡ್ಡದಾಗಿರಬೇಕು ಎಂಬ ಷರತ್ತಿನೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸಿ",
+         "code": "while n > 0:"
+        }
+       ],
+       "exId": "loops.while.2",
+       "output": "15"
+      },
+      {
+       "type": "example",
+       "title": "ಅಂಕಿಗಳ ಮೊತ್ತ",
+       "code": "number = 4825\ndigit_sum = 0\nwhile number > 0:\n    digit_sum += number % 10\n    number //= 10\nprint(digit_sum)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಸಂಖ್ಯೆ ಗೆ 4825 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "number = 4825"
+        },
+        {
+         "kn": "ಸಂಖ್ಯೆ ಸೊನ್ನೆಗಿಂತ ಹೆಚ್ಚಿದ್ದರೆ ವೈಲ್ ಲೂಪ್ ಅನ್ನು ಜಾರಿಗೊಳಿಸಿ",
+         "code": "while number > 0:"
+        },
+        {
+         "kn": "ಸಂಖ್ಯೆ //= 10",
+         "code": "number //= 10"
+        }
+       ],
+       "exId": "loops.while.3",
+       "output": "19"
+      },
+      {
+       "type": "mistake",
+       "title": "ಆರಂಭದ ಮೌಲ್ಯ ಮರೆಯುವುದು",
+       "code": "while j < 3:\n    print(j)\n    j += 1",
+       "fix": "ಲೂಪ್‌ಗೆ ಮೊದಲು j = 0 ಬರೆಯಿರಿ.",
+       "fixedCode": "j = 0\nwhile j < 3:\n    print(j)\n    j += 1",
+       "error": "NameError: name 'j' is not defined",
+       "fixedOutput": "0\n1\n2"
+      },
+      {
+       "type": "note",
+       "kind": "warning",
+       "text": "ಒಳಗೆ ವೇರಿಯಬಲ್ ಬದಲಾಗದಿದ್ದರೆ ಷರತ್ತು ಎಂದಿಗೂ False ಆಗುವುದಿಲ್ಲ — ಲೂಪ್ ನಿಲ್ಲುವುದೇ ಇಲ್ಲ (infinite loop). ಎಡಿಟರ್ ಸ್ಥಗಿತವಾದರೆ ಪುಟವನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ."
+      },
+      {
+       "type": "exercise",
+       "question": "i 5 ಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವವರೆಗೆ ಓಡುವ ಲೂಪ್‌ನ ಪದ ತುಂಬಿ:",
+       "code": "i = 0\n____ i < 5:\n    i += 1\nprint(i)",
+       "answers": [
+        "while"
+       ],
+       "inputs": [],
+       "solutionOutput": "5"
+      }
+     ]
+    },
+    {
+     "id": "break-continue",
+     "title": "break ಮತ್ತು continue",
+     "english": "break and continue",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "break ಲೂಪ್ ಅನ್ನು ತಕ್ಷಣ ನಿಲ್ಲಿಸುತ್ತದೆ. continue ಈ ಸುತ್ತಿನ ಉಳಿದ ಸಾಲುಗಳನ್ನು ಬಿಟ್ಟು ಮುಂದಿನ ಸುತ್ತಿಗೆ ಹೋಗುತ್ತದೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಮೊದಲ 7 ರ ಗುಣಕ ಸಿಕ್ಕಾಗ ನಿಲ್ಲಿಸಿ",
+       "code": "for n in range(20, 40):\n    if n % 7 == 0:\n        print(\"ಸಿಕ್ಕಿತು:\", n)\n        break",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "n 20 ರಿಂದ 39 ರವರೆಗೆ",
+         "code": "for n in range(20, 40):"
+        },
+        {
+         "kn": "n 7 ರಿಂದ ಭಾಗವಾದರೆ",
+         "code": "if n % 7 == 0:"
+        },
+        {
+         "kn": "ಲೂಪ್ ನಿಲ್ಲಿಸಿ",
+         "code": "break"
+        }
+       ],
+       "exId": "loops.break-continue.1",
+       "output": "ಸಿಕ್ಕಿತು: 21"
+      },
+      {
+       "type": "example",
+       "title": "ಸರಿಯಾದ ಊಹೆ ಬರುವವರೆಗೆ",
+       "code": "secret = 7\nwhile True:\n    guess = int(input(\"ಊಹಿಸಿ: \"))\n    if guess == secret:\n        print(\"ಸರಿ!\")\n        break\n    print(\"ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ\")",
+       "inputs": [
+        "3",
+        "9",
+        "7"
+       ],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಸೀಕ್ರೆಟ್ ಗೆ ಸಂಖ್ಯೆ 7 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "secret = 7"
+        },
+        {
+         "kn": "guess secret ಗೆ ಸಮವಾಗಿದ್ದರೆ",
+         "code": "if guess == secret:"
+        },
+        {
+         "kn": "\"ಸರಿ!\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ಸರಿ!\")"
+        },
+        {
+         "kn": "ಲೂಪ್ ನಿಲ್ಲಿಸಿ",
+         "code": "break"
+        }
+       ],
+       "exId": "loops.break-continue.2",
+       "output": "ಊಹಿಸಿ: 3\nಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ\nಊಹಿಸಿ: 9\nಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ\nಊಹಿಸಿ: 7\nಸರಿ!"
+      },
+      {
+       "type": "example",
+       "title": "3 ರ ಗುಣಕಗಳನ್ನು ಬಿಟ್ಟು",
+       "code": "for i in range(1, 11):\n    if i % 3 == 0:\n        continue\n    print(i, end=\" \")\nprint()",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "i 1 ರಿಂದ 10 ರವರೆಗೆ",
+         "code": "for i in range(1, 11):"
+        },
+        {
+         "kn": "i 3 ರಿಂದ ಭಾಗವಾದರೆ",
+         "code": "if i % 3 == 0:"
+        },
+        {
+         "kn": "ಮುಂದಿನ ಸುತ್ತಿಗೆ ಹೋಗಿ",
+         "code": "continue"
+        }
+       ],
+       "exId": "loops.break-continue.3",
+       "output": "1 2 4 5 7 8 10"
+      },
+      {
+       "type": "example",
+       "title": "for ... else: ಹುಡುಕಿದೆ, ಸಿಗಲಿಲ್ಲ",
+       "code": "for n in [4, 8, 10]:\n    if n % 2 == 1:\n        print(\"ಬೆಸ ಸಿಕ್ಕಿತು\")\n        break\nelse:\n    print(\"ಬೆಸ ಸಂಖ್ಯೆ ಇಲ್ಲ\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "loops.break-continue.4",
+       "output": "ಬೆಸ ಸಂಖ್ಯೆ ಇಲ್ಲ"
+      },
+      {
+       "type": "exercise",
+       "question": "ಲೂಪ್ ಅನ್ನು ತಕ್ಷಣ ನಿಲ್ಲಿಸುವ ಪದ ತುಂಬಿ:",
+       "code": "for i in range(10):\n    if i == 3:\n        ____\nprint(i)",
+       "answers": [
+        "break"
+       ],
+       "inputs": [],
+       "solutionOutput": "3"
+      }
+     ]
+    },
+    {
+     "id": "patterns",
+     "title": "ನೆಸ್ಟೆಡ್ ಲೂಪ್ ಮತ್ತು ಸಾಮಾನ್ಯ ಮಾದರಿಗಳು",
+     "english": "Nested loops and patterns",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಲೂಪ್ ಒಳಗೆ ಲೂಪ್: ಹೊರಗಿನ ಪ್ರತಿ ಸುತ್ತಿಗೆ ಒಳಗಿನದು ಪೂರ್ತಿ ಓಡುತ್ತದೆ. ಕೋಷ್ಟಕಗಳು ಮತ್ತು ನಕ್ಷತ್ರ ಮಾದರಿಗಳಿಗೆ ಇದು ಬೇಕು."
+      },
+      {
+       "type": "example",
+       "title": "ನಕ್ಷತ್ರ ತ್ರಿಕೋನ",
+       "code": "for row in range(1, 5):\n    print(\"*\" * row)",
+       "inputs": [],
+       "algo": [],
+       "exId": "loops.patterns.1",
+       "output": "*\n**\n***\n****"
+      },
+      {
+       "type": "example",
+       "title": "ನೆಸ್ಟೆಡ್ ಲೂಪ್ ಕೋಷ್ಟಕ",
+       "code": "for i in range(1, 4):\n    for j in range(1, 4):\n        print(i * j, end=\"\\t\")\n    print()",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "i 1 ರಿಂದ 3 ರವರೆಗೆ",
+         "code": "for i in range(1, 4):"
+        },
+        {
+         "kn": "j 1 ರಿಂದ 3 ರವರೆಗೆ",
+         "code": "for j in range(1, 4):"
+        },
+        {
+         "kn": "ಖಾಲಿ ಸಾಲನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print()"
+        }
+       ],
+       "exId": "loops.patterns.2",
+       "output": "1\t2\t3\n2\t4\t6\n3\t6\t9"
+      },
+      {
+       "type": "h",
+       "text": "ಮೂರು ಮುಖ್ಯ ಮಾದರಿಗಳು"
+      },
+      {
+       "type": "list",
+       "items": [
+        "ಮೊತ್ತ: total = 0, ಲೂಪ್‌ನಲ್ಲಿ total += x",
+        "ಎಣಿಕೆ: count = 0, ಷರತ್ತು ನಿಜವಾದಾಗ count += 1",
+        "ಗರಿಷ್ಠ: best = ಮೊದಲ ಅಂಶ, ದೊಡ್ಡದು ಸಿಕ್ಕಾಗ best = x"
+       ]
+      },
+      {
+       "type": "example",
+       "title": "ಫ್ಯಾಕ್ಟೋರಿಯಲ್ (ಗುಣಲಬ್ಧ ಮಾದರಿ)",
+       "code": "n = 5\nfact = 1\nfor i in range(1, n + 1):\n    fact *= i\nprint(fact)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎನ್ ಗೆ ಸಂಖ್ಯೆ 5 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "n = 5"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಫ್ಯಾಕ್ಟ್ ಗೆ ಸಂಖ್ಯೆ ಒಂದನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "fact = 1"
+        },
+        {
+         "kn": "ಐ 1 ರಿಂದ ಎನ್ ವರೆಗೆ",
+         "code": "for i in range(1, n + 1):"
+        }
+       ],
+       "exId": "loops.patterns.3",
+       "output": "120"
+      },
+      {
+       "type": "example",
+       "title": "ಗರಿಷ್ಠ ಅಂಕ ಹುಡುಕುವುದು",
+       "code": "marks = [67, 92, 78, 85]\nbest = marks[0]\nfor m in marks:\n    if m > best:\n        best = m\nprint(best)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "marks ಪಟ್ಟಿಯಲ್ಲಿನ ಪ್ರತಿ m ಗೆ",
+         "code": "for m in marks:"
+        },
+        {
+         "kn": "m best ಗಿಂತ ದೊಡ್ಡದಾಗಿದ್ದರೆ",
+         "code": "if m > best:"
+        },
+        {
+         "kn": "best ಗೆ m ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "best = m"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ best ಅನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(best)"
+        }
+       ],
+       "exId": "loops.patterns.4",
+       "output": "92"
+      },
+      {
+       "type": "exercise",
+       "question": "ಮೊತ್ತದ ಮಾದರಿ: ಖಾಲಿ ತುಂಬಿ",
+       "code": "total = 0\nfor x in [2, 4, 6]:\n    total ____ x\nprint(total)",
+       "answers": [
+        "+="
+       ],
+       "inputs": [],
+       "solutionOutput": "12"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "3.2 First Steps Towards Programming; 4.2 for Statements; 4.3 The range() Function; 4.4 break and continue"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 7: Iteration"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 2: Flow Control (while, for, range)"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 6: Flow of Control"
+    },
+    {
+     "id": "cs50p",
+     "where": "Lecture 2: Loops"
+    },
+    {
+     "id": "pcc",
+     "where": "Chapter 7: User Input and while Loops"
+    },
+    {
+     "id": "spoken",
+     "where": "Python loops tutorials"
+    }
+   ]
+  },
+  {
+   "id": "errors",
+   "title": "ದೋಷ ಪ್ರಕಾರಗಳು",
+   "english": "Error types",
+   "icon": "🐞",
+   "level": "ಮಧ್ಯಮ",
+   "pdf": "error handling.pdf",
+   "quiz": 7,
+   "practice": 1,
+   "intro": "ತಪ್ಪುಗಳು ಕಲಿಕೆಯ ಭಾಗ. ಪೈಥಾನ್ ದೋಷ ಸಂದೇಶ ಏನು ತಪ್ಪಾಯಿತು ಮತ್ತು ಎಲ್ಲಿ ಎಂದು ಹೇಳುತ್ತದೆ — ಅದನ್ನು ಓದಲು ಕಲಿತರೆ ಅರ್ಧ ಸಮಸ್ಯೆ ಬಗೆಹರಿದಂತೆ.",
+   "pages": [
+    {
+     "id": "read",
+     "title": "ದೋಷ ಸಂದೇಶ ಓದುವುದು",
+     "english": "Reading an error message",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ದೋಷ ಬಂದಾಗ ಪೈಥಾನ್ ‘Traceback’ ತೋರಿಸುತ್ತದೆ. ಕೆಳಗಿನಿಂದ ಮೇಲಕ್ಕೆ ಓದಿ: ಕೊನೆಯ ಸಾಲಿನಲ್ಲಿ ದೋಷದ ಹೆಸರು ಮತ್ತು ಕಾರಣ; ಅದರ ಮೇಲೆ ‘line 3’ ಎಂದು ದೋಷ ಆದ ಸಾಲಿನ ಸಂಖ್ಯೆ."
+      },
+      {
+       "type": "list",
+       "items": [
+        "ದೋಷದ ಹೆಸರು (ಉದಾ: NameError) — ಯಾವ ರೀತಿಯ ತಪ್ಪು",
+        "ಸಂದೇಶ (ಉದಾ: name 'totl' is not defined) — ನಿಖರವಾಗಿ ಏನು",
+        "ಸಾಲಿನ ಸಂಖ್ಯೆ — ಎಲ್ಲಿ ನೋಡಬೇಕು"
+       ]
+      },
+      {
+       "type": "mistake",
+       "title": "ಹೆಸರನ್ನು ತಪ್ಪಾಗಿ ಬರೆಯುವುದು",
+       "code": "total = 10\nprint(totl)",
+       "fix": "ವೇರಿಯಬಲ್ ಹೆಸರಿನ ಸ್ಪೆಲ್ಲಿಂಗ್ ಪರಿಶೀಲಿಸಿ.",
+       "fixedCode": "total = 10\nprint(total)",
+       "error": "NameError: name 'totl' is not defined",
+       "fixedOutput": "10"
+      },
+      {
+       "type": "note",
+       "kind": "note",
+       "text": "ಕಲಿಕೆಮೇಟ್‌ನ ಅಭ್ಯಾಸ ಪುಟದಲ್ಲಿ ಕೋಡ್ ಓಡಿಸಿದಾಗ ದೋಷ ಬಂದರೆ, ಅದನ್ನು ‘ದೋಷ ಸಂದೇಶ’ ಪೆಟ್ಟಿಗೆಗೆ ಅಂಟಿಸಿ ‘ಅನುವಾದಿಸಿ’ ಒತ್ತಿ. ಆಪ್ ದೋಷದ ಪ್ರಕಾರ (ಯಂತ್ರ ಕಲಿಕೆ ಮಾದರಿ + ದೋಷದ ಹೆಸರು) ಮತ್ತು ಕನ್ನಡದಲ್ಲಿ ಕಾರಣ, ಪರಿಹಾರ ತೋರಿಸುತ್ತದೆ."
+      },
+      {
+       "type": "note",
+       "kind": "tip",
+       "text": "ದೋಷ ಬಂದರೆ ಗಾಬರಿ ಬೇಡ: (1) ಕೊನೆಯ ಸಾಲು ಓದಿ, (2) ಹೇಳಿದ ಸಾಲಿಗೆ ಹೋಗಿ, (3) ಅದರ ಹಿಂದಿನ ಸಾಲನ್ನೂ ನೋಡಿ — ಮುಚ್ಚದ ಆವರಣದಂತಹ ತಪ್ಪುಗಳು ಹಿಂದಿನ ಸಾಲಿನಲ್ಲಿರುತ್ತವೆ."
+      },
+      {
+       "type": "exercise",
+       "question": "ದೋಷದ ಹೆಸರು Traceback ನ ಯಾವ ಸಾಲಿನಲ್ಲಿ? (ಮೊದಲ / ಕೊನೆಯ)",
+       "code": "answer = \"____\"\nprint(answer == \"ಕೊನೆಯ\")",
+       "answers": [
+        "ಕೊನೆಯ"
+       ],
+       "inputs": [],
+       "solutionOutput": "True"
+      }
+     ]
+    },
+    {
+     "id": "syntax",
+     "title": "SyntaxError ಮತ್ತು IndentationError",
+     "english": "SyntaxError and IndentationError",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಇವು ಬರೆಯುವ ನಿಯಮದ ತಪ್ಪುಗಳು: ಪೈಥಾನ್ ಕೋಡ್ ಓಡಿಸುವ ಮುನ್ನವೇ ಪತ್ತೆ ಮಾಡುತ್ತದೆ, ಹಾಗಾಗಿ ಒಂದು ಸಾಲೂ ಓಡುವುದಿಲ್ಲ."
+      },
+      {
+       "type": "mistake",
+       "title": "ಮುಚ್ಚದ ಆವರಣ",
+       "code": "print(\"ನಮಸ್ಕಾರ\"",
+       "fix": "ತೆರೆದ ( ಅನ್ನು ) ನಿಂದ ಮುಚ್ಚಿ.",
+       "fixedCode": "print(\"ನಮಸ್ಕಾರ\")",
+       "error": "SyntaxError: '(' was never closed",
+       "fixedOutput": "ನಮಸ್ಕಾರ"
+      },
+      {
+       "type": "mistake",
+       "title": "ಮುಚ್ಚದ ಉದ್ಧರಣ ಚಿಹ್ನೆ",
+       "code": "print(\"ನಮಸ್ಕಾರ)",
+       "fix": "\" ಅನ್ನು ಅದೇ ಸಾಲಿನಲ್ಲಿ ಮುಚ್ಚಿ.",
+       "fixedCode": "print(\"ನಮಸ್ಕಾರ\")",
+       "error": "SyntaxError: unterminated string literal (detected at line 1)",
+       "fixedOutput": "ನಮಸ್ಕಾರ"
+      },
+      {
+       "type": "mistake",
+       "title": "ಕೊಲನ್ ಮರೆತಿರುವುದು",
+       "code": "for i in range(3)\n    print(i)",
+       "fix": "for/if/while/def ಸಾಲಿನ ಕೊನೆಯಲ್ಲಿ :",
+       "fixedCode": "for i in range(3):\n    print(i)",
+       "error": "SyntaxError: expected ':'",
+       "fixedOutput": "0\n1\n2"
+      },
+      {
+       "type": "mistake",
+       "title": "ಅನಗತ್ಯ ಇಂಡೆಂಟೇಶನ್",
+       "code": "x = 5\n    print(x)",
+       "fix": "ಬ್ಲಾಕ್ ಒಳಗಿಲ್ಲದ ಸಾಲನ್ನು ಎಡಕ್ಕೆ ಸರಿಸಿ.",
+       "fixedCode": "x = 5\nprint(x)",
+       "error": "IndentationError: unexpected indent",
+       "fixedOutput": "5"
+      },
+      {
+       "type": "mistake",
+       "title": "ಒಳಗಿನ ಸಾಲು ಸರಿಸದಿರುವುದು",
+       "code": "if True:\nprint(\"ಹೌದು\")",
+       "fix": "if ನ ಒಳಗಿನ ಸಾಲಿಗೆ 4 ಸ್ಪೇಸ್.",
+       "fixedCode": "if True:\n    print(\"ಹೌದು\")",
+       "error": "IndentationError: expected an indented block after 'if' statement on line 1",
+       "fixedOutput": "ಹೌದು"
+      }
+     ]
+    },
+    {
+     "id": "runtime",
+     "title": "ಓಡುವಾಗ ಬರುವ ದೋಷಗಳು",
+     "english": "Runtime errors",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಸಿಂಟ್ಯಾಕ್ಸ್ ಸರಿ ಇದ್ದರೂ, ಓಡುವಾಗ ಏನಾದರೂ ಅಸಾಧ್ಯವಾದರೆ ಈ ದೋಷಗಳು ಬರುತ್ತವೆ. ದೋಷದ ಸಾಲಿನವರೆಗೆ ಕೋಡ್ ಓಡಿರುತ್ತದೆ."
+      },
+      {
+       "type": "table",
+       "head": [
+        "ದೋಷ",
+        "ಯಾವಾಗ?"
+       ],
+       "rows": [
+        [
+         "NameError",
+         "ಇಲ್ಲದ ಹೆಸರು ಬಳಸಿದಾಗ"
+        ],
+        [
+         "TypeError",
+         "ಪ್ರಕಾರ ಹೊಂದದ ಕೆಲಸ (ಪಠ್ಯ + ಸಂಖ್ಯೆ)"
+        ],
+        [
+         "ValueError",
+         "ಪ್ರಕಾರ ಸರಿ, ಮೌಲ್ಯ ತಪ್ಪು (int(\"ಹತ್ತು\"))"
+        ],
+        [
+         "ZeroDivisionError",
+         "0 ಯಿಂದ ಭಾಗಿಸಿದಾಗ"
+        ],
+        [
+         "IndexError",
+         "ಪಟ್ಟಿ/ಪಠ್ಯದಲ್ಲಿ ಇಲ್ಲದ ಸ್ಥಾನ"
+        ],
+        [
+         "KeyError",
+         "ಡಿಕ್ಷನರಿಯಲ್ಲಿ ಇಲ್ಲದ ಕೀ"
+        ],
+        [
+         "AttributeError",
+         "ಆ ಪ್ರಕಾರಕ್ಕೆ ಇಲ್ಲದ ಮೆಥಡ್"
+        ],
+        [
+         "ModuleNotFoundError",
+         "ಇಲ್ಲದ ಮಾಡ್ಯೂಲ್ import"
+        ]
+       ]
+      },
+      {
+       "type": "mistake",
+       "title": "TypeError",
+       "code": "age = 15\nprint(\"ವಯಸ್ಸು \" + age)",
+       "fix": "str(age) ಅಥವಾ ಅಲ್ಪವಿರಾಮ.",
+       "fixedCode": "age = 15\nprint(\"ವಯಸ್ಸು\", age)",
+       "error": "TypeError: can only concatenate str (not \"int\") to str",
+       "fixedOutput": "ವಯಸ್ಸು 15"
+      },
+      {
+       "type": "mistake",
+       "title": "ValueError",
+       "code": "n = int(\"12a\")",
+       "fix": "int() ಗೆ ಅಂಕಿಗಳು ಮಾತ್ರ ಇರುವ ಪಠ್ಯ ಕೊಡಿ.",
+       "fixedCode": "n = int(\"12\")\nprint(n)",
+       "error": "ValueError: invalid literal for int() with base 10: '12a'",
+       "fixedOutput": "12"
+      },
+      {
+       "type": "mistake",
+       "title": "ZeroDivisionError",
+       "code": "total = 100\ncount = 0\nprint(total / count)",
+       "fix": "count 0 ಆದರೆ ಭಾಗಿಸಬೇಡಿ.",
+       "fixedCode": "total = 100\ncount = 0\nif count > 0:\n    print(total / count)\nelse:\n    print(\"ಮಾಹಿತಿ ಇಲ್ಲ\")",
+       "error": "ZeroDivisionError: division by zero",
+       "fixedOutput": "ಮಾಹಿತಿ ಇಲ್ಲ"
+      },
+      {
+       "type": "mistake",
+       "title": "IndexError",
+       "code": "marks = [70, 80]\nprint(marks[2])",
+       "fix": "ಸ್ಥಾನಗಳು 0 ಯಿಂದ len-1.",
+       "fixedCode": "marks = [70, 80]\nprint(marks[1])",
+       "error": "IndexError: list index out of range",
+       "fixedOutput": "80"
+      },
+      {
+       "type": "mistake",
+       "title": "AttributeError",
+       "code": "n = 5\nn.append(6)",
+       "fix": "append() ಪಟ್ಟಿಗೆ ಮಾತ್ರ.",
+       "fixedCode": "n = [5]\nn.append(6)\nprint(n)",
+       "error": "AttributeError: 'int' object has no attribute 'append'",
+       "fixedOutput": "[5, 6]"
+      }
+     ]
+    },
+    {
+     "id": "try",
+     "title": "try ... except — ದೋಷವನ್ನು ನಿಭಾಯಿಸುವುದು",
+     "english": "Handling errors with try/except",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಬಳಕೆದಾರರು ತಪ್ಪು ಇನ್‌ಪುಟ್ ಕೊಟ್ಟಾಗ ಪ್ರೋಗ್ರಾಂ ಕುಸಿಯಬಾರದು. try ಒಳಗೆ ದೋಷ ಬರಬಹುದಾದ ಕೋಡ್; except ಒಳಗೆ ದೋಷ ಬಂದರೆ ಏನು ಮಾಡಬೇಕು."
+      },
+      {
+       "type": "example",
+       "title": "ಸಂಖ್ಯೆ ಅಲ್ಲದ ಇನ್‌ಪುಟ್",
+       "code": "try:\n    n = int(input(\"ಸಂಖ್ಯೆ: \"))\n    print(\"ಎರಡರಷ್ಟು:\", n * 2)\nexcept ValueError:\n    print(\"ದಯವಿಟ್ಟು ಅಂಕಿಗಳನ್ನು ಮಾತ್ರ ಬರೆಯಿರಿ\")",
+       "inputs": [
+        "ಹತ್ತು"
+       ],
+       "algo": [],
+       "exId": "errors.try.1",
+       "output": "ಸಂಖ್ಯೆ: ಹತ್ತು\nದಯವಿಟ್ಟು ಅಂಕಿಗಳನ್ನು ಮಾತ್ರ ಬರೆಯಿರಿ"
+      },
+      {
+       "type": "example",
+       "title": "ಹಲವು except ಮತ್ತು finally",
+       "code": "for b in [5, 0]:\n    try:\n        print(10 / b)\n    except ZeroDivisionError:\n        print(\"0 ಯಿಂದ ಭಾಗಿಸಲು ಆಗದು\")\n    finally:\n        print(\"ಪರಿಶೀಲನೆ ಮುಗಿಯಿತು\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "errors.try.2",
+       "output": "2.0\nಪರಿಶೀಲನೆ ಮುಗಿಯಿತು\n0 ಯಿಂದ ಭಾಗಿಸಲು ಆಗದು\nಪರಿಶೀಲನೆ ಮುಗಿಯಿತು"
+      },
+      {
+       "type": "example",
+       "title": "ಸರಿಯಾದ ಇನ್‌ಪುಟ್ ಬರುವವರೆಗೆ ಕೇಳುವುದು",
+       "code": "while True:\n    try:\n        age = int(input(\"ವಯಸ್ಸು: \"))\n        break\n    except ValueError:\n        print(\"ಸಂಖ್ಯೆ ಬರೆಯಿರಿ\")\nprint(\"ಸರಿ:\", age)",
+       "inputs": [
+        "abc",
+        "15"
+       ],
+       "algo": [],
+       "exId": "errors.try.3",
+       "output": "ವಯಸ್ಸು: abc\nಸಂಖ್ಯೆ ಬರೆಯಿರಿ\nವಯಸ್ಸು: 15\nಸರಿ: 15"
+      },
+      {
+       "type": "note",
+       "kind": "warning",
+       "text": "ಎಲ್ಲಾ ದೋಷಗಳನ್ನೂ except: ನಿಂದ ಮುಚ್ಚಿಹಾಕಬೇಡಿ — ನಿಜವಾದ ತಪ್ಪುಗಳು ಕಾಣದಂತಾಗುತ್ತವೆ. ನಿರೀಕ್ಷಿತ ದೋಷದ ಹೆಸರನ್ನೇ ಬರೆಯಿರಿ."
+      },
+      {
+       "type": "exercise",
+       "question": "ದೋಷ ಬಂದಾಗ ಓಡುವ ಭಾಗದ ಪದ ತುಂಬಿ:",
+       "code": "try:\n    x = 1 / 0\n____ ZeroDivisionError:\n    print(\"ತಪ್ಪಿತು\")",
+       "answers": [
+        "except"
+       ],
+       "inputs": [],
+       "solutionOutput": "ತಪ್ಪಿತು"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "8 Errors and Exceptions"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 1 (Debugging); Chapter 14 (Catching exceptions)"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 3: Exception Handling"
+    },
+    {
+     "id": "cs50p",
+     "where": "Lecture 3: Exceptions"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 5 (Errors); Class XII Chapter 1: Exception Handling"
+    }
+   ]
+  },
+  {
+   "id": "strings",
+   "title": "ಸ್ಟ್ರಿಂಗ್‌ಗಳು (ಪಠ್ಯ)",
+   "english": "Strings",
+   "icon": "🔤",
+   "level": "ಮಧ್ಯಮ",
+   "practice": 2,
+   "intro": "ಹೆಸರು, ವಾಕ್ಯ, ಇಮೇಲ್, ಪಾಸ್‌ವರ್ಡ್ — ಎಲ್ಲವೂ ಸ್ಟ್ರಿಂಗ್‌ಗಳು. ಅವುಗಳ ಭಾಗ ತೆಗೆಯುವುದು, ಹುಡುಕುವುದು, ಬದಲಿಸುವುದು, ಒಡೆಯುವುದು ಕಲಿಯೋಣ.",
+   "pages": [
+    {
+     "id": "index",
+     "title": "ಸೂಚ್ಯಂಕ (index)",
+     "english": "Indexing",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಸ್ಟ್ರಿಂಗ್‌ನ ಪ್ರತಿ ಅಕ್ಷರಕ್ಕೂ ಒಂದು ಸ್ಥಾನ ಸಂಖ್ಯೆ ಇದೆ — ಎಣಿಕೆ 0 ಯಿಂದ ಶುರು. ಋಣ ಸೂಚ್ಯಂಕ ಕೊನೆಯಿಂದ ಎಣಿಸುತ್ತದೆ: [-1] ಕೊನೆಯ ಅಕ್ಷರ."
+      },
+      {
+       "type": "table",
+       "head": [
+        "ಅಕ್ಷರ",
+        "P",
+        "y",
+        "t",
+        "h",
+        "o",
+        "n"
+       ],
+       "rows": [
+        [
+         "ಸೂಚ್ಯಂಕ",
+         "0",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5"
+        ],
+        [
+         "ಋಣ ಸೂಚ್ಯಂಕ",
+         "-6",
+         "-5",
+         "-4",
+         "-3",
+         "-2",
+         "-1"
+        ]
+       ]
+      },
+      {
+       "type": "example",
+       "title": "ಮೊದಲ, ಕೊನೆಯ ಅಕ್ಷರ ಮತ್ತು ಉದ್ದ",
+       "code": "word = \"Python\"\nprint(word[0])\nprint(word[3])\nprint(word[-1])\nprint(len(word))",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ವರ್ಡ್ ಗೆ \"Python\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "word = \"Python\""
+        },
+        {
+         "kn": "word ನ ಉದ್ದವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(len(word))"
+        }
+       ],
+       "exId": "strings.index.1",
+       "output": "P\nh\nn\n6"
+      },
+      {
+       "type": "mistake",
+       "title": "ಇಲ್ಲದ ಸ್ಥಾನ",
+       "code": "word = \"Python\"\nprint(word[6])",
+       "fix": "ಕೊನೆಯ ಸ್ಥಾನ len(word) - 1; ಅಥವಾ [-1] ಬಳಸಿ.",
+       "fixedCode": "word = \"Python\"\nprint(word[-1])",
+       "error": "IndexError: string index out of range",
+       "fixedOutput": "n"
+      },
+      {
+       "type": "exercise",
+       "question": "ಕೊನೆಯ ಅಕ್ಷರ ತೆಗೆಯಲು ಸೂಚ್ಯಂಕ ತುಂಬಿ:",
+       "code": "word = \"ಮೈಸೂರು\"\nprint(word[____])",
+       "answers": [
+        "-1"
+       ],
+       "inputs": [],
+       "solutionOutput": "ು"
+      }
+     ]
+    },
+    {
+     "id": "slicing",
+     "title": "ಸ್ಲೈಸಿಂಗ್ (slicing)",
+     "english": "Slicing",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "word[a:b] ಸ್ಥಾನ a ಯಿಂದ b ಗೆ ಮುಂಚಿನವರೆಗೆ (b ಸೇರುವುದಿಲ್ಲ). a ಬಿಟ್ಟರೆ ಮೊದಲಿನಿಂದ, b ಬಿಟ್ಟರೆ ಕೊನೆಯವರೆಗೆ. ಮೂರನೇ ಸಂಖ್ಯೆ ಹೆಜ್ಜೆ: [::2] ಒಂದು ಬಿಟ್ಟು ಒಂದು, [::-1] ತಿರುಗಿಸಿ."
+      },
+      {
+       "type": "example",
+       "title": "ಸ್ಲೈಸ್‌ಗಳು",
+       "code": "word = \"Python\"\nprint(word[0:3])\nprint(word[2:])\nprint(word[:4])\nprint(word[::2])\nprint(word[::-1])",
+       "inputs": [],
+       "algo": [],
+       "exId": "strings.slicing.1",
+       "output": "Pyt\nthon\nPyth\nPto\nnohtyP"
+      },
+      {
+       "type": "example",
+       "title": "Palindrome ಪರೀಕ್ಷೆ",
+       "code": "for w in [\"madam\", \"level\", \"python\"]:\n    if w == w[::-1]:\n        print(w, \"palindrome\")\n    else:\n        print(w, \"ಅಲ್ಲ\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "strings.slicing.2",
+       "output": "madam palindrome\nlevel palindrome\npython ಅಲ್ಲ"
+      },
+      {
+       "type": "exercise",
+       "question": "ಮೊದಲ ಮೂರು ಅಕ್ಷರಗಳನ್ನು (Pyt) ತೆಗೆಯಲು ಖಾಲಿ ತುಂಬಿ:",
+       "code": "word = \"Python\"\nprint(word[0:____])",
+       "answers": [
+        "3"
+       ],
+       "inputs": [],
+       "solutionOutput": "Pyt"
+      }
+     ]
+    },
+    {
+     "id": "methods",
+     "title": "ಸ್ಟ್ರಿಂಗ್ ಮೆಥಡ್‌ಗಳು",
+     "english": "String methods",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಮೆಥಡ್ ಎಂದರೆ ಸ್ಟ್ರಿಂಗ್‌ನ ಹಿಂದೆ ಚುಕ್ಕೆ ಹಾಕಿ ಕರೆಯುವ ಫಂಕ್ಷನ್. ಇವು ಹೊಸ ಸ್ಟ್ರಿಂಗ್ ಕೊಡುತ್ತವೆ; ಮೂಲ ಸ್ಟ್ರಿಂಗ್ ಬದಲಾಗುವುದಿಲ್ಲ (immutable)."
+      },
+      {
+       "type": "table",
+       "head": [
+        "ಮೆಥಡ್",
+        "ಕೆಲಸ"
+       ],
+       "rows": [
+        [
+         "upper() / lower()",
+         "ದೊಡ್ಡಕ್ಷರ / ಸಣ್ಣಕ್ಷರ"
+        ],
+        [
+         "title()",
+         "ಪ್ರತಿ ಪದದ ಮೊದಲಕ್ಷರ ದೊಡ್ಡದು"
+        ],
+        [
+         "strip()",
+         "ಎರಡೂ ಬದಿಯ ಸ್ಪೇಸ್ ತೆಗೆ"
+        ],
+        [
+         "replace(a, b)",
+         "a ಇರುವಲ್ಲೆಲ್ಲಾ b"
+        ],
+        [
+         "startswith() / endswith()",
+         "ಹೀಗೆ ಶುರು/ಕೊನೆ ಆಗುತ್ತದೆಯೇ"
+        ],
+        [
+         "isdigit()",
+         "ಎಲ್ಲವೂ ಅಂಕಿಗಳೇ"
+        ]
+       ]
+      },
+      {
+       "type": "example",
+       "title": "ಹೆಸರನ್ನು ಅಚ್ಚುಕಟ್ಟಾಗಿಸುವುದು",
+       "code": "name = \"  ravi kumar  \"\nprint(name.strip().title())\nprint(name.upper())\nprint(name)",
+       "inputs": [],
+       "algo": [],
+       "exId": "strings.methods.1",
+       "output": "Ravi Kumar\n  RAVI KUMAR\n  ravi kumar"
+      },
+      {
+       "type": "example",
+       "title": "replace ಮತ್ತು ಪರೀಕ್ಷೆಗಳು",
+       "code": "text = \"I like tea\"\nprint(text.replace(\"tea\", \"coffee\"))\nprint(\"2026\".isdigit(), \"20a6\".isdigit())\nprint(\"photo.png\".endswith(\".png\"))",
+       "inputs": [],
+       "algo": [],
+       "exId": "strings.methods.2",
+       "output": "I like coffee\nTrue False\nTrue"
+      },
+      {
+       "type": "mistake",
+       "title": "ಸ್ಟ್ರಿಂಗ್ ಅಕ್ಷರವನ್ನು ನೇರ ಬದಲಿಸುವುದು",
+       "code": "word = \"cat\"\nword[0] = \"b\"",
+       "fix": "ಹೊಸ ಸ್ಟ್ರಿಂಗ್ ಮಾಡಿ: \"b\" + word[1:]",
+       "fixedCode": "word = \"cat\"\nword = \"b\" + word[1:]\nprint(word)",
+       "error": "TypeError: 'str' object does not support item assignment",
+       "fixedOutput": "bat"
+      },
+      {
+       "type": "exercise",
+       "question": "ಎಲ್ಲಾ ಅಕ್ಷರಗಳನ್ನು ದೊಡ್ಡಕ್ಷರ ಮಾಡುವ ಮೆಥಡ್ ತುಂಬಿ:",
+       "code": "print(\"hello\".____())",
+       "answers": [
+        "upper"
+       ],
+       "inputs": [],
+       "solutionOutput": "HELLO"
+      }
+     ]
+    },
+    {
+     "id": "search",
+     "title": "ಹುಡುಕುವುದು ಮತ್ತು ಎಣಿಸುವುದು",
+     "english": "Searching",
+     "blocks": [
+      {
+       "type": "example",
+       "title": "in, find(), count()",
+       "code": "email = \"student@school.in\"\nprint(\"@\" in email)\nprint(email.find(\"@\"))\nprint(email.find(\"#\"))\nprint(\"banana\".count(\"a\"))",
+       "inputs": [],
+       "algo": [],
+       "exId": "strings.search.1",
+       "output": "True\n7\n-1\n3"
+      },
+      {
+       "type": "example",
+       "title": "ಸರಳ ಇಮೇಲ್ ಪರೀಕ್ಷೆ",
+       "code": "email = \"ravi@mail.com\"\nif \"@\" in email and \".\" in email:\n    print(\"ಸರಿಯಾಗಿ ಕಾಣುತ್ತದೆ\")\nelse:\n    print(\"ತಪ್ಪು ಇಮೇಲ್\")",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಇಮೇಲ್ ಗೆ \"ravi@mail.com\" ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "email = \"ravi@mail.com\""
+        },
+        {
+         "kn": "ಇಲ್ಲದಿದ್ದರೆ \"ತಪ್ಪು ಇಮೇಲ್\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "else:\n    print(\"ತಪ್ಪು ಇಮೇಲ್\")"
+        }
+       ],
+       "exId": "strings.search.2",
+       "output": "ಸರಿಯಾಗಿ ಕಾಣುತ್ತದೆ"
+      },
+      {
+       "type": "note",
+       "kind": "note",
+       "text": "find() ಸಿಗದಿದ್ದರೆ -1 ಕೊಡುತ್ತದೆ; index() ಸಿಗದಿದ್ದರೆ ValueError ಕೊಡುತ್ತದೆ."
+      },
+      {
+       "type": "exercise",
+       "question": "\"a\" ಎಷ್ಟು ಬಾರಿ ಬಂದಿದೆ ಎಂದು ಎಣಿಸುವ ಮೆಥಡ್ ತುಂಬಿ:",
+       "code": "print(\"banana\".____(\"a\"))",
+       "answers": [
+        "count"
+       ],
+       "inputs": [],
+       "solutionOutput": "3"
+      }
+     ]
+    },
+    {
+     "id": "split-join",
+     "title": "split() ಮತ್ತು join()",
+     "english": "split and join",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "split() ವಾಕ್ಯವನ್ನು ಪದಗಳ ಪಟ್ಟಿಯಾಗಿ ಒಡೆಯುತ್ತದೆ (ಸ್ಪೇಸ್‌ನಲ್ಲಿ, ಅಥವಾ ಕೊಟ್ಟ ಚಿಹ್ನೆಯಲ್ಲಿ). \"-\".join(ಪಟ್ಟಿ) ಪಟ್ಟಿಯನ್ನು ಮತ್ತೆ ಒಂದೇ ಸ್ಟ್ರಿಂಗ್ ಮಾಡುತ್ತದೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಪದಗಳನ್ನು ಎಣಿಸುವುದು",
+       "code": "text = \"ನಾನು ಪೈಥಾನ್ ಕಲಿಯುತ್ತಿದ್ದೇನೆ\"\nwords = text.split()\nprint(words)\nprint(len(words))",
+       "inputs": [],
+       "algo": [],
+       "exId": "strings.split-join.1",
+       "output": "['ನಾನು', 'ಪೈಥಾನ್', 'ಕಲಿಯುತ್ತಿದ್ದೇನೆ']\n3"
+      },
+      {
+       "type": "example",
+       "title": "ಚಿಹ್ನೆಯಲ್ಲಿ ಒಡೆಯುವುದು ಮತ್ತು ಜೋಡಿಸುವುದು",
+       "code": "date = \"11-12-2026\"\nparts = date.split(\"-\")\nprint(parts)\nprint(\"/\".join(parts))",
+       "inputs": [],
+       "algo": [],
+       "exId": "strings.split-join.2",
+       "output": "['11', '12', '2026']\n11/12/2026"
+      },
+      {
+       "type": "example",
+       "title": "ಒಂದೇ ಸಾಲಿನಲ್ಲಿ ಹಲವು ಸಂಖ್ಯೆ ಇನ್‌ಪುಟ್",
+       "code": "nums = input(\"ಸಂಖ್ಯೆಗಳು: \").split()\ntotal = 0\nfor n in nums:\n    total += int(n)\nprint(\"ಮೊತ್ತ:\", total)",
+       "inputs": [
+        "3 7 10"
+       ],
+       "algo": [],
+       "exId": "strings.split-join.3",
+       "output": "ಸಂಖ್ಯೆಗಳು: 3 7 10\nಮೊತ್ತ: 20"
+      },
+      {
+       "type": "exercise",
+       "question": "ವಾಕ್ಯವನ್ನು ಪದಗಳಾಗಿ ಒಡೆಯುವ ಮೆಥಡ್ ತುಂಬಿ:",
+       "code": "print(\"ಒಂದು ಎರಡು ಮೂರು\".____())",
+       "answers": [
+        "split"
+       ],
+       "inputs": [],
+       "solutionOutput": "['ಒಂದು', 'ಎರಡು', 'ಮೂರು']"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "3.1.2 Text"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 8: Strings"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 6: Manipulating Strings"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 8: Strings"
+    },
+    {
+     "id": "pcc",
+     "where": "Chapter 2: Variables and Simple Data Types"
+    },
+    {
+     "id": "guvi",
+     "where": "Strings section"
+    }
+   ]
+  },
+  {
+   "id": "lists",
+   "title": "ಪಟ್ಟಿಗಳು (Lists)",
+   "english": "Lists",
+   "icon": "📋",
+   "level": "ಮಧ್ಯಮ",
+   "practice": 6,
+   "intro": "ಪಟ್ಟಿ ಹಲವು ಮೌಲ್ಯಗಳನ್ನು ಒಂದೇ ಹೆಸರಿನಲ್ಲಿ, ಕ್ರಮವಾಗಿ ಇಡುತ್ತದೆ. ತರಗತಿಯ 30 ಅಂಕಗಳಿಗೆ 30 ವೇರಿಯಬಲ್ ಬೇಡ — ಒಂದು ಪಟ್ಟಿ ಸಾಕು.",
+   "pages": [
+    {
+     "id": "create",
+     "title": "ಪಟ್ಟಿ ರಚಿಸುವುದು ಮತ್ತು ಓದುವುದು",
+     "english": "Creating and reading lists",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "[ ] ಒಳಗೆ ಅಲ್ಪವಿರಾಮದಿಂದ ಬೇರ್ಪಡಿಸಿ ಬರೆಯಿರಿ. ಸ್ಟ್ರಿಂಗ್‌ನಂತೆಯೇ ಸೂಚ್ಯಂಕ 0 ಯಿಂದ, [-1] ಕೊನೆಯದು, [a:b] ಸ್ಲೈಸ್, len() ಉದ್ದ."
+      },
+      {
+       "type": "example",
+       "title": "ಅಂಕಗಳ ಪಟ್ಟಿ",
+       "code": "marks = [78, 92, 65, 88]\nprint(marks)\nprint(marks[0], marks[-1])\nprint(marks[1:3])\nprint(len(marks))",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "marks ನ ಉದ್ದವನ್ನು ಮುದ್ರಿಸಿ",
+         "code": "print(len(marks))"
+        }
+       ],
+       "exId": "lists.create.1",
+       "output": "[78, 92, 65, 88]\n78 88\n[92, 65]\n4"
+      },
+      {
+       "type": "example",
+       "title": "ಬೇರೆ ಬೇರೆ ಪ್ರಕಾರಗಳು ಒಟ್ಟಿಗೆ",
+       "code": "student = [\"ರವಿ\", 15, 1.62, True]\nprint(student[0], type(student[1]))",
+       "inputs": [],
+       "algo": [],
+       "exId": "lists.create.2",
+       "output": "ರವಿ <class 'int'>"
+      },
+      {
+       "type": "mistake",
+       "title": "ಇಲ್ಲದ ಸ್ಥಾನ",
+       "code": "marks = [78, 92, 65]\nprint(marks[3])",
+       "fix": "3 ಅಂಶಗಳಿದ್ದರೆ ಸ್ಥಾನಗಳು 0, 1, 2.",
+       "fixedCode": "marks = [78, 92, 65]\nprint(marks[2])",
+       "error": "IndexError: list index out of range",
+       "fixedOutput": "65"
+      },
+      {
+       "type": "exercise",
+       "question": "ಪಟ್ಟಿಯ ಮೊದಲ ಅಂಶ ಮುದ್ರಿಸಲು ಸೂಚ್ಯಂಕ ತುಂಬಿ:",
+       "code": "fruits = [\"ಮಾವು\", \"ಬಾಳೆ\"]\nprint(fruits[____])",
+       "answers": [
+        "0"
+       ],
+       "inputs": [],
+       "solutionOutput": "ಮಾವು"
+      }
+     ]
+    },
+    {
+     "id": "change",
+     "title": "ಬದಲಿಸುವುದು, ಸೇರಿಸುವುದು, ತೆಗೆಯುವುದು",
+     "english": "Changing lists",
+     "blocks": [
+      {
+       "type": "table",
+       "head": [
+        "ಮೆಥಡ್",
+        "ಕೆಲಸ"
+       ],
+       "rows": [
+        [
+         "append(x)",
+         "ಕೊನೆಗೆ ಸೇರಿಸು"
+        ],
+        [
+         "insert(i, x)",
+         "ಸ್ಥಾನ i ಯಲ್ಲಿ ಸೇರಿಸು"
+        ],
+        [
+         "remove(x)",
+         "ಮೊದಲು ಸಿಕ್ಕ x ತೆಗೆ"
+        ],
+        [
+         "pop()",
+         "ಕೊನೆಯದನ್ನು ತೆಗೆದು ಕೊಡು"
+        ],
+        [
+         "pop(i)",
+         "ಸ್ಥಾನ i ಯದನ್ನು ತೆಗೆದು ಕೊಡು"
+        ],
+        [
+         "del a[i]",
+         "ಸ್ಥಾನ i ಅಳಿಸು"
+        ]
+       ]
+      },
+      {
+       "type": "example",
+       "title": "ಬದಲಿಸು ಮತ್ತು ಸೇರಿಸು",
+       "code": "marks = [78, 92, 65]\nmarks[2] = 70\nmarks.append(88)\nmarks.insert(0, 55)\nprint(marks)",
+       "inputs": [],
+       "algo": [],
+       "exId": "lists.change.1",
+       "output": "[55, 78, 92, 70, 88]"
+      },
+      {
+       "type": "example",
+       "title": "ತೆಗೆಯುವುದು",
+       "code": "fruits = [\"ಮಾವು\", \"ಬಾಳೆ\", \"ಸೇಬು\", \"ಬಾಳೆ\"]\nfruits.remove(\"ಬಾಳೆ\")\nprint(fruits)\nlast = fruits.pop()\nprint(last, fruits)",
+       "inputs": [],
+       "algo": [],
+       "exId": "lists.change.2",
+       "output": "['ಮಾವು', 'ಸೇಬು', 'ಬಾಳೆ']\nಬಾಳೆ ['ಮಾವು', 'ಸೇಬು']"
+      },
+      {
+       "type": "example",
+       "title": "ಲೂಪ್‌ನಲ್ಲಿ ಪಟ್ಟಿ ಕಟ್ಟುವುದು",
+       "code": "squares = []\nfor i in range(1, 6):\n    squares.append(i * i)\nprint(squares)",
+       "inputs": [],
+       "algo": [],
+       "exId": "lists.change.3",
+       "output": "[1, 4, 9, 16, 25]"
+      },
+      {
+       "type": "mistake",
+       "title": "ಇಲ್ಲದ ಮೌಲ್ಯ remove",
+       "code": "fruits = [\"ಮಾವು\"]\nfruits.remove(\"ಸೇಬು\")",
+       "fix": "ಮೊದಲು in ನಿಂದ ನೋಡಿ.",
+       "fixedCode": "fruits = [\"ಮಾವು\"]\nif \"ಸೇಬು\" in fruits:\n    fruits.remove(\"ಸೇಬು\")\nprint(fruits)",
+       "error": "ValueError: list.remove(x): x not in list",
+       "fixedOutput": "['ಮಾವು']"
+      },
+      {
+       "type": "exercise",
+       "question": "ಪಟ್ಟಿಯ ಕೊನೆಗೆ ಸೇರಿಸುವ ಮೆಥಡ್ ತುಂಬಿ:",
+       "code": "nums = [1, 2]\nnums.____(3)\nprint(nums)",
+       "answers": [
+        "append"
+       ],
+       "inputs": [],
+       "solutionOutput": "[1, 2, 3]"
+      }
+     ]
+    },
+    {
+     "id": "functions",
+     "title": "sum, max, min, sorted",
+     "english": "Useful list functions",
+     "blocks": [
+      {
+       "type": "example",
+       "title": "ಅಂಕಗಳ ವಿಶ್ಲೇಷಣೆ",
+       "code": "marks = [78, 92, 65, 88]\nprint(\"ಮೊತ್ತ:\", sum(marks))\nprint(\"ಗರಿಷ್ಠ:\", max(marks), \"ಕನಿಷ್ಠ:\", min(marks))\nprint(\"ಸರಾಸರಿ:\", sum(marks) / len(marks))",
+       "inputs": [],
+       "algo": [],
+       "exId": "lists.functions.1",
+       "output": "ಮೊತ್ತ: 323\nಗರಿಷ್ಠ: 92 ಕನಿಷ್ಠ: 65\nಸರಾಸರಿ: 80.75"
+      },
+      {
+       "type": "example",
+       "title": "sorted() ಮತ್ತು .sort()",
+       "code": "marks = [78, 92, 65, 88]\nprint(sorted(marks))\nprint(sorted(marks, reverse=True))\nprint(marks)\nmarks.sort()\nprint(marks)",
+       "inputs": [],
+       "algo": [],
+       "exId": "lists.functions.2",
+       "output": "[65, 78, 88, 92]\n[92, 88, 78, 65]\n[78, 92, 65, 88]\n[65, 78, 88, 92]"
+      },
+      {
+       "type": "note",
+       "kind": "warning",
+       "text": ".sort() ಪಟ್ಟಿಯನ್ನೇ ಬದಲಿಸಿ None ಕೊಡುತ್ತದೆ. nums = nums.sort() ಎಂದು ಬರೆದರೆ nums ಕಳೆದುಹೋಗುತ್ತದೆ!"
+      },
+      {
+       "type": "mistake",
+       "title": "sort() ನ ಉತ್ತರವನ್ನು ವೇರಿಯಬಲ್‌ಗೆ",
+       "code": "nums = [3, 1, 2]\nnums = nums.sort()\nprint(nums[0])",
+       "fix": "ಹೊಸ ಪಟ್ಟಿ ಬೇಕಾದರೆ sorted() ಬಳಸಿ.",
+       "fixedCode": "nums = [3, 1, 2]\nnums = sorted(nums)\nprint(nums[0])",
+       "error": "TypeError: 'NoneType' object is not subscriptable",
+       "fixedOutput": "1"
+      },
+      {
+       "type": "example",
+       "title": "in, count(), index()",
+       "code": "nums = [4, 7, 4, 9]\nprint(7 in nums)\nprint(nums.count(4))\nprint(nums.index(9))",
+       "inputs": [],
+       "algo": [],
+       "exId": "lists.functions.3",
+       "output": "True\n2\n3"
+      },
+      {
+       "type": "exercise",
+       "question": "ಪಟ್ಟಿಯ ದೊಡ್ಡ ಸಂಖ್ಯೆ ಕೊಡುವ ಫಂಕ್ಷನ್ ತುಂಬಿ:",
+       "code": "print(____([4, 9, 2]))",
+       "answers": [
+        "max"
+       ],
+       "inputs": [],
+       "solutionOutput": "9"
+      }
+     ]
+    },
+    {
+     "id": "comprehension",
+     "title": "ಪಟ್ಟಿ ಕಟ್ಟುವ ಚಿಕ್ಕ ರೂಪ (comprehension)",
+     "english": "List comprehensions",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "[ಲೆಕ್ಕ for x in ಪಟ್ಟಿ if ಷರತ್ತು] ಒಂದೇ ಸಾಲಿನಲ್ಲಿ ಹೊಸ ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ. ಹಿಂದಿನ ಪುಟದ for + append ಇದರ ಉದ್ದ ರೂಪ — ಎರಡೂ ಒಂದೇ ಉತ್ತರ ಕೊಡುತ್ತವೆ."
+      },
+      {
+       "type": "example",
+       "title": "ವರ್ಗಗಳು ಮತ್ತು ಸಮ ಸಂಖ್ಯೆಗಳು",
+       "code": "nums = [1, 2, 3, 4, 5, 6]\nsquares = [n * n for n in nums]\nevens = [n for n in nums if n % 2 == 0]\nprint(squares)\nprint(evens)",
+       "inputs": [],
+       "algo": [],
+       "exId": "lists.comprehension.1",
+       "output": "[1, 4, 9, 16, 25, 36]\n[2, 4, 6]"
+      },
+      {
+       "type": "example",
+       "title": "ಪದಗಳ ಉದ್ದ",
+       "code": "words = [\"ಮಾವು\", \"apple\", \"hi\"]\nprint([len(w) for w in words])",
+       "inputs": [],
+       "algo": [],
+       "exId": "lists.comprehension.2",
+       "output": "[4, 5, 2]"
+      },
+      {
+       "type": "note",
+       "kind": "tip",
+       "text": "ಆರಂಭದಲ್ಲಿ ಸಾಮಾನ್ಯ for ಲೂಪ್ ಬರೆದರೂ ಸರಿ. ಓದಲು ಸುಲಭವಾದದ್ದೇ ಒಳ್ಳೆಯ ಕೋಡ್."
+      },
+      {
+       "type": "exercise",
+       "question": "1 ರಿಂದ 5 ರ ಎರಡರಷ್ಟು ಪಟ್ಟಿ: ಖಾಲಿ ತುಂಬಿ",
+       "code": "print([n * 2 ____ n in range(1, 6)])",
+       "answers": [
+        "for"
+       ],
+       "inputs": [],
+       "solutionOutput": "[2, 4, 6, 8, 10]"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "3.1.3 Lists; 5.1 More on Lists"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 10: Lists"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 4: Lists"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 9: Lists"
+    },
+    {
+     "id": "pcc",
+     "where": "Chapters 3–4: Introducing Lists, Working with Lists"
+    },
+    {
+     "id": "kn_github",
+     "where": "Lists notes"
+    }
+   ]
+  },
+  {
+   "id": "tuples-dicts",
+   "title": "ಟ್ಯೂಪಲ್ ಮತ್ತು ಡಿಕ್ಷನರಿ",
+   "english": "Tuples and dictionaries",
+   "icon": "🗂️",
+   "level": "ಮಧ್ಯಮ",
+   "practice": 6,
+   "intro": "ಟ್ಯೂಪಲ್ ಬದಲಾಗದ ಪಟ್ಟಿ ( ). ಡಿಕ್ಷನರಿ ಕೀ: ಮೌಲ್ಯ ಜೋಡಿಗಳು { } — ನಿಘಂಟಿನಲ್ಲಿ ಪದದಿಂದ ಅರ್ಥ ಹುಡುಕುವಂತೆ, ಕೀ ಇಂದ ಮೌಲ್ಯ.",
+   "pages": [
+    {
+     "id": "tuples",
+     "title": "ಟ್ಯೂಪಲ್",
+     "english": "Tuples",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಟ್ಯೂಪಲ್ ಅನ್ನು ಓದಬಹುದು, ಆದರೆ ಬದಲಿಸಲು ಆಗದು. ಬದಲಾಗಬಾರದ ಮಾಹಿತಿಗೆ — ಬಿಂದುವಿನ (x, y), ದಿನಾಂಕ, RGB ಬಣ್ಣ — ಇದು ಸೂಕ್ತ."
+      },
+      {
+       "type": "example",
+       "title": "ಟ್ಯೂಪಲ್ ಓದುವುದು ಮತ್ತು ಬಿಡಿಸುವುದು",
+       "code": "point = (3, 4)\nprint(point[0])\nx, y = point\nprint(x + y)\ndate = (11, 12, 2026)\nprint(len(date))",
+       "inputs": [],
+       "algo": [],
+       "exId": "tuples-dicts.tuples.1",
+       "output": "3\n7\n3"
+      },
+      {
+       "type": "mistake",
+       "title": "ಟ್ಯೂಪಲ್ ಬದಲಿಸಲು ಪ್ರಯತ್ನ",
+       "code": "point = (3, 4)\npoint[0] = 5",
+       "fix": "ಬದಲಾಗಬೇಕಾದರೆ ಪಟ್ಟಿ ಬಳಸಿ ಅಥವಾ ಹೊಸ ಟ್ಯೂಪಲ್ ಮಾಡಿ.",
+       "fixedCode": "point = (3, 4)\npoint = (5, point[1])\nprint(point)",
+       "error": "TypeError: 'tuple' object does not support item assignment",
+       "fixedOutput": "(5, 4)"
+      },
+      {
+       "type": "mistake",
+       "title": "ಒಂದೇ ಮೌಲ್ಯದ ಟ್ಯೂಪಲ್‌ನಲ್ಲಿ ಅಲ್ಪವಿರಾಮ ಮರೆಯುವುದು",
+       "code": "t = (5)\nprint(len(t))",
+       "fix": "(5) ಕೇವಲ ಸಂಖ್ಯೆ; ಟ್ಯೂಪಲ್‌ಗೆ (5,) ಬರೆಯಿರಿ.",
+       "fixedCode": "t = (5,)\nprint(len(t))",
+       "error": "TypeError: object of type 'int' has no len()",
+       "fixedOutput": "1"
+      },
+      {
+       "type": "exercise",
+       "question": "ಟ್ಯೂಪಲ್ ಅನ್ನು ಎರಡು ವೇರಿಯಬಲ್‌ಗೆ ಬಿಡಿಸಲು ಖಾಲಿ ತುಂಬಿ:",
+       "code": "p = (2, 7)\na, ____ = p\nprint(b)",
+       "answers": [
+        "b"
+       ],
+       "inputs": [],
+       "solutionOutput": "7"
+      }
+     ]
+    },
+    {
+     "id": "dict-basics",
+     "title": "ಡಿಕ್ಷನರಿ ಮೂಲಗಳು",
+     "english": "Dictionary basics",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಪ್ರತಿ ಕೀ ಒಂದೇ ಬಾರಿ ಇರಬಹುದು. d[ಕೀ] ಮೌಲ್ಯ ಕೊಡುತ್ತದೆ; ಕೀ ಇಲ್ಲದಿದ್ದರೆ KeyError. d.get(ಕೀ, ಬದಲಿ) ದೋಷ ಕೊಡದೆ ಬದಲಿ ಮೌಲ್ಯ ಕೊಡುತ್ತದೆ."
+      },
+      {
+       "type": "example",
+       "title": "ವಿದ್ಯಾರ್ಥಿಗಳ ಅಂಕ",
+       "code": "marks = {\"ರವಿ\": 85, \"ಸೀತಾ\": 92}\nprint(marks[\"ಸೀತಾ\"])\nprint(marks.get(\"ರಾಮ\", 0))\nprint(len(marks))\nprint(\"ರವಿ\" in marks)",
+       "inputs": [],
+       "algo": [],
+       "exId": "tuples-dicts.dict-basics.1",
+       "output": "92\n0\n2\nTrue"
+      },
+      {
+       "type": "mistake",
+       "title": "ಇಲ್ಲದ ಕೀ",
+       "code": "marks = {\"ರವಿ\": 85}\nprint(marks[\"ರಾಮ\"])",
+       "fix": "get() ಬಳಸಿ ಅಥವಾ in ನಿಂದ ನೋಡಿ.",
+       "fixedCode": "marks = {\"ರವಿ\": 85}\nprint(marks.get(\"ರಾಮ\", \"ಇಲ್ಲ\"))",
+       "error": "KeyError: 'ರಾಮ'",
+       "fixedOutput": "ಇಲ್ಲ"
+      },
+      {
+       "type": "exercise",
+       "question": "ಕೀ ಇಲ್ಲದಿದ್ದರೂ ದೋಷ ಕೊಡದ ಮೆಥಡ್ ತುಂಬಿ:",
+       "code": "d = {\"a\": 1}\nprint(d.____(\"b\", 0))",
+       "answers": [
+        "get"
+       ],
+       "inputs": [],
+       "solutionOutput": "0"
+      }
+     ]
+    },
+    {
+     "id": "dict-change",
+     "title": "ಡಿಕ್ಷನರಿ ಬದಲಿಸುವುದು ಮತ್ತು ಲೂಪ್",
+     "english": "Changing and looping over dictionaries",
+     "blocks": [
+      {
+       "type": "example",
+       "title": "ಸೇರಿಸು, ಬದಲಿಸು, ತೆಗೆ",
+       "code": "stock = {\"ಪೆನ್\": 10}\nstock[\"ಪುಸ್ತಕ\"] = 4\nstock[\"ಪೆನ್\"] = 8\nprint(stock)\ndel stock[\"ಪೆನ್\"]\nprint(stock)",
+       "inputs": [],
+       "algo": [],
+       "exId": "tuples-dicts.dict-change.1",
+       "output": "{'ಪೆನ್': 8, 'ಪುಸ್ತಕ': 4}\n{'ಪುಸ್ತಕ': 4}"
+      },
+      {
+       "type": "example",
+       "title": "items() ಮೇಲೆ ಲೂಪ್",
+       "code": "prices = {\"ಹಾಲು\": 30, \"ಬ್ರೆಡ್\": 45, \"ಮೊಟ್ಟೆ\": 6}\nfor item, price in prices.items():\n    print(item, \"->\", price)\nprint(\"ಒಟ್ಟು:\", sum(prices.values()))",
+       "inputs": [],
+       "algo": [],
+       "exId": "tuples-dicts.dict-change.2",
+       "output": "ಹಾಲು -> 30\nಬ್ರೆಡ್ -> 45\nಮೊಟ್ಟೆ -> 6\nಒಟ್ಟು: 81"
+      },
+      {
+       "type": "example",
+       "title": "ಅಕ್ಷರಗಳನ್ನು ಎಣಿಸುವುದು",
+       "code": "counts = {}\nfor ch in \"banana\":\n    counts[ch] = counts.get(ch, 0) + 1\nprint(counts)",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "ಕೌಂಟ್ಸ್ ಎಂಬ ಖಾಲಿ ಡಿಕ್ಷನರಿಯನ್ನು ರಚಿಸಿ",
+         "code": "counts = {}"
+        }
+       ],
+       "exId": "tuples-dicts.dict-change.3",
+       "output": "{'b': 1, 'a': 3, 'n': 2}"
+      },
+      {
+       "type": "exercise",
+       "question": "ಕೀ ಮತ್ತು ಮೌಲ್ಯ ಎರಡರ ಮೇಲೆ ಲೂಪ್ ಮಾಡಲು ಮೆಥಡ್ ತುಂಬಿ:",
+       "code": "d = {\"a\": 1}\nfor k, v in d.____():\n    print(k, v)",
+       "answers": [
+        "items"
+       ],
+       "inputs": [],
+       "solutionOutput": "a 1"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "5.3 Tuples and Sequences; 5.5 Dictionaries"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 11: Dictionaries; Chapter 12: Tuples"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 5: Dictionaries and Structuring Data"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 10: Tuples and Dictionaries"
+    },
+    {
+     "id": "pcc",
+     "where": "Chapter 6: Dictionaries"
+    }
+   ]
+  },
+  {
+   "id": "functions",
+   "title": "ಫಂಕ್ಷನ್‌ಗಳು",
+   "english": "Functions",
+   "icon": "🧩",
+   "level": "ಮಧ್ಯಮ",
+   "practice": 5,
+   "intro": "ಫಂಕ್ಷನ್ ಎಂದರೆ ಹೆಸರು ಕೊಟ್ಟ ಕೋಡ್ ತುಂಡು: ಒಮ್ಮೆ def ನಿಂದ ಬರೆದು, ಎಷ್ಟು ಬಾರಿ ಬೇಕಾದರೂ ಕರೆಯಬಹುದು. ಕೋಡ್ ಚಿಕ್ಕದು, ಓದಲು ಸುಲಭ, ತಪ್ಪು ಸರಿಪಡಿಸಲು ಒಂದೇ ಜಾಗ.",
+   "pages": [
+    {
+     "id": "def",
+     "title": "def — ಫಂಕ್ಷನ್ ಬರೆಯುವುದು",
+     "english": "Defining functions",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "def ಹೆಸರು(): ನಂತರ ಒಳಗೆ ಸರಿಸಿದ ಸಾಲುಗಳು ಫಂಕ್ಷನ್‌ನ ದೇಹ. ಬರೆದಾಗ ಏನೂ ಆಗುವುದಿಲ್ಲ; ಹೆಸರು() ಎಂದು ಕರೆದಾಗ ಮಾತ್ರ ಓಡುತ್ತದೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಸ್ವಾಗತ ಫಂಕ್ಷನ್",
+       "code": "def greet():\n    print(\"ನಮಸ್ಕಾರ!\")\n    print(\"ಕಲಿಕೆಮೇಟ್‌ಗೆ ಸ್ವಾಗತ\")\n\ngreet()\ngreet()",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "greet ಎಂಬ ಫಂಕ್ಷನ್ ಅನ್ನು ವ್ಯಾಖ್ಯಾನಿಸಿ",
+         "code": "def greet():"
+        },
+        {
+         "kn": "\"ನಮಸ್ಕಾರ!\" ಎಂದು ಮುದ್ರಿಸಿ",
+         "code": "print(\"ನಮಸ್ಕಾರ!\")"
+        },
+        {
+         "kn": "greet ಫಂಕ್ಷನ್ ಅನ್ನು ಕರೆಯಿರಿ",
+         "code": "greet()"
+        }
+       ],
+       "exId": "functions.def.1",
+       "output": "ನಮಸ್ಕಾರ!\nಕಲಿಕೆಮೇಟ್‌ಗೆ ಸ್ವಾಗತ\nನಮಸ್ಕಾರ!\nಕಲಿಕೆಮೇಟ್‌ಗೆ ಸ್ವಾಗತ"
+      },
+      {
+       "type": "mistake",
+       "title": "ಬರೆಯುವ ಮುನ್ನ ಕರೆಯುವುದು",
+       "code": "greet()\ndef greet():\n    print(\"ನಮಸ್ಕಾರ\")",
+       "fix": "def ಮೇಲೆ ಇರಲಿ, ಕರೆಯುವುದು ಕೆಳಗೆ.",
+       "fixedCode": "def greet():\n    print(\"ನಮಸ್ಕಾರ\")\n\ngreet()",
+       "error": "NameError: name 'greet' is not defined",
+       "fixedOutput": "ನಮಸ್ಕಾರ"
+      },
+      {
+       "type": "exercise",
+       "question": "ಫಂಕ್ಷನ್ ಬರೆಯಲು ಶುರುವಿನ ಪದ ತುಂಬಿ:",
+       "code": "____ hello():\n    print(\"hi\")\n\nhello()",
+       "answers": [
+        "def"
+       ],
+       "inputs": [],
+       "solutionOutput": "hi"
+      }
+     ]
+    },
+    {
+     "id": "parameters",
+     "title": "ಪ್ಯಾರಾಮೀಟರ್ ಮತ್ತು ಆರ್ಗ್ಯುಮೆಂಟ್",
+     "english": "Parameters and arguments",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಆವರಣದೊಳಗಿನ ಹೆಸರುಗಳು ಪ್ಯಾರಾಮೀಟರ್‌ಗಳು; ಕರೆಯುವಾಗ ಕೊಡುವ ಮೌಲ್ಯಗಳು ಆರ್ಗ್ಯುಮೆಂಟ್‌ಗಳು. = ನಿಂದ ಡಿಫಾಲ್ಟ್ ಮೌಲ್ಯ ಕೊಡಬಹುದು; ಹೆಸರು=ಮೌಲ್ಯ ಎಂದು ಕೊಟ್ಟರೆ ಕ್ರಮ ಮುಖ್ಯವಲ್ಲ."
+      },
+      {
+       "type": "example",
+       "title": "ಎರಡು ಪ್ಯಾರಾಮೀಟರ್",
+       "code": "def greet(name, city):\n    print(f\"ನಮಸ್ಕಾರ {name}, {city} ಹೇಗಿದೆ?\")\n\ngreet(\"ರವಿ\", \"ಮೈಸೂರು\")\ngreet(\"ಸೀತಾ\", \"ಹುಬ್ಬಳ್ಳಿ\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "functions.parameters.1",
+       "output": "ನಮಸ್ಕಾರ ರವಿ, ಮೈಸೂರು ಹೇಗಿದೆ?\nನಮಸ್ಕಾರ ಸೀತಾ, ಹುಬ್ಬಳ್ಳಿ ಹೇಗಿದೆ?"
+      },
+      {
+       "type": "example",
+       "title": "ಡಿಫಾಲ್ಟ್ ಮತ್ತು ಹೆಸರಿಸಿದ ಆರ್ಗ್ಯುಮೆಂಟ್",
+       "code": "def power(base, exp=2):\n    return base ** exp\n\nprint(power(5))\nprint(power(2, 10))\nprint(power(exp=3, base=2))",
+       "inputs": [],
+       "algo": [],
+       "exId": "functions.parameters.2",
+       "output": "25\n1024\n8"
+      },
+      {
+       "type": "mistake",
+       "title": "ಆರ್ಗ್ಯುಮೆಂಟ್ ಮರೆಯುವುದು",
+       "code": "def area(length, width):\n    return length * width\n\nprint(area(4))",
+       "fix": "ಎರಡೂ ಕೊಡಿ, ಅಥವಾ ಡಿಫಾಲ್ಟ್ ಕೊಡಿ.",
+       "fixedCode": "def area(length, width=1):\n    return length * width\n\nprint(area(4))",
+       "error": "TypeError: area() missing 1 required positional argument: 'width'",
+       "fixedOutput": "4"
+      },
+      {
+       "type": "exercise",
+       "question": "exp ಗೆ ಡಿಫಾಲ್ಟ್ 2 ಕೊಡಲು ಖಾಲಿ ತುಂಬಿ:",
+       "code": "def power(base, exp____2):\n    return base ** exp\n\nprint(power(3))",
+       "answers": [
+        "="
+       ],
+       "inputs": [],
+       "solutionOutput": "9"
+      }
+     ]
+    },
+    {
+     "id": "return",
+     "title": "return — ಉತ್ತರ ಹಿಂತಿರುಗಿಸುವುದು",
+     "english": "Return values",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "return ಒಂದು ಮೌಲ್ಯವನ್ನು ಹೊರಗೆ ಕಳುಹಿಸಿ ಫಂಕ್ಷನ್ ಮುಗಿಸುತ್ತದೆ. print() ತೋರಿಸುತ್ತದೆ ಮಾತ್ರ; return ಉತ್ತರವನ್ನು ಕೊಡುತ್ತದೆ — ಅದನ್ನು ವೇರಿಯಬಲ್‌ನಲ್ಲಿ ಇಡಬಹುದು, ಲೆಕ್ಕದಲ್ಲಿ ಬಳಸಬಹುದು."
+      },
+      {
+       "type": "example",
+       "title": "ವಿಸ್ತೀರ್ಣ",
+       "code": "def area(length, width):\n    return length * width\n\nroom = area(4, 3)\nprint(room)\nprint(area(2, 5) + area(1, 1))",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "length ಮತ್ತು width ಪ್ಯಾರಾಮೀಟರ್‌ಗಳೊಂದಿಗೆ area ಎಂಬ ಫಂಕ್ಷನ್ ಅನ್ನು ವ್ಯಾಖ್ಯಾನಿಸಿ",
+         "code": "def area(length, width):"
+        },
+        {
+         "kn": "length ಮತ್ತು width ನ ಗುಣಲಬ್ಧವನ್ನು ಹಿಂತಿರುಗಿಸಿ",
+         "code": "return length * width"
+        }
+       ],
+       "exId": "functions.return.1",
+       "output": "12\n11"
+      },
+      {
+       "type": "example",
+       "title": "ಹಲವು ಮೌಲ್ಯ ಹಿಂತಿರುಗಿಸುವುದು",
+       "code": "def min_max(nums):\n    return min(nums), max(nums)\n\nlow, high = min_max([7, 2, 9, 4])\nprint(low, high)",
+       "inputs": [],
+       "algo": [],
+       "exId": "functions.return.2",
+       "output": "2 9"
+      },
+      {
+       "type": "example",
+       "title": "True/False ಹಿಂತಿರುಗಿಸುವ ಫಂಕ್ಷನ್",
+       "code": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nprint([n for n in range(1, 30) if is_prime(n)])",
+       "inputs": [],
+       "algo": [],
+       "exId": "functions.return.3",
+       "output": "[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]"
+      },
+      {
+       "type": "mistake",
+       "title": "return ಬದಲು print",
+       "code": "def add(a, b):\n    print(a + b)\n\ntotal = add(2, 3) + 1",
+       "fix": "print() ಉತ್ತರ ಕೊಡುವುದಿಲ್ಲ (None). return a + b ಬರೆಯಿರಿ.",
+       "fixedCode": "def add(a, b):\n    return a + b\n\ntotal = add(2, 3) + 1\nprint(total)",
+       "error": "TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'",
+       "fixedOutput": "6"
+      },
+      {
+       "type": "exercise",
+       "question": "ಉತ್ತರ ಹಿಂತಿರುಗಿಸುವ ಪದ ತುಂಬಿ:",
+       "code": "def double(n):\n    ____ n * 2\n\nprint(double(21))",
+       "answers": [
+        "return"
+       ],
+       "inputs": [],
+       "solutionOutput": "42"
+      }
+     ]
+    },
+    {
+     "id": "scope",
+     "title": "ವ್ಯಾಪ್ತಿ (scope) ಮತ್ತು ಡಾಕ್‌ಸ್ಟ್ರಿಂಗ್",
+     "english": "Scope and docstrings",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಫಂಕ್ಷನ್ ಒಳಗೆ ಮಾಡಿದ ವೇರಿಯಬಲ್ ಹೊರಗೆ ಕಾಣುವುದಿಲ್ಲ (local). def ನ ಕೆಳಗಿನ ಮೊದಲ ಸಾಲಿನಲ್ಲಿ \"\"\" \"\"\" ಒಳಗೆ ಫಂಕ್ಷನ್‌ನ ಕೆಲಸ ಬರೆಯುವುದು ಒಳ್ಳೆಯ ಅಭ್ಯಾಸ (docstring)."
+      },
+      {
+       "type": "mistake",
+       "title": "ಒಳಗಿನ ವೇರಿಯಬಲ್ ಹೊರಗೆ",
+       "code": "def double(n):\n    result = n * 2\n\ndouble(5)\nprint(result)",
+       "fix": "return ಮಾಡಿ, ಕರೆಯುವಲ್ಲಿ ವೇರಿಯಬಲ್‌ಗೆ ಕೊಡಿ.",
+       "fixedCode": "def double(n):\n    result = n * 2\n    return result\n\nresult = double(5)\nprint(result)",
+       "error": "NameError: name 'result' is not defined",
+       "fixedOutput": "10"
+      },
+      {
+       "type": "example",
+       "title": "ಡಾಕ್‌ಸ್ಟ್ರಿಂಗ್",
+       "code": "def is_even(n):\n    \"\"\"n ಸಮ ಸಂಖ್ಯೆಯಾದರೆ True ಕೊಡುತ್ತದೆ.\"\"\"\n    return n % 2 == 0\n\nprint(is_even(10), is_even(7))\nprint(is_even.__doc__)",
+       "inputs": [],
+       "algo": [],
+       "exId": "functions.scope.1",
+       "output": "True False\nn ಸಮ ಸಂಖ್ಯೆಯಾದರೆ True ಕೊಡುತ್ತದೆ."
+      },
+      {
+       "type": "note",
+       "kind": "tip",
+       "text": "ಕಲಿಕೆಮೇಟ್‌ನ ಕೋಡ್ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷೆ ಫಂಕ್ಷನ್, ಕಾಮೆಂಟ್, ಡಾಕ್‌ಸ್ಟ್ರಿಂಗ್ ಇವುಗಳನ್ನು ಗಮನಿಸುತ್ತದೆ. ಸಣ್ಣ, ಒಂದೇ ಕೆಲಸ ಮಾಡುವ ಫಂಕ್ಷನ್‌ಗಳು ಒಳ್ಳೆಯ ಕೋಡ್‌ನ ಲಕ್ಷಣ."
+      },
+      {
+       "type": "exercise",
+       "question": "ಫಂಕ್ಷನ್ ವಿವರಣೆಗೆ ಬಳಸುವ ಮೂರು ಉದ್ಧರಣ ಚಿಹ್ನೆ ತುಂಬಿ (ಶುರು):",
+       "code": "def f():\n    ____ಏನೂ ಮಾಡುವುದಿಲ್ಲ.\"\"\"\n    return None\n\nprint(f.__doc__)",
+       "answers": [
+        "\"\"\""
+       ],
+       "inputs": [],
+       "solutionOutput": "ಏನೂ ಮಾಡುವುದಿಲ್ಲ."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pydocs",
+     "where": "4.x Defining Functions; More on Defining Functions"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 3: Functions; Chapter 6: Fruitful functions"
+    },
+    {
+     "id": "atbs",
+     "where": "Chapter 3: Functions"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 7: Functions"
+    },
+    {
+     "id": "cs50p",
+     "where": "Lecture 0: Functions, Variables"
+    },
+    {
+     "id": "pcc",
+     "where": "Chapter 8: Functions"
+    },
+    {
+     "id": "spoken",
+     "where": "Python functions tutorials"
+    }
+   ]
+  },
+  {
+   "id": "modules",
+   "title": "ಮಾಡ್ಯೂಲ್‌ಗಳು ಮತ್ತು math",
+   "english": "Modules and math",
+   "icon": "📐",
+   "level": "ಮಧ್ಯಮ",
+   "practice": 4,
+   "intro": "ಮಾಡ್ಯೂಲ್ ಎಂದರೆ ಸಿದ್ಧ ಫಂಕ್ಷನ್‌ಗಳ ಸಂಗ್ರಹ. import ಬರೆದರೆ ಸಾಕು — ವರ್ಗಮೂಲ, π, ತ್ರಿಕೋನಮಿತಿ, ದಿನಾಂಕ... ನಾವೇ ಬರೆಯಬೇಕಿಲ್ಲ.",
+   "pages": [
+    {
+     "id": "import",
+     "title": "import ಮಾಡುವುದು",
+     "english": "Importing modules",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ಪ್ರೋಗ್ರಾಂನ ಮೇಲ್ಭಾಗದಲ್ಲಿ import math ಬರೆದು, ನಂತರ math.ಹೆಸರು ಎಂದು ಬಳಸಿ. from math import sqrt ಎಂದು ಬರೆದರೆ math. ಇಲ್ಲದೆ sqrt ಬಳಸಬಹುದು."
+      },
+      {
+       "type": "example",
+       "title": "import ನ ಎರಡು ರೂಪ",
+       "code": "import math\nprint(math.sqrt(49))\nprint(math.pi)\n\nfrom math import sqrt\nprint(sqrt(81))",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "math ಮಾಡ್ಯೂಲ್ ಅನ್ನು ಆಮದು ಮಾಡಿ",
+         "code": "import math"
+        }
+       ],
+       "exId": "modules.import.1",
+       "output": "7.0\n3.141592653589793\n9.0"
+      },
+      {
+       "type": "mistake",
+       "title": "import ಮರೆಯುವುದು",
+       "code": "print(math.sqrt(16))",
+       "fix": "ಮೇಲ್ಭಾಗದಲ್ಲಿ import math ಬರೆಯಿರಿ.",
+       "fixedCode": "import math\nprint(math.sqrt(16))",
+       "error": "NameError: name 'math' is not defined. Did you forget to import 'math'",
+       "fixedOutput": "4.0"
+      },
+      {
+       "type": "mistake",
+       "title": "math. ಇಲ್ಲದೆ ಕರೆಯುವುದು",
+       "code": "import math\nprint(sqrt(25))",
+       "fix": "math.sqrt ಎಂದು ಪೂರ್ಣ ಹೆಸರು ಬಳಸಿ.",
+       "fixedCode": "import math\nprint(math.sqrt(25))",
+       "error": "NameError: name 'sqrt' is not defined",
+       "fixedOutput": "5.0"
+      },
+      {
+       "type": "exercise",
+       "question": "math ಮಾಡ್ಯೂಲ್ ತರುವ ಪದ ತುಂಬಿ:",
+       "code": "____ math\nprint(math.sqrt(9))",
+       "answers": [
+        "import"
+       ],
+       "inputs": [],
+       "solutionOutput": "3.0"
+      }
+     ]
+    },
+    {
+     "id": "math",
+     "title": "math ಫಂಕ್ಷನ್‌ಗಳು",
+     "english": "math functions",
+     "blocks": [
+      {
+       "type": "table",
+       "head": [
+        "ಫಂಕ್ಷನ್",
+        "ಕೆಲಸ",
+        "ಉದಾಹರಣೆ"
+       ],
+       "rows": [
+        [
+         "math.sqrt(x)",
+         "ವರ್ಗಮೂಲ",
+         "sqrt(49) = 7.0"
+        ],
+        [
+         "math.pow(a, b)",
+         "ಘಾತ (float)",
+         "pow(2, 3) = 8.0"
+        ],
+        [
+         "math.ceil(x)",
+         "ಮೇಲಿನ ಪೂರ್ಣಾಂಕ",
+         "ceil(4.2) = 5"
+        ],
+        [
+         "math.floor(x)",
+         "ಕೆಳಗಿನ ಪೂರ್ಣಾಂಕ",
+         "floor(4.8) = 4"
+        ],
+        [
+         "math.factorial(n)",
+         "ಅಪವರ್ತನ",
+         "factorial(5) = 120"
+        ],
+        [
+         "math.gcd(a, b)",
+         "ಮ.ಸಾ.ಅ",
+         "gcd(36, 48) = 12"
+        ],
+        [
+         "math.pi",
+         "π",
+         "3.14159..."
+        ]
+       ]
+      },
+      {
+       "type": "example",
+       "title": "ceil, floor, round",
+       "code": "import math\nprint(math.ceil(23 / 5))\nprint(math.floor(7.9))\nprint(round(2.5), round(3.5))",
+       "inputs": [],
+       "algo": [],
+       "exId": "modules.math.1",
+       "output": "5\n7\n2 4"
+      },
+      {
+       "type": "note",
+       "kind": "note",
+       "text": "ಪೈಥಾನ್‌ನ round() .5 ಅನ್ನು ಸಮ ಸಂಖ್ಯೆಯ ಕಡೆಗೆ ಸುತ್ತುತ್ತದೆ: round(2.5) = 2, round(3.5) = 4. ಇದನ್ನು ‘ಬ್ಯಾಂಕರ್ಸ್ ರೌಂಡಿಂಗ್’ ಎನ್ನುತ್ತಾರೆ."
+      },
+      {
+       "type": "example",
+       "title": "ಘಾತ, ಅಪವರ್ತನ, ಮ.ಸಾ.ಅ",
+       "code": "import math\nprint(math.pow(2, 10), 2 ** 10)\nprint(math.factorial(5))\nprint(math.gcd(36, 48))\nprint(math.log10(1000))",
+       "inputs": [],
+       "algo": [],
+       "exId": "modules.math.2",
+       "output": "1024.0 1024\n120\n12\n3.0"
+      },
+      {
+       "type": "mistake",
+       "title": "ಋಣ ಸಂಖ್ಯೆಯ ವರ್ಗಮೂಲ",
+       "code": "import math\nprint(math.sqrt(-9))",
+       "fix": "ಮೊದಲು n >= 0 ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+       "fixedCode": "import math\nn = -9\nif n >= 0:\n    print(math.sqrt(n))\nelse:\n    print(\"ಋಣ ಸಂಖ್ಯೆಗೆ ವರ್ಗಮೂಲ ಇಲ್ಲ\")",
+       "error": "ValueError: math domain error",
+       "fixedOutput": "ಋಣ ಸಂಖ್ಯೆಗೆ ವರ್ಗಮೂಲ ಇಲ್ಲ"
+      },
+      {
+       "type": "exercise",
+       "question": "23 ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ 5 ಸೀಟಿನ ಬೆಂಚು ಎಷ್ಟು? ಮೇಲಿನ ಪೂರ್ಣಾಂಕದ ಫಂಕ್ಷನ್ ತುಂಬಿ:",
+       "code": "import math\nprint(math.____(23 / 5))",
+       "answers": [
+        "ceil"
+       ],
+       "inputs": [],
+       "solutionOutput": "5"
+      }
+     ]
+    },
+    {
+     "id": "geometry",
+     "title": "ಜ್ಯಾಮಿತಿ ಮತ್ತು ತ್ರಿಕೋನಮಿತಿ",
+     "english": "Geometry and trigonometry",
+     "blocks": [
+      {
+       "type": "example",
+       "title": "ವೃತ್ತ",
+       "code": "import math\nr = 7\nprint(round(math.pi * r ** 2, 2))\nprint(round(2 * math.pi * r, 2))",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "math ಮಾಡ್ಯೂಲ್ ಅನ್ನು ಆಮದು ಮಾಡಿ",
+         "code": "import math"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಆರ್ ಗೆ ಸಂಖ್ಯೆ 7 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "r = 7"
+        }
+       ],
+       "exId": "modules.geometry.1",
+       "output": "153.94\n43.98"
+      },
+      {
+       "type": "example",
+       "title": "ಪೈಥಾಗೊರಸ್ ಪ್ರಮೇಯ",
+       "code": "import math\na = 3\nb = 4\nprint(math.sqrt(a ** 2 + b ** 2))\nprint(math.hypot(a, b))",
+       "inputs": [],
+       "algo": [
+        {
+         "kn": "math ಮಾಡ್ಯೂಲ್ ಅನ್ನು ಆಮದು ಮಾಡಿ",
+         "code": "import math"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಎ ಗೆ ಸಂಖ್ಯೆ 3 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "a = 3"
+        },
+        {
+         "kn": "ವೇರಿಯಬಲ್ ಬಿ ಗೆ ಸಂಖ್ಯೆ 4 ಅನ್ನು ನಿಯೋಜಿಸಿ",
+         "code": "b = 4"
+        }
+       ],
+       "exId": "modules.geometry.2",
+       "output": "5.0\n5.0"
+      },
+      {
+       "type": "example",
+       "title": "ಡಿಗ್ರಿ → ರೇಡಿಯನ್",
+       "code": "import math\nprint(round(math.sin(math.radians(30)), 2))\nprint(round(math.cos(math.radians(60)), 2))",
+       "inputs": [],
+       "algo": [],
+       "exId": "modules.geometry.3",
+       "output": "0.5\n0.5"
+      },
+      {
+       "type": "example",
+       "title": "ವರ್ಗ ಸಮೀಕರಣದ ಮೂಲಗಳು",
+       "code": "import math\na, b, c = 1, -5, 6\nd = b * b - 4 * a * c\nif d >= 0:\n    r1 = (-b + math.sqrt(d)) / (2 * a)\n    r2 = (-b - math.sqrt(d)) / (2 * a)\n    print(r1, r2)\nelse:\n    print(\"ನೈಜ ಮೂಲಗಳಿಲ್ಲ\")",
+       "inputs": [],
+       "algo": [],
+       "exId": "modules.geometry.4",
+       "output": "3.0 2.0"
+      },
+      {
+       "type": "exercise",
+       "question": "ಡಿಗ್ರಿಯನ್ನು ರೇಡಿಯನ್ ಮಾಡುವ ಫಂಕ್ಷನ್ ತುಂಬಿ:",
+       "code": "import math\nprint(round(math.sin(math.____(90)), 1))",
+       "answers": [
+        "radians"
+       ],
+       "inputs": [],
+       "solutionOutput": "1.0"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pymath",
+     "where": "All functions"
+    },
+    {
+     "id": "pydocs",
+     "where": "6 Modules"
+    },
+    {
+     "id": "thinkpython",
+     "where": "Chapter 3: Functions (Math functions)"
+    },
+    {
+     "id": "ncert",
+     "where": "Chapter 7: Functions (Python Standard Library)"
+    },
+    {
+     "id": "cs50p",
+     "where": "Lecture 4: Libraries"
+    },
+    {
+     "id": "pywiki",
+     "where": "Kannada resources"
+    }
+   ]
+  }
+ ]
+}

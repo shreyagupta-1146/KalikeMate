@@ -1,7 +1,9 @@
-import { HStack, VStack, Text, Button, AlertDialog, AlertDialogOverlay, AlertDialogContent, AlertDialogHeader, AlertDialogBody, AlertDialogFooter, useDisclosure, Box, SimpleGrid, Spinner } from "@chakra-ui/react";
+import { HStack, VStack, Text, Button, AlertDialog, AlertDialogOverlay, AlertDialogContent, AlertDialogHeader, AlertDialogBody, AlertDialogFooter, useDisclosure, Box, SimpleGrid, Spinner, Modal, ModalOverlay, ModalContent, ModalHeader, ModalCloseButton, ModalBody, ModalFooter } from "@chakra-ui/react";
 import { useState, useEffect, useRef } from "react";
-import { useParams } from 'react-router-dom';
+import { Link as RouterLink, useParams } from 'react-router-dom';
+import { findExample } from "../data/course";
 import { TopicData } from "./types";
+import { API_BASE } from "../utils/api";
 
 // const Question: React.FC = () => {
 //   const { topicId } = useParams<{ topicId: string }>();
@@ -77,7 +79,7 @@ import { TopicData } from "./types";
 //       alignItems="center"
 //       color="white"
 //     >
-//       <Box flex="1"> {/* Use Box to take remaining space */}
+//       <Box flex="1" minW="240px"> {/* Use Box to take remaining space */}
 //         <Text textAlign="center"> ಪ್ರಶ್ನೆ: {currentQuestion.question} </Text>
 //       </Box>
 //       <Button onClick={handleButtonClick} isDisabled={!isButtonActive} colorScheme="teal">
@@ -108,9 +110,97 @@ import { TopicData } from "./types";
 
 interface QuestionProps {
   onQuestionChange?: () => void;
+  /** a tutorial example id ("loops.while.2") opened with "Try it Yourself" */
+  exampleId?: string | null;
 }
 
-const Question: React.FC<QuestionProps> = ({ onQuestionChange }) => {
+/** The question bar when the student came from a tutorial example. */
+const ExampleBar: React.FC<{ exampleId: string }> = ({ exampleId }) => {
+  const { topicId } = useParams<{ topicId: string }>();
+  const { isOpen, onOpen, onClose } = useDisclosure();
+  const hit = findExample(exampleId)!;
+  const ex = hit.example;
+  return (
+    <Box color="white" px={4} py={3} data-testid="example-question">
+      <HStack justifyContent="space-between" alignItems="flex-start" flexWrap="wrap" gap={3}>
+        <Box flex="1" minW="260px">
+          <Text fontSize="xs" opacity={0.85}>
+            ಪಾಠದ ಉದಾಹರಣೆ · {hit.chapter.icon} {hit.chapter.title} › {hit.page.title}
+          </Text>
+          <Text fontWeight="bold" fontSize="lg" data-testid="example-task">
+            ಪ್ರಶ್ನೆ: {ex.title}
+          </Text>
+          <Text fontSize="sm" opacity={0.95}>
+            ಕೆಳಗಿನ ಔಟ್‌ಪುಟ್ ಬರುವಂತೆ ಪ್ರೋಗ್ರಾಂ ಬರೆಯಿರಿ — ಕನ್ನಡ ಕೀಬೋರ್ಡ್‌ನಲ್ಲಿ ಅಲ್ಗಾರಿದಮ್ ಅನ್ನು ಒಂದೊಂದು ಹಂತವಾಗಿ ಬರೆದು ಸಲ್ಲಿಸಿ, ನಂತರ ಕೋಡ್ ಓಡಿಸಿ.
+          </Text>
+        </Box>
+        <HStack flexWrap="wrap" gap={2}>
+          <Button onClick={onOpen} size="sm" colorScheme="yellow" data-testid="example-answer-btn">ಸರಿಯಾದ ಉತ್ತರ</Button>
+          <Button as={RouterLink} to={`/learn/${hit.chapter.id}/${hit.page.id}`} size="sm" colorScheme="whiteAlpha" variant="solid">
+            ← ಪಾಠಕ್ಕೆ ಹಿಂದಿರುಗಿ
+          </Button>
+          <Button as={RouterLink} to={`/question/${topicId ?? 1}`} size="sm" colorScheme="teal">
+            ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳು →
+          </Button>
+        </HStack>
+      </HStack>
+      <SimpleGrid columns={{ base: 1, md: ex.inputs.length ? 2 : 1 }} spacing={3} mt={2}>
+        <Box bg="blackAlpha.300" borderRadius="lg" px={3} py={2}>
+          <Text fontSize="xs" opacity={0.85} mb={1}>ನಿರೀಕ್ಷಿತ ಔಟ್‌ಪುಟ್</Text>
+          <Box as="pre" fontFamily="mono" fontSize="sm" whiteSpace="pre-wrap" m={0} data-no-translate data-testid="example-expected">{ex.output || "(ಔಟ್‌ಪುಟ್ ಇಲ್ಲ)"}</Box>
+        </Box>
+        {ex.inputs.length > 0 && (
+          <Box bg="blackAlpha.300" borderRadius="lg" px={3} py={2} data-testid="example-inputs">
+            <Text fontSize="xs" opacity={0.85} mb={1}>ಪ್ರೋಗ್ರಾಂ ಓಡುವಾಗ ಈ ಇನ್‌ಪುಟ್ ಕೊಡಿ</Text>
+            <Text fontFamily="mono" fontSize="sm" data-no-translate>{ex.inputs.join(" , ")}</Text>
+          </Box>
+        )}
+      </SimpleGrid>
+
+      <Modal isOpen={isOpen} onClose={onClose} size="3xl" scrollBehavior="inside">
+        <ModalOverlay />
+        <ModalContent borderRadius="2xl" data-testid="example-answer">
+          <ModalHeader>ಸರಿಯಾದ ಉತ್ತರ — {ex.title}</ModalHeader>
+          <ModalCloseButton />
+          <ModalBody>
+            {ex.algo.length > 0 ? (
+              <Box mb={4}>
+                <Text fontWeight="bold" mb={2}>ಕನ್ನಡ ಅಲ್ಗಾರಿದಮ್</Text>
+                <VStack align="stretch" spacing={1}>
+                  {ex.algo.map((s, i) => (
+                    <HStack key={i} align="flex-start" bg="purple.50" borderRadius="lg" px={3} py={2} spacing={3}>
+                      <Text fontWeight="bold" color="purple.600">{i + 1}.</Text>
+                      <Box flex="1">
+                        <Text>{s.kn}</Text>
+                        <Text fontFamily="mono" fontSize="sm" color="gray.600" data-no-translate>→ {s.code}</Text>
+                      </Box>
+                    </HStack>
+                  ))}
+                </VStack>
+              </Box>
+            ) : (
+              <Text fontSize="sm" color="gray.600" mb={3}>ಈ ಉದಾಹರಣೆಗೆ ಪರಿಶೀಲಿಸಿದ ಕನ್ನಡ ಹಂತಗಳಿಲ್ಲ — ಕೋಡ್ ನೋಡಿ ನಿಮ್ಮದೇ ಹಂತಗಳನ್ನು ಬರೆಯಿರಿ.</Text>
+            )}
+            <Text fontWeight="bold" mb={2}>ಪೈಥಾನ್ ಕೋಡ್</Text>
+            <Box as="pre" bg="gray.900" color="green.100" borderRadius="lg" p={3} fontFamily="mono" fontSize="sm" whiteSpace="pre-wrap" data-no-translate data-testid="example-answer-code">{ex.code}</Box>
+            <Text fontWeight="bold" mt={3} mb={2}>ಔಟ್‌ಪುಟ್</Text>
+            <Box as="pre" bg="gray.100" borderRadius="lg" p={3} fontFamily="mono" fontSize="sm" whiteSpace="pre-wrap" data-no-translate>{ex.output}</Box>
+          </ModalBody>
+          <ModalFooter>
+            <Button onClick={onClose} colorScheme="purple">ಮುಚ್ಚಿ</Button>
+          </ModalFooter>
+        </ModalContent>
+      </Modal>
+    </Box>
+  );
+};
+
+const Question: React.FC<QuestionProps> = ({ onQuestionChange, exampleId }) => {
+  if (exampleId && findExample(exampleId)) return <ExampleBar exampleId={exampleId} />;
+  return <TopicQuestions onQuestionChange={onQuestionChange} />;
+};
+
+const TopicQuestions: React.FC<QuestionProps> = ({ onQuestionChange }) => {
   const { topicId } = useParams<{ topicId: string }>();
   const { isOpen, onOpen, onClose } = useDisclosure();
   const [questions, setQuestions] = useState<TopicData[]>([]);
@@ -162,7 +252,7 @@ const Question: React.FC<QuestionProps> = ({ onQuestionChange }) => {
     try {
       const results = await Promise.all(
         lines.map(async (line) => {
-          const response = await fetch("http://127.0.0.1:8001/api/translate/", {
+          const response = await fetch(`${API_BASE}/api/translate/`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ text: line }),
@@ -212,8 +302,12 @@ const Question: React.FC<QuestionProps> = ({ onQuestionChange }) => {
       justifyContent="space-between" // Align items to the left and right ends
       alignItems="center"
       color="white"
+      flexWrap="wrap"
+      gap={2}
+      px={3}
+      py={2}
     >
-      <Box flex="1"> {/* Use Box to take remaining space */}
+      <Box flex="1" minW="240px"> {/* Use Box to take remaining space */}
         <Text textAlign="center"> ಪ್ರಶ್ನೆ: {currentQuestion.question} </Text>
       </Box>
       <Button onClick={handleButtonClick} colorScheme="teal">

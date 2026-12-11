@@ -1,0 +1,32 @@
+{
+ "original_model": {
+  "n": 73,
+  "linear_svm": {
+   "accuracy": 0.9178,
+   "macro_f1": 0.915
+  },
+  "random_forest": {
+   "accuracy": 0.9041,
+   "macro_f1": 0.9016
+  },
+  "hybrid": {
+   "accuracy": 0.9315,
+   "macro_f1": 0.9186
+  }
+ },
+ "retrained_with_real_tracebacks": {
+  "n": 73,
+  "linear_svm": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0
+  },
+  "random_forest": {
+   "accuracy": 0.9452,
+   "macro_f1": 0.947
+  },
+  "hybrid": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0
+  }
+ }
+}

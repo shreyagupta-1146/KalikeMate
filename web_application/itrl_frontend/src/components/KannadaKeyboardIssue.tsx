@@ -8,11 +8,21 @@ import {
   HStack,
   Text,
   StackDivider,
+  Badge,
+  ButtonGroup,
+  Code,
+  SimpleGrid,
 } from "@chakra-ui/react";
+import { kanglishToKannada, KANGLISH_HELP } from "../utils/kanglish";
+import { API_BASE } from "../utils/api";
+import { SEND_TO_EDITOR } from "./Editor";
 
-interface KannadaKeyboardIssueProps {}
+interface KannadaKeyboardIssueProps {
+  /** Kannada algorithm steps of a tutorial example ("Try it Yourself"); each can be put into the input box */
+  steps?: string[];
+}
 
-const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
+const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = ({ steps = [] }) => {
   const [voiceInput, setVoiceInput] = useState<string>("");
   const [recognizedText, setRecognizedText] = useState<string[]>([]);
   const [generatedText, setGeneratedText] = useState(""); //translated text display
@@ -21,6 +31,10 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
   const [generatedPyCode, setGeneratedPyCode] = useState<string[]>([]);
   const [showFirstSection, setShowFirstSection] = useState(true);
   const [isListening, setIsListening] = useState(false);
+  const [mode, setMode] = useState<"kannada" | "kanglish">("kannada");
+  const [kanglish, setKanglish] = useState("");
+  const [understood, setUnderstood] = useState<{ english: string; source: string; missing: string[] } | null>(null);
+  const [busy, setBusy] = useState(false);
   const recognitionRef = useRef<any>(null);
 
   const kannadaLettersData = [
@@ -230,37 +244,46 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
   };
 
   const translateAlgorithm = async () => {
+    // in Kanglish mode, whatever is still in the English-letters box is sent too
+    const pending = mode === "kanglish" && kanglish.trim() ? kanglishToKannada(kanglish) : "";
+    const sentence = [voiceInput.trim(), pending].filter(Boolean).join(" ");
+    if (!sentence || busy) return;
+    setBusy(true);
     try {
-      const response = await fetch(
-        "http://127.0.0.1:8001/api/translate/",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({ text: voiceInput }),
-        }
-      );
-
+      const response = await fetch(`${API_BASE}/api/translate/`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        // the code written so far lets the generator know which names are variables
+        body: JSON.stringify({ text: sentence, context: PyCodeList.join("\n") }),
+      });
       const data = await response.json();
-      //console.log('Translated text:', data.translatedText);
-      const pythonCode = data.generatedText;
-      if (pythonCode === null) {
+      const pythonCode: string | undefined = data.generatedText;
+      if (!response.ok || !pythonCode) {
         setGeneratedText("ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"); //try again
+        setUnderstood(null);
       } else {
-        setGeneratedText(pythonCode.toLowerCase());
-        setGeneratedPyCode([pythonCode.toLowerCase()]);
+        // keep the code exactly as generated: lower-casing broke strings like print("Hello")
+        setGeneratedText(pythonCode);
+        setGeneratedPyCode([pythonCode]);
+        setUnderstood({ english: data.english ?? "", source: data.source ?? "", missing: data.missingNumbers ?? [] });
+        setTranslatedTexts((prevTexts) => [...prevTexts, sentence]);
+        setRecognizedText([]);
+        setVoiceInput("");
+        setKanglish("");
       }
-
-      const translatedText = recognizedText.join(" ");
-      setTranslatedTexts((prevTexts) => [...prevTexts, translatedText]);
-      setRecognizedText([]);
-      setVoiceInput("");
-
-      //console.log(data.translatedText);
     } catch (error) {
       console.error("Backend error:", error);
+      setGeneratedText("ಸರ್ವರ್ ಸಂಪರ್ಕ ಸಿಗಲಿಲ್ಲ (backend not reachable)");
+    } finally {
+      setBusy(false);
     }
+  };
+
+  const insertKanglish = () => {
+    if (!kanglish.trim()) return;
+    const kn = kanglishToKannada(kanglish);
+    setVoiceInput((prev) => (prev ? `${prev} ${kn}` : kn));
+    setKanglish("");
   };
 
   useEffect(() => {
@@ -286,9 +309,9 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
   const getKeyboardSection = () => {
     if (showFirstSection) {
       return (
-        <VStack className="keyboard-section" maxWidth="20vh">
+        <VStack className="keyboard-section" w="100%" px={2} spacing={2} data-no-translate>
           {/* Render buttons for the first section */}
-          <HStack>
+          <HStack flexWrap="wrap" justify="center" spacing={1.5} rowGap={1.5}>
             {kannadaLettersData.map((character, index) => (
               <Button
                 key={character}
@@ -301,7 +324,7 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
               </Button>
             ))}
           </HStack>
-          <HStack>
+          <HStack flexWrap="wrap" justify="center" spacing={1.5} rowGap={1.5}>
             {kannadaLettersData1.map((character, index) => (
               <Button
                 key={character}
@@ -314,7 +337,7 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
               </Button>
             ))}
           </HStack>
-          <HStack>
+          <HStack flexWrap="wrap" justify="center" spacing={1.5} rowGap={1.5}>
             {kannadaLettersData2.map((character, index) => (
               <Button
                 key={character}
@@ -327,7 +350,7 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
               </Button>
             ))}
           </HStack>
-          <HStack>
+          <HStack flexWrap="wrap" justify="center" spacing={1.5} rowGap={1.5}>
             {kannadaLettersData3.map((character, index) => (
               <Button
                 key={character}
@@ -344,9 +367,9 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
       );
     } else {
       return (
-        <VStack className="keyboard-section" maxWidth="20vh">
+        <VStack className="keyboard-section" w="100%" px={2} spacing={2} data-no-translate>
           {/* Render buttons for the second section */}
-          <HStack>
+          <HStack flexWrap="wrap" justify="center" spacing={1.5} rowGap={1.5}>
             {kannadaOthersData.map((character, index) => (
               <Button
                 key={character}
@@ -359,7 +382,7 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
               </Button>
             ))}
           </HStack>
-          <HStack>
+          <HStack flexWrap="wrap" justify="center" spacing={1.5} rowGap={1.5}>
             {kannadaOthersData1.map((character, index) => (
               <Button
                 key={character}
@@ -372,7 +395,7 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
               </Button>
             ))}
           </HStack>
-          <HStack>
+          <HStack flexWrap="wrap" justify="center" spacing={1.5} rowGap={1.5}>
             {kannadaOthersData2.map((character, index) => (
               <Button
                 key={character}
@@ -396,7 +419,7 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
         ಕನ್ನಡ ಅಲ್ಗಾರಿದಮ್: ಬರೆಯಿರಿ ಅಥವಾ ಮಾತನಾಡಿ
       </Text>
       <VStack spacing="4" align="center" className="container">
-        <HStack className="text-box">
+        <HStack className="text-box" flexWrap="wrap" justify="center" w="100%">
           <Input
             type="text"
             className="input-field"
@@ -409,7 +432,7 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
             className="record-button"
             onClick={startVoiceRecognition}
             colorScheme={isListening ? "red" : "teal"}
-            style={{ width: "190px" }}
+            minW="110px"
           >
             {isListening ? "ಕೇಳುತ್ತಿದೆ..." : "ಮಾತನಾಡಿ"}
           </Button>
@@ -417,8 +440,9 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
           <Button
             className="submit-button"
             onClick={translateAlgorithm}
+            isLoading={busy}
             colorScheme="teal"
-            style={{ width: "145px" }}
+            minW="100px"
           >
             ಸಲ್ಲಿಸಿ
           </Button>
@@ -433,20 +457,96 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
           />
         </HStack>
 
+        {steps.length > 0 && (
+          <Box w="100%" maxW="900px" textAlign="left" bg="purple.50" borderLeft="4px solid" borderColor="purple.400" borderRadius="md" p={3} data-testid="example-steps">
+            <Text fontSize="sm" fontWeight="bold" mb={2}>ಪಾಠದ ಅಲ್ಗಾರಿದಮ್ ಹಂತಗಳು — ಒಂದನ್ನು ಒತ್ತಿ, ನಂತರ ‘ಸಲ್ಲಿಸಿ’:</Text>
+            <VStack align="stretch" spacing={1}>
+              {steps.map((s, i) => (
+                <Button key={i} size="sm" variant="outline" bg="white" justifyContent="flex-start" whiteSpace="normal" h="auto" py={1.5} textAlign="left"
+                  onClick={() => setVoiceInput(s)} data-testid="example-step">
+                  {i + 1}. {s}
+                </Button>
+              ))}
+            </VStack>
+          </Box>
+        )}
+
+        {understood && (
+          <Text fontSize="sm" color="gray.600" data-testid="understood">
+            ಅರ್ಥಮಾಡಿಕೊಂಡದ್ದು (English): <b data-no-translate>{understood.english}</b>{" "}
+            <Badge colorScheme={understood.source === "fallback" ? "red" : "green"}>{understood.source}</Badge>
+          </Text>
+        )}
+        {understood && understood.missing.length > 0 && (
+          <Text fontSize="sm" color="orange.700" bg="orange.50" px={3} py={1} borderRadius="md" data-testid="missing-numbers">
+            ⚠️ ನೀವು ಬರೆದ ಸಂಖ್ಯೆ <b data-no-translate>{understood.missing.join(", ")}</b> ಕೋಡ್‌ನಲ್ಲಿ ಇಲ್ಲ — ಅನುವಾದದಲ್ಲಿ ಕಳೆದುಹೋಗಿರಬಹುದು. ಕೋಡ್ ಪರಿಶೀಲಿಸಿ.
+          </Text>
+        )}
+
+        <ButtonGroup size="sm" isAttached variant="outline" data-testid="keyboard-mode" maxW="100%" flexWrap="wrap" justifyContent="center">
+          <Button
+            colorScheme={mode === "kannada" ? "teal" : "gray"}
+            variant={mode === "kannada" ? "solid" : "outline"}
+            onClick={() => setMode("kannada")}
+          >
+            ಕನ್ನಡ ಕೀಬೋರ್ಡ್
+          </Button>
+          <Button
+            colorScheme={mode === "kanglish" ? "teal" : "gray"}
+            variant={mode === "kanglish" ? "solid" : "outline"}
+            onClick={() => setMode("kanglish")}
+            data-testid="kanglish-mode-btn"
+          >
+            English ಅಕ್ಷರಗಳಲ್ಲಿ ಕನ್ನಡ (Kanglish)
+          </Button>
+        </ButtonGroup>
+
         <VStack
           spacing="2"
           divider={<StackDivider borderColor="gray.200" />}
           className="keyboard-container"
-          maxWidth="30vh"
+          width="100%"
+          maxWidth="760px"
         >
-          {getKeyboardSection()}
+          {mode === "kannada" ? (
+            <>
+              {getKeyboardSection()}
+              <HStack>
+                <Button onClick={handleSectionSwitch}>ವಿಭಾಗವನ್ನು ಬದಲಾಯಿಸಿ</Button>
+              </HStack>
+            </>
+          ) : (
+            <Box width="100%" maxW="560px" textAlign="left" data-testid="kanglish-panel" data-no-translate>
+              <HStack>
+                <Input
+                  value={kanglish}
+                  onChange={(e) => setKanglish(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter") insertKanglish();
+                  }}
+                  placeholder="ಉದಾ: {a} mattu {b} na mottavannu mudrisi"
+                  fontFamily="mono"
+                  data-testid="kanglish-input"
+                />
+                <Button colorScheme="purple" onClick={insertKanglish} data-testid="kanglish-insert">
+                  ಸೇರಿಸಿ ↵
+                </Button>
+              </HStack>
+              <Box mt={2} p={3} bg="purple.50" borderRadius="md" minH="48px" fontSize="xl" data-testid="kanglish-preview">
+                {kanglish ? kanglishToKannada(kanglish) : <Text as="span" color="gray.400" fontSize="md">ಕನ್ನಡ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ…</Text>}
+              </Box>
+              <SimpleGrid columns={2} spacing={1} mt={2} fontSize="xs">
+                {KANGLISH_HELP.map(([latin, kn]) => (
+                  <Text key={latin}>
+                    <Code>{latin}</Code> → {kn}
+                  </Text>
+                ))}
+              </SimpleGrid>
+            </Box>
+          )}
 
-          <HStack>
-            <Button onClick={handleSectionSwitch}>ವಿಭಾಗವನ್ನು ಬದಲಾಯಿಸಿ</Button>
-          </HStack>
-
-          <VStack>
-            <HStack>
+          <VStack w="100%">
+            <HStack flexWrap="wrap" justify="center" w="100%">
               <Box
                 className="algorithms-field"
                 id="collectedInputField"
@@ -455,6 +555,7 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
                 p="4"
                 whiteSpace="pre-line"
                 width="400px"
+                maxW="100%"
               >
                 <Text>{translatedTexts.join("\n")}</Text>
               </Box>
@@ -467,10 +568,21 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = () => {
                 p="4"
                 whiteSpace="pre-wrap"
                 width="400px"
+                maxW="100%"
               >
-                <Text textAlign="left">{PyCodeList.join("\n").trim()}</Text>
+                <Text textAlign="left" data-no-translate>{PyCodeList.join("\n").trim()}</Text>
               </Box>
             </HStack>
+            {PyCodeList.join("").trim() && (
+              <Button
+                size="sm"
+                colorScheme="purple"
+                data-testid="send-to-editor"
+                onClick={() => window.dispatchEvent(new CustomEvent(SEND_TO_EDITOR, { detail: PyCodeList.join("\n").trim() + "\n" }))}
+              >
+                ಈ ಕೋಡ್ ಅನ್ನು ಎಡಿಟರ್‌ಗೆ ಹಾಕಿ →
+              </Button>
+            )}
           </VStack>
         </VStack>
       </VStack>

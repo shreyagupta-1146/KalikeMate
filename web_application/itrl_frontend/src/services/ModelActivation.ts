@@ -1,6 +1,7 @@
+import { API_BASE } from "../utils/api";
 const activateModel = async (): Promise<void> => {
     try {
-      const response = await fetch('http://127.0.0.1:8001/api/activate-model/', {
+      const response = await fetch(`${API_BASE}/api/activate-model/`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

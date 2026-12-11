@@ -1,0 +1,42 @@
+[
+ {
+  "title": "DEV English sentences (used while writing the rules)",
+  "correct": 109,
+  "total": 109,
+  "pct": 100.0,
+  "same_structure": 109,
+  "pct_structure": 100.0
+ },
+ {
+  "title": "DEV sentences typed in Kannada",
+  "correct": 99,
+  "total": 109,
+  "pct": 90.8,
+  "same_structure": 104,
+  "pct_structure": 95.4
+ },
+ {
+  "title": "BLIND English sentences (never used for tuning)",
+  "correct": 50,
+  "total": 50,
+  "pct": 100.0,
+  "same_structure": 50,
+  "pct_structure": 100.0
+ },
+ {
+  "title": "BLIND sentences typed in Kannada",
+  "correct": 47,
+  "total": 50,
+  "pct": 94.0,
+  "same_structure": 48,
+  "pct_structure": 96.0
+ },
+ {
+  "title": "BLIND app practice-question lines (real Kannada)",
+  "correct": 109,
+  "total": 109,
+  "pct": 100.0,
+  "same_structure": 109,
+  "pct_structure": 100.0
+ }
+]

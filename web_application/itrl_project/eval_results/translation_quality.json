@@ -1,0 +1,46 @@
+{
+ "codegen_dev.json": {
+  "google_plain": {
+   "chrF": 82.3,
+   "code_exact": "96/109 = 88.1%",
+   "sentences_losing_a_number": 0
+  },
+  "google_protected": {
+   "chrF": 81.7,
+   "code_exact": "99/109 = 90.8%",
+   "sentences_losing_a_number": 0
+  },
+  "google_protected_names": {
+   "chrF": 82.2,
+   "code_exact": "99/109 = 90.8%",
+   "sentences_losing_a_number": 0
+  },
+  "offline": {
+   "chrF": 43.3,
+   "code_exact": "56/109 = 51.4%",
+   "sentences_losing_a_number": 5
+  }
+ },
+ "codegen_blind.json": {
+  "google_plain": {
+   "chrF": 85.9,
+   "code_exact": "46/50 = 92.0%",
+   "sentences_losing_a_number": 0
+  },
+  "google_protected": {
+   "chrF": 84.5,
+   "code_exact": "47/50 = 94.0%",
+   "sentences_losing_a_number": 0
+  },
+  "google_protected_names": {
+   "chrF": 84.5,
+   "code_exact": "47/50 = 94.0%",
+   "sentences_losing_a_number": 0
+  },
+  "offline": {
+   "chrF": 56.7,
+   "code_exact": "47/50 = 94.0%",
+   "sentences_losing_a_number": 0
+  }
+ }
+}

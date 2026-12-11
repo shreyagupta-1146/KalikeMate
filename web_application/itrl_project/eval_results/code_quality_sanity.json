@@ -1,0 +1,16 @@
+{
+ "A_broken_code": {
+  "n": 20,
+  "Good": 0,
+  "Moderate": 0,
+  "Poor": 20,
+  "poor_rate": 1.0
+ },
+ "B_clean_lessons": {
+  "n": 13,
+  "Good": 0,
+  "Moderate": 13,
+  "Poor": 0,
+  "not_poor_rate": 1.0
+ }
+}

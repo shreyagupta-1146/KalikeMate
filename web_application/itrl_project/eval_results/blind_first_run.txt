@@ -1,0 +1,9 @@
+First run on the blind sets, before any fixes they revealed (recorded for honest reporting):
+BLIND English sentences: 50/50 = 100.0% exact (100.0% ignoring variable names)
+BLIND sentences typed in Kannada: 43/50 = 86.0% exact (88.0% ignoring variable names)
+BLIND app practice-question lines (real Kannada): 88/109 = 80.7% exact (81.7% ignoring variable names)
+First offline run (no internet, glossary translator v1), before the blind sets were looked at:
+BLIND sentences typed in Kannada [offline]: 38/50 = 76.0% exact (78.0% ignoring variable names)
+BLIND app practice-question lines [offline]: 69/109 = 63.3% exact (64.2% ignoring variable names)
+Note: after these runs the failures were inspected and both the rules and the offline glossary were improved,
+so later numbers on these sets are no longer fully "blind".

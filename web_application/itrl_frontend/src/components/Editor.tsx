@@ -1,3 +1,4 @@
+import { API_BASE } from "../utils/api";
 import React, { useEffect, useRef, useState } from "react";
 import {
   Badge,
@@ -26,44 +27,50 @@ declare global {
   }
 }
 
-const PYODIDE_INDEX_URL = "https://cdn.jsdelivr.net/pyodide/v0.26.4/full/";
+// Pyodide (Python in the browser). The local copy in public/pyodide (copied from
+// node_modules by tools/copy-pyodide.cjs) works offline; the CDN is the fallback.
+const PYODIDE_SOURCES = ["/pyodide/", "https://cdn.jsdelivr.net/pyodide/v0.26.4/full/"];
 
-const loadPyodideScript = (): Promise<void> => {
-  return new Promise((resolve, reject) => {
-    if (window.loadPyodide) {
-      resolve();
-      return;
-    }
-    const existing = document.querySelector(
-      `script[src="${PYODIDE_INDEX_URL}pyodide.js"]`
-    );
-    if (existing) {
-      existing.addEventListener("load", () => resolve());
-      existing.addEventListener("error", () =>
-        reject(new Error("Failed to load Pyodide script"))
-      );
-      return;
-    }
+const loadScript = (src: string): Promise<void> =>
+  new Promise((resolve, reject) => {
     const script = document.createElement("script");
-    script.src = `${PYODIDE_INDEX_URL}pyodide.js`;
+    script.src = src;
     script.async = true;
     script.onload = () => resolve();
-    script.onerror = () => reject(new Error("Failed to load Pyodide script"));
+    script.onerror = () => {
+      script.remove();
+      reject(new Error(`Failed to load ${src}`));
+    };
     document.head.appendChild(script);
   });
-};
+
+let pyodidePromise: Promise<any> | null = null;
 
 const getPyodide = async () => {
   if (window.__pyodideInstance) {
     return window.__pyodideInstance;
   }
-  await loadPyodideScript();
-  if (!window.loadPyodide) {
-    throw new Error("Pyodide loader not available");
+  if (!pyodidePromise) {
+    pyodidePromise = (async () => {
+      let lastError: unknown = null;
+      for (const indexURL of PYODIDE_SOURCES) {
+        try {
+          if (!window.loadPyodide) await loadScript(`${indexURL}pyodide.js`);
+          if (!window.loadPyodide) throw new Error("Pyodide loader not available");
+          const pyodide = await window.loadPyodide({ indexURL });
+          window.__pyodideInstance = pyodide;
+          console.info(`[pyodide] loaded from ${indexURL}`);
+          return pyodide;
+        } catch (e) {
+          lastError = e;
+          delete window.loadPyodide; // try the next source cleanly
+        }
+      }
+      pyodidePromise = null;
+      throw lastError ?? new Error("Pyodide could not be loaded");
+    })();
   }
-  const pyodide = await window.loadPyodide({ indexURL: PYODIDE_INDEX_URL });
-  window.__pyodideInstance = pyodide;
-  return pyodide;
+  return pyodidePromise;
 };
 
 const KEYWORDS = new Set([
@@ -196,8 +203,21 @@ const highlightPythonLine = (line: string): React.ReactNode[] => {
 
 const DEFAULT_CODE = "";
 
-const Editor: React.FC = () => {
-  const [code, setCode] = useState<string>(DEFAULT_CODE);
+/** The algorithm panel sends its collected code here with this window event. */
+export const SEND_TO_EDITOR = "kalikemate:send-to-editor";
+
+interface EditorProps {
+  /** code to start with, e.g. a tutorial example opened with "Try it Yourself" */
+  initialCode?: string;
+}
+
+const Editor: React.FC<EditorProps> = ({ initialCode = DEFAULT_CODE }) => {
+  const [code, setCode] = useState<string>(initialCode);
+  useEffect(() => {
+    const take = (e: Event) => setCode((e as CustomEvent<string>).detail);
+    window.addEventListener(SEND_TO_EDITOR, take);
+    return () => window.removeEventListener(SEND_TO_EDITOR, take);
+  }, []);
   const [output, setOutput] = useState<string>("");
   const [hasError, setHasError] = useState<boolean>(false);
   const [isLoadingPyodide, setIsLoadingPyodide] = useState<boolean>(false);
@@ -428,7 +448,7 @@ await __ns__["__user_main__"]()
     setIsCheckingQuality(true);
     setQualityError("");
     try {
-      const response = await fetch("http://127.0.0.1:8001/api/predict-quality/", {
+      const response = await fetch(`${API_BASE}/api/predict-quality/`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ code }),
@@ -455,7 +475,7 @@ await __ns__["__user_main__"]()
     setIsExplaining(true);
     setExplainError("");
     try {
-      const response = await fetch("http://127.0.0.1:8001/api/explain-code/", {
+      const response = await fetch(`${API_BASE}/api/explain-code/`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ code }),
@@ -731,7 +751,7 @@ await __ns__["__user_main__"]()
               variant="ghost"
               size="xs"
               onClick={() => {
-                setCode(DEFAULT_CODE);
+                setCode(initialCode);
                 setOutput("");
                 setHasError(false);
               }}

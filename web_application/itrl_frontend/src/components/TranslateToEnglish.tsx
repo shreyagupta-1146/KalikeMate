@@ -1,0 +1,195 @@
+// "Translate to English" for the whole site.
+// When switched on, every piece of Kannada text on the page is sent (in batches) to the
+// backend /api/translate-batch/ and replaced with English; switching off restores it.
+// New text that appears later (next quiz question, generated code ...) is translated too.
+// Elements marked data-no-translate (code, the keyboard, the student's own input) are skipped.
+// Translations are cached in memory, in localStorage, and on the server (translation_cache.json).
+import { createContext, ReactNode, useCallback, useContext, useEffect, useRef, useState } from "react";
+import { Button, Tooltip } from "@chakra-ui/react";
+import { API_BASE } from "../utils/api";
+import { UI_ENGLISH } from "../data/uiEnglish";
+import { chapters } from "../data/course";
+
+// chapter and page titles already have hand-written English in the course data: use it, never MT
+const COURSE_ENGLISH: Record<string, string> = Object.fromEntries(
+  chapters.flatMap((c) => [[c.title, c.english] as [string, string], ...c.pages.map((p) => [p.title, p.english] as [string, string])])
+);
+
+const KANNADA = /[ಀ-೿]/;
+const STORE_MODE = "kalikemate-lang";
+const STORE_CACHE = "kalikemate-en-cache";
+
+type Ctx = { english: boolean; toggle: () => void; busy: boolean };
+const LangContext = createContext<Ctx>({ english: false, toggle: () => {}, busy: false });
+export const useLanguage = () => useContext(LangContext);
+
+function loadCache(): Record<string, string> {
+  try {
+    const saved: Record<string, string> = JSON.parse(localStorage.getItem(STORE_CACHE) || "{}");
+    // translations saved by older versions may say "Learnmate"
+    return Object.fromEntries(Object.entries(saved).map(([k, v]) => [k, keepName(v) ?? v]));
+  } catch {
+    return {};
+  }
+}
+
+function skip(node: Node): boolean {
+  const el = node.parentElement;
+  if (!el) return true;
+  if (el.closest("[data-no-translate], script, style, textarea, input, code, pre, .cm-editor")) return true;
+  return false;
+}
+
+/** Machine translation sometimes renders the app name as "Learnmate" / "Learning Mate": put the real name back. */
+export const keepName = (s?: string) =>
+  s?.replace(/\b(?:learn(?:ing)?|kalike)\s*-?\s*mate\b/gi, "KalikeMate");
+
+export function TranslateProvider({ children }: { children: ReactNode }) {
+  const [english, setEnglish] = useState<boolean>(() => localStorage.getItem(STORE_MODE) === "en");
+  const [busy, setBusy] = useState(false);
+  const originals = useRef(new Map<Text, string>()); // text node -> its Kannada
+  const attrOriginals = useRef(new Map<Element, string>()); // placeholders
+  const cache = useRef<Record<string, string>>({ ...loadCache(), ...COURSE_ENGLISH, ...UI_ENGLISH });
+  const observer = useRef<MutationObserver | null>(null);
+  const applying = useRef(false);
+
+  const fetchMissing = useCallback(async (texts: string[]) => {
+    const missing = [...new Set(texts.filter((t) => !(t in cache.current)))];
+    for (let i = 0; i < missing.length; i += 60) {
+      const chunk = missing.slice(i, i + 60);
+      try {
+        const res = await fetch(`${API_BASE}/api/translate-batch/`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          // the app's name is not a phrase to translate ("ಕಲಿಕೆ" = learning): keep it as KalikeMate
+          body: JSON.stringify({ texts: chunk.map((t) => t.replace(/ಕಲಿಕೆಮೇಟ್/g, "KalikeMate")), source: "kn", target: "en" }),
+        });
+        const data = await res.json();
+        chunk.forEach((t, j) => {
+          const tr = keepName(data.translations?.[j]);
+          if (tr && tr !== t) cache.current[t] = tr;
+        });
+      } catch {
+        /* offline and nothing cached: leave the Kannada */
+      }
+    }
+    try {
+      localStorage.setItem(STORE_CACHE, JSON.stringify(cache.current));
+    } catch {
+      /* storage full: ignore */
+    }
+  }, []);
+
+  const collect = useCallback((root: Node) => {
+    const nodes: Text[] = [];
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    let n: Node | null = walker.nextNode();
+    while (n) {
+      const t = n as Text;
+      if (KANNADA.test(t.data) && !skip(t)) nodes.push(t);
+      n = walker.nextNode();
+    }
+    return nodes;
+  }, []);
+
+  const translateRoot = useCallback(
+    async (root: Node) => {
+      const nodes = collect(root);
+      const inputs = (root instanceof Element ? [...root.querySelectorAll("input[placeholder], textarea[placeholder]")] : []).filter(
+        (el) => KANNADA.test(el.getAttribute("placeholder") || "") && !el.closest("[data-no-translate]")
+      );
+      if (!nodes.length && !inputs.length) return;
+      const texts = [
+        ...nodes.map((t) => originals.current.get(t) ?? t.data.trim()),
+        ...inputs.map((el) => attrOriginals.current.get(el) ?? (el.getAttribute("placeholder") || "")),
+      ];
+      setBusy(true);
+      await fetchMissing(texts);
+      setBusy(false);
+      applying.current = true;
+      for (const t of nodes) {
+        const kn = originals.current.get(t) ?? t.data;
+        const tr = cache.current[kn.trim()];
+        if (tr) {
+          if (!originals.current.has(t)) originals.current.set(t, t.data);
+          const lead = kn.match(/^\s*/)?.[0] ?? "";
+          const trail = kn.match(/\s*$/)?.[0] ?? "";
+          t.data = lead + tr + trail;
+        }
+      }
+      for (const el of inputs) {
+        const kn = attrOriginals.current.get(el) ?? el.getAttribute("placeholder") ?? "";
+        const tr = cache.current[kn.trim()];
+        if (tr) {
+          attrOriginals.current.set(el, kn);
+          el.setAttribute("placeholder", tr);
+        }
+      }
+      // let the observer see our own edits as done before listening again
+      setTimeout(() => (applying.current = false), 0);
+    },
+    [collect, fetchMissing]
+  );
+
+  const restore = useCallback(() => {
+    applying.current = true;
+    originals.current.forEach((kn, node) => {
+      if (node.isConnected) node.data = kn;
+    });
+    attrOriginals.current.forEach((kn, el) => el.setAttribute("placeholder", kn));
+    originals.current.clear();
+    attrOriginals.current.clear();
+    setTimeout(() => (applying.current = false), 0);
+  }, []);
+
+  useEffect(() => {
+    localStorage.setItem(STORE_MODE, english ? "en" : "kn");
+    document.documentElement.lang = english ? "en" : "kn";
+    if (!english) {
+      observer.current?.disconnect();
+      restore();
+      return;
+    }
+    translateRoot(document.body);
+    let pending: number | undefined;
+    observer.current = new MutationObserver((muts) => {
+      if (applying.current) return;
+      // React re-rendered a translated node with Kannada again: forget the old mapping
+      for (const m of muts) {
+        if (m.type === "characterData" && m.target instanceof Text && KANNADA.test(m.target.data)) {
+          originals.current.delete(m.target);
+        }
+      }
+      window.clearTimeout(pending);
+      pending = window.setTimeout(() => translateRoot(document.body), 150);
+    });
+    observer.current.observe(document.body, { childList: true, subtree: true, characterData: true });
+    return () => {
+      observer.current?.disconnect();
+      window.clearTimeout(pending);
+    };
+  }, [english, translateRoot, restore]);
+
+  const toggle = useCallback(() => setEnglish((e) => !e), []);
+  return <LangContext.Provider value={{ english, toggle, busy }}>{children}</LangContext.Provider>;
+}
+
+/** The button in the nav bar. */
+export function TranslateToggle() {
+  const { english, toggle, busy } = useLanguage();
+  return (
+    <Tooltip label={english ? "ಕನ್ನಡಕ್ಕೆ ಹಿಂತಿರುಗಿ" : "Translate this site to English"}>
+      <Button
+        size="sm"
+        onClick={toggle}
+        isLoading={busy}
+        colorScheme={english ? "orange" : "whiteAlpha"}
+        variant="solid"
+        data-no-translate
+        data-testid="translate-toggle"
+      >
+        {english ? "ಕನ್ನಡ" : "Translate to English"}
+      </Button>
+    </Tooltip>
+  );
+}

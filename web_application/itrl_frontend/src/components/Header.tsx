@@ -1,13 +1,27 @@
-import { HStack, Image } from "@chakra-ui/react";
+// Sticky top bar used by every page: college logo, app name, main navigation, English toggle.
+import { Box, Flex, HStack, Image, Text } from "@chakra-ui/react";
+import { Link as RouterLink } from "react-router-dom";
 import headerlogo from "../assets/RVCE NEW-HEADER.jpeg";
-import NavBar  from "./NavBar"; //
+import NavBar from "./NavBar";
+
+export const Brand = ({ size = "xl" }: { size?: string }) => (
+  <Text as="span" fontSize={size} fontWeight="800" whiteSpace="nowrap" data-no-translate data-testid="brand">
+    <Box as="span" color="brand.600">Kalike</Box>
+    <Box as="span" color="teal.500">Mate</Box>
+  </Text>
+);
 
 const Header = () => {
   return (
-    <HStack>
-      <Image src={headerlogo} width="20%" height="10vh"></Image>
-      <NavBar />
-    </HStack>
+    <Box as="header" position="sticky" top={0} zIndex={20} bg="whiteAlpha.900" backdropFilter="saturate(180%) blur(8px)" borderBottomWidth="1px" borderColor="gray.200">
+      <Flex maxW="1400px" mx="auto" px={{ base: 3, md: 5 }} py={2} align="center" gap={3} wrap={{ base: "wrap", lg: "nowrap" }}>
+        <HStack as={RouterLink} to="/" spacing={3} flexShrink={0} _hover={{ textDecoration: "none" }}>
+          <Image src={headerlogo} alt="RV College of Engineering" h="38px" objectFit="contain" display={{ base: "none", sm: "block" }} />
+          <Brand />
+        </HStack>
+        <NavBar />
+      </Flex>
+    </Box>
   );
 };
 

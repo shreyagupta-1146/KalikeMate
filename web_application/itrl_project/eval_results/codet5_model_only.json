@@ -1,0 +1,16 @@
+{
+ "codegen_dev.json": {
+  "exact": 40,
+  "struct": 43,
+  "valid": 97,
+  "n": 109,
+  "sec_per_item": 0.31
+ },
+ "codegen_blind.json": {
+  "exact": 19,
+  "struct": 20,
+  "valid": 46,
+  "n": 50,
+  "sec_per_item": 0.31
+ }
+}

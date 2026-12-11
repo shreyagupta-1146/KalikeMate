@@ -101,7 +101,48 @@ def _build_training_samples() -> list[tuple[str, str]]:
             ptpl = ptpl + f"\nunused_a = {rng.randint(1, 9)}\nunused_b = {rng.randint(1, 9)}"
         samples.append((ptpl, "Poor"))
 
+    samples += _real_short_programs(rng)
     return samples
+
+
+def _real_short_programs(rng: random.Random) -> list[tuple[str, str]]:
+    """Short, real, beginner programs (the verified quiz snippets) so the model stops
+    calling any clean 3-line program 'Poor'. Rubric:
+      parses, no problems             -> Moderate
+      same + a comment saying its job -> Good
+      broken copy that does not parse -> Poor
+    The lesson examples are NOT used here: eval_code_quality.py tests on them."""
+    bank = Path(__file__).resolve().parents[2] / "itrl_frontend" / "src" / "data" / "quizBank.json"
+    if not bank.exists():
+        return []
+    codes = []
+    for topic in json.loads(bank.read_text(encoding="utf-8")).values():
+        for q in topic["questions"]:
+            c = q.get("code")
+            if c and c not in codes:
+                codes.append(c)
+    funcs = [
+        "def square(n):\n    return n * n\n\nprint(square({k}))",
+        "def add(a, b):\n    return a + b\n\nprint(add({k}, 2))",
+        "def is_even(n):\n    return n % 2 == 0\n\nprint(is_even({k}))",
+        "def area(l, b):\n    return l * b\n\nprint(area({k}, 3))",
+    ]
+    codes += [f.format(k=k) for f in funcs for k in range(2, 7)]
+    out: list[tuple[str, str]] = []
+    for c in codes:
+        try:
+            compile(c, "x", "exec")
+        except SyntaxError:
+            out.append((c, "Poor"))
+            continue
+        out.append((c, "Moderate"))
+        out.append((f"# {rng.choice(['program', 'step', 'calculate', 'check'])} {rng.randint(1, 99)}\n" + c, "Good"))
+        broken = c.replace(":", "", 1) if ":" in c else c.replace(")", "", 1)
+        try:
+            compile(broken, "x", "exec")
+        except SyntaxError:
+            out.append((broken, "Poor"))
+    return out
 
 
 def main():

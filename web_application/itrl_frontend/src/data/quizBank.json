@@ -1,0 +1,8002 @@
+{
+ "1": {
+  "title": "ಮುದ್ರಿಸಿ ಹೇಳಿಕೆ (print)",
+  "questions": [
+   {
+    "question": "ಪೈಥಾನ್‌ನಲ್ಲಿ ಪರದೆಯ ಮೇಲೆ ಏನನ್ನಾದರೂ ತೋರಿಸಲು ಯಾವ ಫಂಕ್ಷನ್ ಬಳಸುತ್ತೇವೆ?",
+    "options": [
+     {
+      "answerText": "show()",
+      "isCorrect": false
+     },
+     {
+      "answerText": "display()",
+      "isCorrect": false
+     },
+     {
+      "answerText": "input()",
+      "isCorrect": false
+     },
+     {
+      "answerText": "print()",
+      "isCorrect": true
+     }
+    ],
+    "id": "q1-1"
+   },
+   {
+    "question": "print() ಪ್ರತಿ ಬಾರಿ ಕೊನೆಯಲ್ಲಿ ಏನನ್ನು ಸೇರಿಸುತ್ತದೆ (ಡೀಫಾಲ್ಟ್ ಆಗಿ)?",
+    "options": [
+     {
+      "answerText": "ಹೊಸ ಸಾಲು (\\n)",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಏನೂ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಅಲ್ಪವಿರಾಮ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಸ್ಪೇಸ್",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-2"
+   },
+   {
+    "question": "print('a', 'b') ಯಲ್ಲಿ ಎರಡು ಮೌಲ್ಯಗಳ ನಡುವೆ ಡೀಫಾಲ್ಟ್ ಆಗಿ ಏನು ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ಒಂದು ಸ್ಪೇಸ್",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಅಲ್ಪವಿರಾಮ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಹೊಸ ಸಾಲು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಇಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-3"
+   },
+   {
+    "question": "ಮೌಲ್ಯಗಳ ನಡುವಿನ ಗುರುತನ್ನು ಬದಲಾಯಿಸಲು print() ನಲ್ಲಿ ಯಾವ ಆಯ್ಕೆ ಬಳಸುತ್ತೇವೆ?",
+    "options": [
+     {
+      "answerText": "split",
+      "isCorrect": false
+     },
+     {
+      "answerText": "gap",
+      "isCorrect": false
+     },
+     {
+      "answerText": "sep",
+      "isCorrect": true
+     },
+     {
+      "answerText": "end",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-4"
+   },
+   {
+    "question": "ಕೊನೆಯ ಹೊಸ ಸಾಲನ್ನು ಬದಲಾಯಿಸಲು print() ನಲ್ಲಿ ಯಾವ ಆಯ್ಕೆ ಬಳಸುತ್ತೇವೆ?",
+    "options": [
+     {
+      "answerText": "stop",
+      "isCorrect": false
+     },
+     {
+      "answerText": "last",
+      "isCorrect": false
+     },
+     {
+      "answerText": "sep",
+      "isCorrect": false
+     },
+     {
+      "answerText": "end",
+      "isCorrect": true
+     }
+    ],
+    "id": "q1-5"
+   },
+   {
+    "question": "ಪಠ್ಯವನ್ನು (string) ಮುದ್ರಿಸಲು ಅದನ್ನು ಹೇಗೆ ಬರೆಯಬೇಕು?",
+    "options": [
+     {
+      "answerText": "ಏನೂ ಬೇಡ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಆವರಣ [ ] ಒಳಗೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಉದ್ಧರಣ ಚಿಹ್ನೆಗಳ ಒಳಗೆ (\" \" ಅಥವಾ ' ')",
+      "isCorrect": true
+     },
+     {
+      "answerText": "# ನಂತರ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-6"
+   },
+   {
+    "question": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಾದ print ಹೇಳಿಕೆ?",
+    "options": [
+     {
+      "answerText": "print(ನಮಸ್ಕಾರ\")",
+      "isCorrect": false
+     },
+     {
+      "answerText": "print \"ನಮಸ್ಕಾರ\"",
+      "isCorrect": false
+     },
+     {
+      "answerText": "print(\"ನಮಸ್ಕಾರ\")",
+      "isCorrect": true
+     },
+     {
+      "answerText": "Print(\"ನಮಸ್ಕಾರ\")",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-7"
+   },
+   {
+    "question": "f-string ಹೇಗೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "f\"...\"",
+      "isCorrect": true
+     },
+     {
+      "answerText": "%\"...\"",
+      "isCorrect": false
+     },
+     {
+      "answerText": "s\"...\"",
+      "isCorrect": false
+     },
+     {
+      "answerText": "#\"...\"",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-8"
+   },
+   {
+    "question": "print(\"ಹೆಸರು:\", name) ಯಲ್ಲಿ name ಏನು?",
+    "options": [
+     {
+      "answerText": "ಒಂದು ಪಠ್ಯ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಒಂದು ವೇರಿಯಬಲ್",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಒಂದು ದೋಷ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಒಂದು ಕಾಮೆಂಟ್",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-9"
+   },
+   {
+    "question": "# ಚಿಹ್ನೆಯಿಂದ ಪ್ರಾರಂಭವಾಗುವ ಸಾಲು ಏನು?",
+    "options": [
+     {
+      "answerText": "ವೇರಿಯಬಲ್",
+      "isCorrect": false
+     },
+     {
+      "answerText": "print ಹೇಳಿಕೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕಾಮೆಂಟ್ (ಪೈಥಾನ್ ಅದನ್ನು ಚಲಾಯಿಸುವುದಿಲ್ಲ)",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-10"
+   },
+   {
+    "question": "ಖಾಲಿ ಸಾಲನ್ನು ಮುದ್ರಿಸಲು ಯಾವುದು ಸರಿ?",
+    "options": [
+     {
+      "answerText": "empty()",
+      "isCorrect": false
+     },
+     {
+      "answerText": "print()",
+      "isCorrect": true
+     },
+     {
+      "answerText": "print(\" \"\"\")",
+      "isCorrect": false
+     },
+     {
+      "answerText": "print[]",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-11"
+   },
+   {
+    "question": "ಪಠ್ಯದೊಳಗೆ ಹೊಸ ಸಾಲು ತರಲು ಯಾವ ಚಿಹ್ನೆ?",
+    "options": [
+     {
+      "answerText": "/n",
+      "isCorrect": false
+     },
+     {
+      "answerText": "\\t",
+      "isCorrect": false
+     },
+     {
+      "answerText": "\\n",
+      "isCorrect": true
+     },
+     {
+      "answerText": "//",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-12"
+   },
+   {
+    "question": "ಪಠ್ಯದೊಳಗೆ ಟ್ಯಾಬ್ ಜಾಗ ತರಲು ಯಾವ ಚಿಹ್ನೆ?",
+    "options": [
+     {
+      "answerText": "\\t",
+      "isCorrect": true
+     },
+     {
+      "answerText": "/t",
+      "isCorrect": false
+     },
+     {
+      "answerText": "\\n",
+      "isCorrect": false
+     },
+     {
+      "answerText": "\\s",
+      "isCorrect": false
+     }
+    ],
+    "id": "q1-13"
+   },
+   {
+    "question": "ಪೈಥಾನ್ ದೊಡ್ಡ/ಸಣ್ಣ ಅಕ್ಷರಗಳ ವ್ಯತ್ಯಾಸ ನೋಡುತ್ತದೆಯೇ (Print vs print)?",
+    "options": [
+     {
+      "answerText": "ಕೇವಲ ಸಂಖ್ಯೆಗಳಿಗೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕೆಲವೊಮ್ಮೆ ಮಾತ್ರ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಇಲ್ಲ, ಎರಡೂ ಒಂದೇ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಹೌದು, Print ತಪ್ಪು",
+      "isCorrect": true
+     }
+    ],
+    "id": "q1-14"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಕನ್ನಡ-Python",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಕನ್ನಡ Python",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕನ್ನಡPython",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕನ್ನಡ - Python",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"ಕನ್ನಡ\", \"Python\", sep=\"-\")",
+    "id": "q1-15"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "\"Hi\" \"ನಮಸ್ಕಾರ\"",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hiನಮಸ್ಕಾರ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi,ನಮಸ್ಕಾರ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi ನಮಸ್ಕಾರ",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(\"Hi\", \"ನಮಸ್ಕಾರ\")",
+    "id": "q1-16"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "6, 9",
+      "isCorrect": true
+     },
+     {
+      "answerText": "6 9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "69",
+      "isCorrect": false
+     },
+     {
+      "answerText": "(6, 9)",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(6, 9, sep=\", \")",
+    "id": "q1-17"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "19 + 8",
+      "isCorrect": false
+     },
+     {
+      "answerText": "198",
+      "isCorrect": true
+     },
+     {
+      "answerText": "27",
+      "isCorrect": false
+     },
+     {
+      "answerText": "19 8",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"19\" + \"8\")",
+    "id": "q1-18"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "102",
+      "isCorrect": true
+     },
+     {
+      "answerText": "12",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10 + 2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10 2",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"10\" + \"2\")",
+    "id": "q1-19"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "x = x",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x = 8",
+      "isCorrect": true
+     },
+     {
+      "answerText": "x = {x}",
+      "isCorrect": false
+     },
+     {
+      "answerText": "8 = 8",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 8\nprint(f\"x = {x}\")",
+    "id": "q1-20"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "12 9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "129",
+      "isCorrect": true
+     },
+     {
+      "answerText": "21",
+      "isCorrect": false
+     },
+     {
+      "answerText": "12 + 9",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"12\" + \"9\")",
+    "id": "q1-21"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "Python",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Python*2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "PythonPython",
+      "isCorrect": true
+     },
+     {
+      "answerText": "Python Python ",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"Python\" * 2)",
+    "id": "q1-22"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ನಮಸ್ಕಾರ ನಮಸ್ಕಾರ ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ನಮಸ್ಕಾರ*2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ನಮಸ್ಕಾರ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ನಮಸ್ಕಾರನಮಸ್ಕಾರ",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(\"ನಮಸ್ಕಾರ\" * 2)",
+    "id": "q1-23"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "12",
+      "isCorrect": true
+     },
+     {
+      "answerText": "9 + 3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "27",
+      "isCorrect": false
+     },
+     {
+      "answerText": "93",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(9 + 3)",
+    "id": "q1-24"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಕನ್ನಡOK",
+      "isCorrect": false
+     },
+     {
+      "answerText": "OKಕನ್ನಡ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "OK ಕನ್ನಡ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "OK\nಕನ್ನಡ",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"OK\", end=\"\")\nprint(\"ಕನ್ನಡ\")",
+    "id": "q1-25"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "204",
+      "isCorrect": false
+     },
+     {
+      "answerText": "(20, 4)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "20 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "20, 4",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(20, 4, sep=\", \")",
+    "id": "q1-26"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಕನ್ನಡ*2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕನ್ನಡ ಕನ್ನಡ ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕನ್ನಡ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕನ್ನಡಕನ್ನಡ",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(\"ಕನ್ನಡ\" * 2)",
+    "id": "q1-27"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "Python,OK",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Python OK",
+      "isCorrect": true
+     },
+     {
+      "answerText": "PythonOK",
+      "isCorrect": false
+     },
+     {
+      "answerText": "\"Python\" \"OK\"",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"Python\", \"OK\")",
+    "id": "q1-28"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "16, 4",
+      "isCorrect": true
+     },
+     {
+      "answerText": "16 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "164",
+      "isCorrect": false
+     },
+     {
+      "answerText": "(16, 4)",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(16, 4, sep=\", \")",
+    "id": "q1-29"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "9 3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "93",
+      "isCorrect": false
+     },
+     {
+      "answerText": "(9, 3)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "9, 3",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(9, 3, sep=\", \")",
+    "id": "q1-30"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಕನ್ನಡHi",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕನ್ನಡ Hi",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಕನ್ನಡ,Hi",
+      "isCorrect": false
+     },
+     {
+      "answerText": "\"ಕನ್ನಡ\" \"Hi\"",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"ಕನ್ನಡ\", \"Hi\")",
+    "id": "q1-31"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "HiOK",
+      "isCorrect": false
+     },
+     {
+      "answerText": "OKHi",
+      "isCorrect": true
+     },
+     {
+      "answerText": "OK Hi",
+      "isCorrect": false
+     },
+     {
+      "answerText": "OK\nHi",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"OK\", end=\"\")\nprint(\"Hi\")",
+    "id": "q1-32"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "OK*4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "OK OK OK OK ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "OK",
+      "isCorrect": false
+     },
+     {
+      "answerText": "OKOKOKOK",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(\"OK\" * 4)",
+    "id": "q1-33"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "Pythonಕನ್ನಡ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "Python ಕನ್ನಡ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Python\nಕನ್ನಡ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕನ್ನಡPython",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"Python\", end=\"\")\nprint(\"ಕನ್ನಡ\")",
+    "id": "q1-34"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "77",
+      "isCorrect": false
+     },
+     {
+      "answerText": "7 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "7, 7",
+      "isCorrect": true
+     },
+     {
+      "answerText": "(7, 7)",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(7, 7, sep=\", \")",
+    "id": "q1-35"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ನಮಸ್ಕಾರ-OK",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ನಮಸ್ಕಾರ OK",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ನಮಸ್ಕಾರOK",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ನಮಸ್ಕಾರ - OK",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"ನಮಸ್ಕಾರ\", \"OK\", sep=\"-\")",
+    "id": "q1-36"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ನಮಸ್ಕಾರ ನಮಸ್ಕಾರ ನಮಸ್ಕಾರ ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ನಮಸ್ಕಾರನಮಸ್ಕಾರನಮಸ್ಕಾರ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ನಮಸ್ಕಾರ*3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ನಮಸ್ಕಾರ",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"ನಮಸ್ಕಾರ\" * 3)",
+    "id": "q1-37"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "OK Python",
+      "isCorrect": false
+     },
+     {
+      "answerText": "OK-Python",
+      "isCorrect": true
+     },
+     {
+      "answerText": "OK - Python",
+      "isCorrect": false
+     },
+     {
+      "answerText": "OKPython",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"OK\", \"Python\", sep=\"-\")",
+    "id": "q1-38"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಕನ್ನಡ Hi",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕನ್ನಡ - Hi",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕನ್ನಡHi",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕನ್ನಡ-Hi",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(\"ಕನ್ನಡ\", \"Hi\", sep=\"-\")",
+    "id": "q1-39"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "x = {x}",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x = 7",
+      "isCorrect": true
+     },
+     {
+      "answerText": "7 = 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x = x",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 7\nprint(f\"x = {x}\")",
+    "id": "q1-40"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "12 + 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "16",
+      "isCorrect": false
+     },
+     {
+      "answerText": "12 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "124",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(\"12\" + \"4\")",
+    "id": "q1-41"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "15 + 2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15 2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "152",
+      "isCorrect": true
+     },
+     {
+      "answerText": "17",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"15\" + \"2\")",
+    "id": "q1-42"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "Python - ಕನ್ನಡ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Pythonಕನ್ನಡ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Python ಕನ್ನಡ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Python-ಕನ್ನಡ",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(\"Python\", \"ಕನ್ನಡ\", sep=\"-\")",
+    "id": "q1-43"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "24",
+      "isCorrect": true
+     },
+     {
+      "answerText": "128",
+      "isCorrect": false
+     },
+     {
+      "answerText": "16 + 8",
+      "isCorrect": false
+     },
+     {
+      "answerText": "168",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(16 + 8)",
+    "id": "q1-44"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "3 = 3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x = 3",
+      "isCorrect": true
+     },
+     {
+      "answerText": "x = {x}",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x = x",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 3\nprint(f\"x = {x}\")",
+    "id": "q1-45"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "22",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "157",
+      "isCorrect": true
+     },
+     {
+      "answerText": "15 + 7",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"15\" + \"7\")",
+    "id": "q1-46"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "28",
+      "isCorrect": true
+     },
+     {
+      "answerText": "2 8",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2 + 8",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"2\" + \"8\")",
+    "id": "q1-47"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "Hi*4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "HiHiHiHi",
+      "isCorrect": true
+     },
+     {
+      "answerText": "Hi Hi Hi Hi ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"Hi\" * 4)",
+    "id": "q1-48"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "Hi*3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi Hi Hi ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi",
+      "isCorrect": false
+     },
+     {
+      "answerText": "HiHiHi",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(\"Hi\" * 3)",
+    "id": "q1-49"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "12 + 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "127",
+      "isCorrect": true
+     },
+     {
+      "answerText": "12 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "19",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"12\" + \"7\")",
+    "id": "q1-50"
+   }
+  ]
+ },
+ "2": {
+  "title": "ಡೇಟಾಟೈಪ್ (data types)",
+  "questions": [
+   {
+    "question": "7.5 ರ ಡೇಟಾ ಪ್ರಕಾರ ಯಾವುದು?",
+    "options": [
+     {
+      "answerText": "bool",
+      "isCorrect": false
+     },
+     {
+      "answerText": "float",
+      "isCorrect": true
+     },
+     {
+      "answerText": "str",
+      "isCorrect": false
+     },
+     {
+      "answerText": "int",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-1"
+   },
+   {
+    "question": "\"ಪೈಥಾನ್\" ನ ಡೇಟಾ ಪ್ರಕಾರ ಯಾವುದು?",
+    "options": [
+     {
+      "answerText": "str",
+      "isCorrect": true
+     },
+     {
+      "answerText": "int",
+      "isCorrect": false
+     },
+     {
+      "answerText": "list",
+      "isCorrect": false
+     },
+     {
+      "answerText": "char",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-2"
+   },
+   {
+    "question": "True ಮತ್ತು False ಯಾವ ಡೇಟಾ ಪ್ರಕಾರ?",
+    "options": [
+     {
+      "answerText": "bool",
+      "isCorrect": true
+     },
+     {
+      "answerText": "float",
+      "isCorrect": false
+     },
+     {
+      "answerText": "int",
+      "isCorrect": false
+     },
+     {
+      "answerText": "str",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-3"
+   },
+   {
+    "question": "[1, 2, 3] ಯಾವ ಡೇಟಾ ಪ್ರಕಾರ?",
+    "options": [
+     {
+      "answerText": "set",
+      "isCorrect": false
+     },
+     {
+      "answerText": "tuple",
+      "isCorrect": false
+     },
+     {
+      "answerText": "list",
+      "isCorrect": true
+     },
+     {
+      "answerText": "dict",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-4"
+   },
+   {
+    "question": "(1, 2, 3) ಯಾವ ಡೇಟಾ ಪ್ರಕಾರ?",
+    "options": [
+     {
+      "answerText": "tuple",
+      "isCorrect": true
+     },
+     {
+      "answerText": "dict",
+      "isCorrect": false
+     },
+     {
+      "answerText": "list",
+      "isCorrect": false
+     },
+     {
+      "answerText": "set",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-5"
+   },
+   {
+    "question": "{\"a\": 1} ಯಾವ ಡೇಟಾ ಪ್ರಕಾರ?",
+    "options": [
+     {
+      "answerText": "dict",
+      "isCorrect": true
+     },
+     {
+      "answerText": "set",
+      "isCorrect": false
+     },
+     {
+      "answerText": "list",
+      "isCorrect": false
+     },
+     {
+      "answerText": "tuple",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-6"
+   },
+   {
+    "question": "ಯಾವ ಡೇಟಾ ಪ್ರಕಾರವನ್ನು ಬದಲಾಯಿಸಲು ಆಗುವುದಿಲ್ಲ (immutable)?",
+    "options": [
+     {
+      "answerText": "dict",
+      "isCorrect": false
+     },
+     {
+      "answerText": "set",
+      "isCorrect": false
+     },
+     {
+      "answerText": "tuple",
+      "isCorrect": true
+     },
+     {
+      "answerText": "list",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-7"
+   },
+   {
+    "question": "ಒಂದು ಮೌಲ್ಯದ ಡೇಟಾ ಪ್ರಕಾರ ತಿಳಿಯಲು ಯಾವ ಫಂಕ್ಷನ್?",
+    "options": [
+     {
+      "answerText": "data()",
+      "isCorrect": false
+     },
+     {
+      "answerText": "type()",
+      "isCorrect": true
+     },
+     {
+      "answerText": "class()",
+      "isCorrect": false
+     },
+     {
+      "answerText": "kind()",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-8"
+   },
+   {
+    "question": "\"25\" ಅನ್ನು ಪೂರ್ಣಾಂಕವಾಗಿ ಬದಲಾಯಿಸಲು ಯಾವುದು?",
+    "options": [
+     {
+      "answerText": "int(\"25\")",
+      "isCorrect": true
+     },
+     {
+      "answerText": "str(25)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "number(\"25\")",
+      "isCorrect": false
+     },
+     {
+      "answerText": "float[25]",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-9"
+   },
+   {
+    "question": "input() ಯಾವಾಗಲೂ ಯಾವ ಡೇಟಾ ಪ್ರಕಾರವನ್ನು ಕೊಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "int",
+      "isCorrect": false
+     },
+     {
+      "answerText": "bool",
+      "isCorrect": false
+     },
+     {
+      "answerText": "float",
+      "isCorrect": false
+     },
+     {
+      "answerText": "str",
+      "isCorrect": true
+     }
+    ],
+    "id": "q2-10"
+   },
+   {
+    "question": "ಯಾವ ಡೇಟಾ ಪ್ರಕಾರದಲ್ಲಿ ಪುನರಾವರ್ತಿತ ಮೌಲ್ಯಗಳು ಇರುವುದಿಲ್ಲ?",
+    "options": [
+     {
+      "answerText": "str",
+      "isCorrect": false
+     },
+     {
+      "answerText": "tuple",
+      "isCorrect": false
+     },
+     {
+      "answerText": "list",
+      "isCorrect": false
+     },
+     {
+      "answerText": "set",
+      "isCorrect": true
+     }
+    ],
+    "id": "q2-11"
+   },
+   {
+    "question": "ಪಟ್ಟಿಯ (list) ಮೊದಲ ಅಂಶದ ಸೂಚ್ಯಂಕ (index) ಎಷ್ಟು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಯಾವುದೂ ಅಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "-1",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-12"
+   },
+   {
+    "question": "None ಎಂದರೆ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False ನ ಇನ್ನೊಂದು ಹೆಸರು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಖಾಲಿ ಪಠ್ಯ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಯಾವುದೇ ಮೌಲ್ಯ ಇಲ್ಲ ಎಂಬ ವಿಶೇಷ ಮೌಲ್ಯ",
+      "isCorrect": true
+     }
+    ],
+    "id": "q2-13"
+   },
+   {
+    "question": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಅನುಕ್ರಮ (sequence) ಡೇಟಾ ಪ್ರಕಾರ?",
+    "options": [
+     {
+      "answerText": "int",
+      "isCorrect": false
+     },
+     {
+      "answerText": "str",
+      "isCorrect": true
+     },
+     {
+      "answerText": "bool",
+      "isCorrect": false
+     },
+     {
+      "answerText": "float",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-14"
+   },
+   {
+    "question": "3 + 4j ಯಾವ ಡೇಟಾ ಪ್ರಕಾರ?",
+    "options": [
+     {
+      "answerText": "int",
+      "isCorrect": false
+     },
+     {
+      "answerText": "complex",
+      "isCorrect": true
+     },
+     {
+      "answerText": "float",
+      "isCorrect": false
+     },
+     {
+      "answerText": "str",
+      "isCorrect": false
+     }
+    ],
+    "id": "q2-15"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "13",
+      "isCorrect": false
+     },
+     {
+      "answerText": "9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5",
+      "isCorrect": true
+     }
+    ],
+    "code": "nums = [5, 13, 11, 9]\nprint(nums[0])",
+    "id": "q2-16"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "36",
+      "isCorrect": true
+     },
+     {
+      "answerText": "306",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "30 + 6",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(\"30\") + 6)",
+    "id": "q2-17"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "6,0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "6.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(float(6))",
+    "id": "q2-18"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "n",
+      "isCorrect": true
+     },
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "a",
+      "isCorrect": false
+     }
+    ],
+    "code": "word = \"Kannada\"\nprint(word[2])",
+    "id": "q2-19"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "12 + 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "16",
+      "isCorrect": true
+     },
+     {
+      "answerText": "124",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(\"12\") + 4)",
+    "id": "q2-20"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "19",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10",
+      "isCorrect": true
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "12",
+      "isCorrect": false
+     }
+    ],
+    "code": "nums = [12, 3, 19, 10]\nprint(nums[-1])",
+    "id": "q2-21"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "57",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5 + 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "12",
+      "isCorrect": true
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(\"5\") + 7)",
+    "id": "q2-22"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "10.0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10.6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(int(10.6))",
+    "id": "q2-23"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5",
+      "isCorrect": true
+     },
+     {
+      "answerText": "5.5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5.0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(5.5))",
+    "id": "q2-24"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "16",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": true
+     },
+     {
+      "answerText": "19",
+      "isCorrect": false
+     }
+    ],
+    "code": "nums = [3, 19, 16, 10]\nprint(nums[0])",
+    "id": "q2-25"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "18",
+      "isCorrect": true
+     },
+     {
+      "answerText": "18.7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "18.0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "19",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(18.7))",
+    "id": "q2-26"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "13",
+      "isCorrect": false
+     },
+     {
+      "answerText": "12",
+      "isCorrect": true
+     },
+     {
+      "answerText": "12.0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "12.4",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(12.4))",
+    "id": "q2-27"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "a",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "n",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     }
+    ],
+    "code": "word = \"Kannada\"\nprint(word[3])",
+    "id": "q2-28"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "25",
+      "isCorrect": true
+     },
+     {
+      "answerText": "26",
+      "isCorrect": false
+     },
+     {
+      "answerText": "25.4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "25.0",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(25.4))",
+    "id": "q2-29"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "14",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11",
+      "isCorrect": false
+     },
+     {
+      "answerText": "13",
+      "isCorrect": true
+     }
+    ],
+    "code": "nums = [13, 1, 11, 14]\nprint(nums[0])",
+    "id": "q2-30"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "6",
+      "isCorrect": true
+     },
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Mysuru",
+      "isCorrect": false
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(len(\"Mysuru\"))",
+    "id": "q2-31"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "float",
+      "isCorrect": false
+     },
+     {
+      "answerText": "str",
+      "isCorrect": false
+     },
+     {
+      "answerText": "set",
+      "isCorrect": true
+     },
+     {
+      "answerText": "int",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(type({7}).__name__)",
+    "id": "q2-32"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "16",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11",
+      "isCorrect": true
+     },
+     {
+      "answerText": "14",
+      "isCorrect": false
+     }
+    ],
+    "code": "nums = [5, 11, 14, 16]\nprint(nums[1])",
+    "id": "q2-33"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "u",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "s",
+      "isCorrect": true
+     },
+     {
+      "answerText": "y",
+      "isCorrect": false
+     }
+    ],
+    "code": "word = \"Mysuru\"\nprint(word[2])",
+    "id": "q2-34"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "8",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5",
+      "isCorrect": true
+     },
+     {
+      "answerText": "11",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4",
+      "isCorrect": false
+     }
+    ],
+    "code": "nums = [4, 5, 11, 8]\nprint(nums[1])",
+    "id": "q2-35"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "15,0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "15.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(float(15))",
+    "id": "q2-36"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "23",
+      "isCorrect": true
+     },
+     {
+      "answerText": "23.0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "23.7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "24",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(23.7))",
+    "id": "q2-37"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "16",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2",
+      "isCorrect": true
+     },
+     {
+      "answerText": "9",
+      "isCorrect": false
+     }
+    ],
+    "code": "nums = [16, 11, 9, 2]\nprint(nums[3])",
+    "id": "q2-38"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "27.0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "27",
+      "isCorrect": true
+     },
+     {
+      "answerText": "27.7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "28",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(27.7))",
+    "id": "q2-39"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "10",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10,0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "10.00",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(float(10))",
+    "id": "q2-40"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "NoneType",
+      "isCorrect": true
+     },
+     {
+      "answerText": "float",
+      "isCorrect": false
+     },
+     {
+      "answerText": "str",
+      "isCorrect": false
+     },
+     {
+      "answerText": "int",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(type(None).__name__)",
+    "id": "q2-41"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": true
+     },
+     {
+      "answerText": "Python",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(len(\"Python\"))",
+    "id": "q2-42"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "18",
+      "isCorrect": true
+     },
+     {
+      "answerText": "19",
+      "isCorrect": false
+     },
+     {
+      "answerText": "18.0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "18.4",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(18.4))",
+    "id": "q2-43"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "26",
+      "isCorrect": true
+     },
+     {
+      "answerText": "197",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "19 + 7",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(int(\"19\") + 7)",
+    "id": "q2-44"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "19",
+      "isCorrect": false
+     },
+     {
+      "answerText": "18",
+      "isCorrect": false
+     },
+     {
+      "answerText": "17",
+      "isCorrect": true
+     }
+    ],
+    "code": "nums = [5, 18, 19, 17]\nprint(nums[-1])",
+    "id": "q2-45"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "27.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "27,0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "27.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "27",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(float(27))",
+    "id": "q2-46"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "17",
+      "isCorrect": true
+     }
+    ],
+    "code": "nums = [5, 15, 6, 17]\nprint(nums[3])",
+    "id": "q2-47"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "23",
+      "isCorrect": false
+     },
+     {
+      "answerText": "22.0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "22.9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "22",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(int(22.9))",
+    "id": "q2-48"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "14",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11",
+      "isCorrect": true
+     }
+    ],
+    "code": "nums = [15, 14, 5, 11]\nprint(nums[-1])",
+    "id": "q2-49"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "float",
+      "isCorrect": true
+     },
+     {
+      "answerText": "int",
+      "isCorrect": false
+     },
+     {
+      "answerText": "bool",
+      "isCorrect": false
+     },
+     {
+      "answerText": "str",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(type(7.0).__name__)",
+    "id": "q2-50"
+   }
+  ]
+ },
+ "3": {
+  "title": "ವೇರಿಯಬಲ್ (variables)",
+  "questions": [
+   {
+    "question": "ವೇರಿಯೇಬಲ್ ಎಂದರೇನು?",
+    "options": [
+     {
+      "answerText": "ಯಾವಾಗಲೂ ಒಂದೇ ಮೌಲ್ಯ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಒಂದು ದೋಷ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಮೆಮೊರಿಯಲ್ಲಿ ಸಂಗ್ರಹವಾಗಿರುವ ಮೌಲ್ಯವನ್ನು ಸೂಚಿಸುವ ಹೆಸರು",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಒಂದು ಕಾಮೆಂಟ್",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-1"
+   },
+   {
+    "question": "ವೇರಿಯೇಬಲ್ ಘೋಷಿಸಲು ಯಾವುದು ತಪ್ಪು ಹೆಸರು?",
+    "options": [
+     {
+      "answerText": "var1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "_var",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1_var",
+      "isCorrect": true
+     },
+     {
+      "answerText": "var_1",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-2"
+   },
+   {
+    "question": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಾದ ವೇರಿಯಬಲ್ ಹೆಸರು?",
+    "options": [
+     {
+      "answerText": "var@1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "if",
+      "isCorrect": false
+     },
+     {
+      "answerText": "var_1",
+      "isCorrect": true
+     },
+     {
+      "answerText": "my var",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-3"
+   },
+   {
+    "question": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಾದ ನಿಯೋಜನೆ (assignment)?",
+    "options": [
+     {
+      "answerText": "1 = a",
+      "isCorrect": false
+     },
+     {
+      "answerText": "a -> 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "a = 1",
+      "isCorrect": true
+     },
+     {
+      "answerText": "a == 1",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-4"
+   },
+   {
+    "question": "ಪೈಥಾನ್ ಕೀವರ್ಡ್ (if, for, while) ಅನ್ನು ವೇರಿಯಬಲ್ ಹೆಸರಾಗಿ ಬಳಸಬಹುದೇ?",
+    "options": [
+     {
+      "answerText": "ಕೇವಲ ದೊಡ್ಡ ಅಕ್ಷರದಲ್ಲಿ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಇಲ್ಲ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಕೇವಲ ಲೂಪ್ ಒಳಗೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಹೌದು",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-5"
+   },
+   {
+    "question": "age ಮತ್ತು Age ಒಂದೇ ವೇರಿಯಬಲ್‌ಗಳೇ?",
+    "options": [
+     {
+      "answerText": "ಇಲ್ಲ, ಬೇರೆ ಬೇರೆ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಹೌದು, ಒಂದೇ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಬರುತ್ತದೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕೇವಲ ಸಂಖ್ಯೆಗಳಿಗೆ ಒಂದೇ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-6"
+   },
+   {
+    "question": "ಬಳಕೆದಾರರಿಂದ ಮೌಲ್ಯ ಪಡೆಯಲು ಯಾವ ಫಂಕ್ಷನ್?",
+    "options": [
+     {
+      "answerText": "get()",
+      "isCorrect": false
+     },
+     {
+      "answerText": "input()",
+      "isCorrect": true
+     },
+     {
+      "answerText": "print()",
+      "isCorrect": false
+     },
+     {
+      "answerText": "read()",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-7"
+   },
+   {
+    "question": "ಬಳಕೆದಾರರಿಂದ ಪೂರ್ಣಾಂಕ ಪಡೆಯಲು ಸರಿಯಾದ ಸಾಲು ಯಾವುದು?",
+    "options": [
+     {
+      "answerText": "n = int(input())",
+      "isCorrect": true
+     },
+     {
+      "answerText": "n = input(int)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "n = integer(input)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "int n = input()",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-8"
+   },
+   {
+    "question": "ವೇರಿಯಬಲ್ ಹೆಸರಿನಲ್ಲಿ ಸ್ಪೇಸ್ ಇರಬಹುದೇ?",
+    "options": [
+     {
+      "answerText": "ಹೌದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕೇವಲ ಕೊನೆಯಲ್ಲಿ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಇಲ್ಲ, _ ಬಳಸಿ (my_age)",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಕೇವಲ ಮೊದಲಲ್ಲಿ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-9"
+   },
+   {
+    "question": "x, y = 1, 2 ಸಾಲು ಏನು ಮಾಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "y ಗೆ 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x ಗೆ (1,2)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x ಗೆ 1, y ಗೆ 2 ನಿಯೋಜಿಸುತ್ತದೆ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-10"
+   },
+   {
+    "question": "ಒಂದೇ ವೇರಿಯಬಲ್‌ಗೆ ಎರಡನೇ ಬಾರಿ ಮೌಲ್ಯ ನಿಯೋಜಿಸಿದರೆ ಏನಾಗುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ದೋಷ ಬರುತ್ತದೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಹಳೆಯ ಮೌಲ್ಯ ಬದಲಾಗುತ್ತದೆ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಹೊಸ ಮೌಲ್ಯ ತಿರಸ್ಕರಿಸಲ್ಪಡುತ್ತದೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಎರಡೂ ಉಳಿಯುತ್ತವೆ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-11"
+   },
+   {
+    "question": "count += 1 ಯಾವುದಕ್ಕೆ ಸಮ?",
+    "options": [
+     {
+      "answerText": "count = 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "count == count + 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "count + 1 = count",
+      "isCorrect": false
+     },
+     {
+      "answerText": "count = count + 1",
+      "isCorrect": true
+     }
+    ],
+    "id": "q3-12"
+   },
+   {
+    "question": "ಪೈಥಾನ್‌ನಲ್ಲಿ ವೇರಿಯಬಲ್‌ನ ಡೇಟಾ ಪ್ರಕಾರ ಮೊದಲೇ ಹೇಳಬೇಕೇ?",
+    "options": [
+     {
+      "answerText": "ಕೇವಲ int ಗೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಹೌದು, ಯಾವಾಗಲೂ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಇಲ್ಲ, ಪೈಥಾನ್ ತಾನೇ ಕಂಡುಕೊಳ್ಳುತ್ತದೆ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಕೇವಲ str ಗೆ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q3-13"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "21",
+      "isCorrect": true
+     },
+     {
+      "answerText": "18",
+      "isCorrect": false
+     },
+     {
+      "answerText": "183",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 18\na = a + 3\nprint(a)",
+    "id": "q3-14"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "45",
+      "isCorrect": true
+     },
+     {
+      "answerText": "9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "41",
+      "isCorrect": false
+     },
+     {
+      "answerText": "13",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 1\nn += 8\nn *= 5\nprint(n)",
+    "id": "q3-15"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "4",
+      "isCorrect": true
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 4\ny = x\nx = 3\nprint(y)",
+    "id": "q3-16"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "18 18",
+      "isCorrect": false
+     },
+     {
+      "answerText": "19 18",
+      "isCorrect": true
+     },
+     {
+      "answerText": "18 19",
+      "isCorrect": false
+     },
+     {
+      "answerText": "19 19",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = y = 19\ny = y - 1\nprint(x, y)",
+    "id": "q3-17"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "21",
+      "isCorrect": false
+     },
+     {
+      "answerText": "42",
+      "isCorrect": true
+     },
+     {
+      "answerText": "27",
+      "isCorrect": false
+     },
+     {
+      "answerText": "36",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 15\nn += 6\nn *= 2\nprint(n)",
+    "id": "q3-18"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "19",
+      "isCorrect": false
+     },
+     {
+      "answerText": "20",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "191",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 19\na = a + 1\nprint(a)",
+    "id": "q3-19"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "103",
+      "isCorrect": false
+     },
+     {
+      "answerText": "59",
+      "isCorrect": false
+     },
+     {
+      "answerText": "27",
+      "isCorrect": false
+     },
+     {
+      "answerText": "135",
+      "isCorrect": true
+     }
+    ],
+    "code": "n = 19\nn += 8\nn *= 5\nprint(n)",
+    "id": "q3-20"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "x",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": true
+     }
+    ],
+    "code": "x = 1\ny = x\nx = 2\nprint(y)",
+    "id": "q3-21"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "22",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 2\na = a + 2\nprint(a)",
+    "id": "q3-22"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "16 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4 16",
+      "isCorrect": true
+     },
+     {
+      "answerText": "16 16",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4 4",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 16\nb = 4\na, b = b, a\nprint(a, b)",
+    "id": "q3-23"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "41",
+      "isCorrect": false
+     },
+     {
+      "answerText": "44",
+      "isCorrect": false
+     },
+     {
+      "answerText": "68",
+      "isCorrect": true
+     },
+     {
+      "answerText": "17",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 8\nn += 9\nn *= 4\nprint(n)",
+    "id": "q3-24"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "x",
+      "isCorrect": false
+     },
+     {
+      "answerText": "23",
+      "isCorrect": false
+     },
+     {
+      "answerText": "20",
+      "isCorrect": true
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 20\ny = x\nx = 3\nprint(y)",
+    "id": "q3-25"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "13 13",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5 5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "13 5",
+      "isCorrect": true
+     },
+     {
+      "answerText": "5 13",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = y = 13\ny = y - 8\nprint(x, y)",
+    "id": "q3-26"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "msg",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi name",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi ರವಿ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "Hi+ರವಿ",
+      "isCorrect": false
+     }
+    ],
+    "code": "name = \"ರವಿ\"\nmsg = \"Hi \" + name\nprint(msg)",
+    "id": "q3-27"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1 14",
+      "isCorrect": true
+     },
+     {
+      "answerText": "14 14",
+      "isCorrect": false
+     },
+     {
+      "answerText": "14 1",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 14\nb = 1\na, b = b, a\nprint(a, b)",
+    "id": "q3-28"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "12 8",
+      "isCorrect": true
+     },
+     {
+      "answerText": "12 12",
+      "isCorrect": false
+     },
+     {
+      "answerText": "8 12",
+      "isCorrect": false
+     },
+     {
+      "answerText": "8 8",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = y = 12\ny = y - 4\nprint(x, y)",
+    "id": "q3-29"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "47",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11",
+      "isCorrect": true
+     }
+    ],
+    "code": "a = 4\na = a + 7\nprint(a)",
+    "id": "q3-30"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "93",
+      "isCorrect": false
+     },
+     {
+      "answerText": "9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "12",
+      "isCorrect": true
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 9\na = a + 3\nprint(a)",
+    "id": "q3-31"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2",
+      "isCorrect": true
+     },
+     {
+      "answerText": "x",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 2\ny = x\nx = 4\nprint(y)",
+    "id": "q3-32"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "9 15",
+      "isCorrect": true
+     },
+     {
+      "answerText": "9 9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15 15",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15 9",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 15\nb = 9\na, b = b, a\nprint(a, b)",
+    "id": "q3-33"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "102",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10",
+      "isCorrect": false
+     },
+     {
+      "answerText": "12",
+      "isCorrect": true
+     }
+    ],
+    "code": "a = 10\na = a + 2\nprint(a)",
+    "id": "q3-34"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "10",
+      "isCorrect": false
+     },
+     {
+      "answerText": "101",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 10\na = a + 1\nprint(a)",
+    "id": "q3-35"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "17 17",
+      "isCorrect": false
+     },
+     {
+      "answerText": "8 8",
+      "isCorrect": false
+     },
+     {
+      "answerText": "17 8",
+      "isCorrect": true
+     },
+     {
+      "answerText": "8 17",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = y = 17\ny = y - 9\nprint(x, y)",
+    "id": "q3-36"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x",
+      "isCorrect": false
+     },
+     {
+      "answerText": "25",
+      "isCorrect": false
+     },
+     {
+      "answerText": "18",
+      "isCorrect": true
+     }
+    ],
+    "code": "x = 18\ny = x\nx = 7\nprint(y)",
+    "id": "q3-37"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "14",
+      "isCorrect": false
+     },
+     {
+      "answerText": "21",
+      "isCorrect": true
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "147",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 14\na = a + 7\nprint(a)",
+    "id": "q3-38"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "8",
+      "isCorrect": true
+     },
+     {
+      "answerText": "11",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 8\ny = x\nx = 3\nprint(y)",
+    "id": "q3-39"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "17 13",
+      "isCorrect": true
+     },
+     {
+      "answerText": "13 17",
+      "isCorrect": false
+     },
+     {
+      "answerText": "17 17",
+      "isCorrect": false
+     },
+     {
+      "answerText": "13 13",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = y = 17\ny = y - 4\nprint(x, y)",
+    "id": "q3-40"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "x",
+      "isCorrect": false
+     },
+     {
+      "answerText": "25",
+      "isCorrect": false
+     },
+     {
+      "answerText": "16",
+      "isCorrect": true
+     },
+     {
+      "answerText": "9",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 16\ny = x\nx = 9\nprint(y)",
+    "id": "q3-41"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "16",
+      "isCorrect": false
+     },
+     {
+      "answerText": "167",
+      "isCorrect": false
+     },
+     {
+      "answerText": "23",
+      "isCorrect": true
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 16\na = a + 7\nprint(a)",
+    "id": "q3-42"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "Hi+Asha",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi Asha",
+      "isCorrect": true
+     },
+     {
+      "answerText": "msg",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi name",
+      "isCorrect": false
+     }
+    ],
+    "code": "name = \"Asha\"\nmsg = \"Hi \" + name\nprint(msg)",
+    "id": "q3-43"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "18 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1 18",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "18 18",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 18\nb = 1\na, b = b, a\nprint(a, b)",
+    "id": "q3-44"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "Hi+Kiran",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi name",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Hi Kiran",
+      "isCorrect": true
+     },
+     {
+      "answerText": "msg",
+      "isCorrect": false
+     }
+    ],
+    "code": "name = \"Kiran\"\nmsg = \"Hi \" + name\nprint(msg)",
+    "id": "q3-45"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": true
+     },
+     {
+      "answerText": "33",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 3\na = a + 3\nprint(a)",
+    "id": "q3-46"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "8 1",
+      "isCorrect": true
+     },
+     {
+      "answerText": "8 8",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1 8",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 1\nb = 8\na, b = b, a\nprint(a, b)",
+    "id": "q3-47"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "42",
+      "isCorrect": true
+     },
+     {
+      "answerText": "40",
+      "isCorrect": false
+     },
+     {
+      "answerText": "21",
+      "isCorrect": false
+     },
+     {
+      "answerText": "23",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 19\nn += 2\nn *= 2\nprint(n)",
+    "id": "q3-48"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "18",
+      "isCorrect": true
+     },
+     {
+      "answerText": "13",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "135",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 13\na = a + 5\nprint(a)",
+    "id": "q3-49"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "7 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "7 15",
+      "isCorrect": true
+     },
+     {
+      "answerText": "15 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15 15",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 15\nb = 7\na, b = b, a\nprint(a, b)",
+    "id": "q3-50"
+   }
+  ]
+ },
+ "4": {
+  "title": "ನಿರ್ವಾಹಕಗಳು (operators)",
+  "questions": [
+   {
+    "question": "% ನಿರ್ವಾಹಕ (operator) ಏನು ಕೊಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ಶೇಕಡಾ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಘಾತ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಭಾಗಲಬ್ಧ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಭಾಗಾಕಾರದ ಶೇಷ",
+      "isCorrect": true
+     }
+    ],
+    "id": "q4-1"
+   },
+   {
+    "question": "// ನಿರ್ವಾಹಕ ಏನು ಮಾಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ಸಾಮಾನ್ಯ ಭಾಗಾಕಾರ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ವರ್ಗಮೂಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಪೂರ್ಣಾಂಕ ಭಾಗಾಕಾರ (ದಶಮಾಂಶ ಬಿಡುತ್ತದೆ)",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಕಾಮೆಂಟ್",
+      "isCorrect": false
+     }
+    ],
+    "id": "q4-2"
+   },
+   {
+    "question": "** ನಿರ್ವಾಹಕ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಕಾಮೆಂಟ್",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಗುಣಾಕಾರ ಎರಡು ಬಾರಿ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಘಾತ (power)",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಭಾಗಾಕಾರ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q4-3"
+   },
+   {
+    "question": "== ಮತ್ತು = ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು?",
+    "options": [
+     {
+      "answerText": "== ನಿಯೋಜಿಸುತ್ತದೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "= ಹೋಲಿಸುತ್ತದೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "== ಹೋಲಿಸುತ್ತದೆ, = ನಿಯೋಜಿಸುತ್ತದೆ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಎರಡೂ ಒಂದೇ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q4-4"
+   },
+   {
+    "question": "'ಸಮವಲ್ಲ' ಎಂದು ಹೋಲಿಸಲು ಯಾವ ನಿರ್ವಾಹಕ?",
+    "options": [
+     {
+      "answerText": "=!",
+      "isCorrect": false
+     },
+     {
+      "answerText": "<>",
+      "isCorrect": false
+     },
+     {
+      "answerText": "!=",
+      "isCorrect": true
+     },
+     {
+      "answerText": "not=",
+      "isCorrect": false
+     }
+    ],
+    "id": "q4-5"
+   },
+   {
+    "question": "and ನಿರ್ವಾಹಕ ಯಾವಾಗ True ಕೊಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ಎರಡೂ False ಆದಾಗ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಒಂದು True ಆದರೆ ಸಾಕು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಎರಡೂ ಷರತ್ತುಗಳು True ಆದಾಗ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಯಾವಾಗಲೂ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q4-6"
+   },
+   {
+    "question": "or ನಿರ್ವಾಹಕ ಯಾವಾಗ True ಕೊಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ಕನಿಷ್ಠ ಒಂದು ಷರತ್ತು True ಆದಾಗ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಎರಡೂ True ಆದಾಗ ಮಾತ್ರ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಎರಡೂ False ಆದಾಗ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಎಂದಿಗೂ ಇಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q4-7"
+   },
+   {
+    "question": "ಪೈಥಾನ್‌ನಲ್ಲಿ ಮೊದಲು ಯಾವುದು ಲೆಕ್ಕವಾಗುತ್ತದೆ: + ಅಥವಾ * ?",
+    "options": [
+     {
+      "answerText": "ಎರಡೂ ಒಟ್ಟಿಗೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "*",
+      "isCorrect": true
+     },
+     {
+      "answerText": "+",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಎಡದಿಂದ ಬಲಕ್ಕೆ ಯಾವುದು ಮೊದಲು ಬಂದರೂ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q4-8"
+   },
+   {
+    "question": "/ ನಿರ್ವಾಹಕ ಯಾವಾಗಲೂ ಯಾವ ಪ್ರಕಾರ ಕೊಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "float",
+      "isCorrect": true
+     },
+     {
+      "answerText": "bool",
+      "isCorrect": false
+     },
+     {
+      "answerText": "str",
+      "isCorrect": false
+     },
+     {
+      "answerText": "int",
+      "isCorrect": false
+     }
+    ],
+    "id": "q4-9"
+   },
+   {
+    "question": "in ನಿರ್ವಾಹಕ ಏನು ಪರಿಶೀಲಿಸುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ಎರಡು ಸಂಖ್ಯೆಗಳ ಮೊತ್ತ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ವೇರಿಯಬಲ್ ಹೆಸರು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಇನ್‌ಪುಟ್ ಬಂದಿದೆಯೇ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಒಂದು ಅಂಶ ಸಂಗ್ರಹದಲ್ಲಿ ಇದೆಯೇ",
+      "isCorrect": true
+     }
+    ],
+    "id": "q4-10"
+   },
+   {
+    "question": "x += 3 ಎಂದರೇನು?",
+    "options": [
+     {
+      "answerText": "x = +3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x = 3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "x = x + 3",
+      "isCorrect": true
+     },
+     {
+      "answerText": "x == x + 3",
+      "isCorrect": false
+     }
+    ],
+    "id": "q4-11"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "34",
+      "isCorrect": true
+     },
+     {
+      "answerText": "17",
+      "isCorrect": false
+     },
+     {
+      "answerText": "14",
+      "isCorrect": false
+     },
+     {
+      "answerText": "37",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 20\nx -= 3\nx *= 2\nprint(x)",
+    "id": "q4-12"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "-9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "-6",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "-3",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 3\nx -= 6\nx *= 2\nprint(x)",
+    "id": "q4-13"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": true
+     },
+     {
+      "answerText": "False",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(18 % 2 == 0)",
+    "id": "q4-14"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "26",
+      "isCorrect": true
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "32",
+      "isCorrect": false
+     },
+     {
+      "answerText": "13",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 19\nx -= 6\nx *= 2\nprint(x)",
+    "id": "q4-15"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "14.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "84",
+      "isCorrect": false
+     },
+     {
+      "answerText": "14.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "14",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(84 / 6)",
+    "id": "q4-16"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(15 % 2 == 0)",
+    "id": "q4-17"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "2",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(4 / 2)",
+    "id": "q4-18"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "None",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(14 > 5 and 5 > 14)",
+    "id": "q4-19"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "12",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2.0",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(12 / 6)",
+    "id": "q4-20"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "80",
+      "isCorrect": false
+     },
+     {
+      "answerText": "24",
+      "isCorrect": true
+     },
+     {
+      "answerText": "140",
+      "isCorrect": false
+     },
+     {
+      "answerText": "21",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(14 + 2 * 5)",
+    "id": "q4-21"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "True",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": true
+     },
+     {
+      "answerText": "None",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(9 > 4 and 4 > 9)",
+    "id": "q4-22"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4",
+      "isCorrect": true
+     },
+     {
+      "answerText": "36",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(12 // 3)",
+    "id": "q4-23"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "380",
+      "isCorrect": false
+     },
+     {
+      "answerText": "28",
+      "isCorrect": false
+     },
+     {
+      "answerText": "39",
+      "isCorrect": true
+     },
+     {
+      "answerText": "96",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(19 + 5 * 4)",
+    "id": "q4-24"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "9.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "9.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "27",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(27 / 3)",
+    "id": "q4-25"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "None",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(4 > 5 and 5 > 4)",
+    "id": "q4-26"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "None",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(13 > 2 and 2 > 13)",
+    "id": "q4-27"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "None",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(4 > 4 and 4 > 4)",
+    "id": "q4-28"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "7.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "14",
+      "isCorrect": false
+     },
+     {
+      "answerText": "7.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(14 / 2)",
+    "id": "q4-29"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "15.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "30",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(30 / 2)",
+    "id": "q4-30"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "False",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     },
+     {
+      "answerText": "None",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(4 > 6 and 6 > 4)",
+    "id": "q4-31"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(20 % 2 == 0)",
+    "id": "q4-32"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "True",
+      "isCorrect": true
+     },
+     {
+      "answerText": "False",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(16 % 2 == 0)",
+    "id": "q4-33"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "35",
+      "isCorrect": true
+     },
+     {
+      "answerText": "75",
+      "isCorrect": false
+     },
+     {
+      "answerText": "300",
+      "isCorrect": false
+     },
+     {
+      "answerText": "28",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(20 + 5 * 3)",
+    "id": "q4-34"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "22",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "11",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(22 / 2)",
+    "id": "q4-35"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(12 % 2 == 0)",
+    "id": "q4-36"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "False",
+      "isCorrect": true
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     },
+     {
+      "answerText": "None",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(15 > 6 and 6 > 15)",
+    "id": "q4-37"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2",
+      "isCorrect": true
+     },
+     {
+      "answerText": "-3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 5\nx -= 4\nx *= 2\nprint(x)",
+    "id": "q4-38"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "56",
+      "isCorrect": false
+     },
+     {
+      "answerText": "14.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "14",
+      "isCorrect": false
+     },
+     {
+      "answerText": "14.00",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(56 / 4)",
+    "id": "q4-39"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "15",
+      "isCorrect": false
+     },
+     {
+      "answerText": "75",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15.0",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(75 / 5)",
+    "id": "q4-40"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "-1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "16",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10",
+      "isCorrect": true
+     }
+    ],
+    "code": "x = 11\nx -= 6\nx *= 2\nprint(x)",
+    "id": "q4-41"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "False",
+      "isCorrect": true
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "None",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(10 > 5 and 5 > 10)",
+    "id": "q4-42"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "12",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10",
+      "isCorrect": false
+     },
+     {
+      "answerText": "24",
+      "isCorrect": false
+     },
+     {
+      "answerText": "11",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(8 + 3)",
+    "id": "q4-43"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": true
+     },
+     {
+      "answerText": "78",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(13 % 6)",
+    "id": "q4-44"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "12",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(12 / 2)",
+    "id": "q4-45"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4",
+      "isCorrect": true
+     }
+    ],
+    "code": "x = 4\nx -= 2\nx *= 2\nprint(x)",
+    "id": "q4-46"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "30",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(6 % 5)",
+    "id": "q4-47"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "19.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "95",
+      "isCorrect": false
+     },
+     {
+      "answerText": "19.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "19",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(95 / 5)",
+    "id": "q4-48"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "6.0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "24",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6.00",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(24 / 4)",
+    "id": "q4-49"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2",
+      "isCorrect": true
+     },
+     {
+      "answerText": "-1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 3\nx -= 2\nx *= 2\nprint(x)",
+    "id": "q4-50"
+   }
+  ]
+ },
+ "5": {
+  "title": "ಷರತ್ತುಬದ್ಧ ಹೇಳಿಕೆಗಳು (if / else)",
+  "questions": [
+   {
+    "question": "ಷರತ್ತು ನಿಜವಾಗಿದ್ದರೆ ಮಾತ್ರ ಕೋಡ್ ಚಲಾಯಿಸಲು ಯಾವ ಹೇಳಿಕೆ?",
+    "options": [
+     {
+      "answerText": "while",
+      "isCorrect": false
+     },
+     {
+      "answerText": "if",
+      "isCorrect": true
+     },
+     {
+      "answerText": "for",
+      "isCorrect": false
+     },
+     {
+      "answerText": "print",
+      "isCorrect": false
+     }
+    ],
+    "id": "q5-1"
+   },
+   {
+    "question": "if ಷರತ್ತು ಸುಳ್ಳಾದರೆ ಚಲಾಯಿಸಬೇಕಾದ ಭಾಗ ಯಾವುದು?",
+    "options": [
+     {
+      "answerText": "then",
+      "isCorrect": false
+     },
+     {
+      "answerText": "otherwise",
+      "isCorrect": false
+     },
+     {
+      "answerText": "elif",
+      "isCorrect": false
+     },
+     {
+      "answerText": "else",
+      "isCorrect": true
+     }
+    ],
+    "id": "q5-2"
+   },
+   {
+    "question": "ಅನೇಕ ಷರತ್ತುಗಳನ್ನು ಒಂದರ ನಂತರ ಒಂದು ಪರಿಶೀಲಿಸಲು ಯಾವುದು?",
+    "options": [
+     {
+      "answerText": "elseif",
+      "isCorrect": false
+     },
+     {
+      "answerText": "elif",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ifelse",
+      "isCorrect": false
+     },
+     {
+      "answerText": "else if",
+      "isCorrect": false
+     }
+    ],
+    "id": "q5-3"
+   },
+   {
+    "question": "if ಸಾಲಿನ ಕೊನೆಯಲ್ಲಿ ಯಾವ ಚಿಹ್ನೆ ಬೇಕು?",
+    "options": [
+     {
+      "answerText": ":",
+      "isCorrect": true
+     },
+     {
+      "answerText": ";",
+      "isCorrect": false
+     },
+     {
+      "answerText": "{",
+      "isCorrect": false
+     },
+     {
+      "answerText": ".",
+      "isCorrect": false
+     }
+    ],
+    "id": "q5-4"
+   },
+   {
+    "question": "ಪೈಥಾನ್‌ನಲ್ಲಿ ಇಂಡೆಂಟೇಶನ್ ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ಸುಂದರವಾಗಿ ಕಾಣಲು ಮಾತ್ರ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕೋಡ್‌ನ ಬ್ಲಾಕ್ (ಯಾವ ಸಾಲುಗಳು if ಒಳಗಿವೆ)",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಕಾಮೆಂಟ್",
+      "isCorrect": false
+     }
+    ],
+    "id": "q5-5"
+   },
+   {
+    "question": "if ಷರತ್ತು ಪೂರೈಸದಿದ್ದರೆ ಮತ್ತು else ಇಲ್ಲದಿದ್ದರೆ ಏನಾಗುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "if ಬ್ಲಾಕ್ ಬಿಟ್ಟು ಮುಂದಿನ ಸಾಲು ಚಲಿಸುತ್ತದೆ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "if ಬ್ಲಾಕ್ ಚಲಿಸುತ್ತದೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಪ್ರೋಗ್ರಾಂ ನಿಲ್ಲುತ್ತದೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q5-6"
+   },
+   {
+    "question": "ಒಂದು if ಗೆ ಎಷ್ಟು elif ಇರಬಹುದು?",
+    "options": [
+     {
+      "answerText": "ಒಂದು ಮಾತ್ರ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಎರಡು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಯಾವುದೂ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಎಷ್ಟಾದರೂ",
+      "isCorrect": true
+     }
+    ],
+    "id": "q5-7"
+   },
+   {
+    "question": "ಒಂದು if ಗೆ ಎಷ್ಟು else ಇರಬಹುದು?",
+    "options": [
+     {
+      "answerText": "ಕನಿಷ್ಠ ಎರಡು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಗರಿಷ್ಠ ಒಂದು",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಎಷ್ಟಾದರೂ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಯಾವಾಗಲೂ ಒಂದು ಬೇಕು",
+      "isCorrect": false
+     }
+    ],
+    "id": "q5-8"
+   },
+   {
+    "question": "ಸಂಖ್ಯೆ ಸಮ (even) ಎಂದು ಪರಿಶೀಲಿಸಲು ಯಾವ ಷರತ್ತು?",
+    "options": [
+     {
+      "answerText": "n % 2 == 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "n % 2 == 0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "n / 2 == 0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "n // 2 == 1",
+      "isCorrect": false
+     }
+    ],
+    "id": "q5-9"
+   },
+   {
+    "question": "if ಒಳಗೆ ಇನ್ನೊಂದು if ಬರೆಯುವುದನ್ನು ಏನೆನ್ನುತ್ತಾರೆ?",
+    "options": [
+     {
+      "answerText": "ಫಂಕ್ಷನ್",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಲೂಪ್",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ನೆಸ್ಟೆಡ್ if",
+      "isCorrect": true
+     }
+    ],
+    "id": "q5-10"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "Fail",
+      "isCorrect": false
+     },
+     {
+      "answerText": "C",
+      "isCorrect": true
+     },
+     {
+      "answerText": "A",
+      "isCorrect": false
+     },
+     {
+      "answerText": "B",
+      "isCorrect": false
+     }
+    ],
+    "code": "marks = 44\nif marks >= 85:\n    print(\"A\")\nelif marks >= 60:\n    print(\"B\")\nelif marks >= 35:\n    print(\"C\")\nelse:\n    print(\"Fail\")",
+    "id": "q5-11"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "A",
+      "isCorrect": false
+     },
+     {
+      "answerText": "C",
+      "isCorrect": false
+     },
+     {
+      "answerText": "B",
+      "isCorrect": false
+     },
+     {
+      "answerText": "Fail",
+      "isCorrect": true
+     }
+    ],
+    "code": "marks = 34\nif marks >= 85:\n    print(\"A\")\nelif marks >= 60:\n    print(\"B\")\nelif marks >= 35:\n    print(\"C\")\nelse:\n    print(\"Fail\")",
+    "id": "q5-12"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಬೆಸ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಸಮ",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 25\nif n % 2 == 0:\n    print(\"ಸಮ\")\nelse:\n    print(\"ಬೆಸ\")",
+    "id": "q5-13"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಧನ\nಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಋಣ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ",
+      "isCorrect": true
+     }
+    ],
+    "code": "n = 25\nif n > 0:\n    print(\"ಧನ\")\nelif n < 0:\n    print(\"ಋಣ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+    "id": "q5-14"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "False",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     },
+     {
+      "answerText": "20",
+      "isCorrect": true
+     },
+     {
+      "answerText": "11",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 20\nb = 11\nif a > b and a > 0:\n    print(a)\nelse:\n    print(b)",
+    "id": "q5-15"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "A",
+      "isCorrect": true
+     },
+     {
+      "answerText": "Fail",
+      "isCorrect": false
+     },
+     {
+      "answerText": "C",
+      "isCorrect": false
+     },
+     {
+      "answerText": "B",
+      "isCorrect": false
+     }
+    ],
+    "code": "marks = 96\nif marks >= 85:\n    print(\"A\")\nelif marks >= 60:\n    print(\"B\")\nelif marks >= 35:\n    print(\"C\")\nelse:\n    print(\"Fail\")",
+    "id": "q5-16"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "False",
+      "isCorrect": false
+     },
+     {
+      "answerText": "-7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "17",
+      "isCorrect": true
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = -7\nb = 17\nif a > b and a > 0:\n    print(a)\nelse:\n    print(b)",
+    "id": "q5-17"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಬೆಸ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಸಮ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 30\nif n % 2 == 0:\n    print(\"ಸಮ\")\nelse:\n    print(\"ಬೆಸ\")",
+    "id": "q5-18"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಬೆಸ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಸಮ",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 15\nif n % 2 == 0:\n    print(\"ಸಮ\")\nelse:\n    print(\"ಬೆಸ\")",
+    "id": "q5-19"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "B",
+      "isCorrect": true
+     },
+     {
+      "answerText": "Fail",
+      "isCorrect": false
+     },
+     {
+      "answerText": "A",
+      "isCorrect": false
+     },
+     {
+      "answerText": "C",
+      "isCorrect": false
+     }
+    ],
+    "code": "marks = 81\nif marks >= 85:\n    print(\"A\")\nelif marks >= 60:\n    print(\"B\")\nelif marks >= 35:\n    print(\"C\")\nelse:\n    print(\"Fail\")",
+    "id": "q5-20"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಧನ\nಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಋಣ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಧನ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = -7\nif n > 0:\n    print(\"ಧನ\")\nelif n < 0:\n    print(\"ಋಣ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+    "id": "q5-21"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಋಣ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ\nಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ",
+      "isCorrect": true
+     }
+    ],
+    "code": "n = 2\nif n > 0:\n    print(\"ಧನ\")\nelif n < 0:\n    print(\"ಋಣ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+    "id": "q5-22"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಧನ\nಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಋಣ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = -9\nif n > 0:\n    print(\"ಧನ\")\nelif n < 0:\n    print(\"ಋಣ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+    "id": "q5-23"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಸಮ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಬೆಸ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 23\nif n % 2 == 0:\n    print(\"ಸಮ\")\nelse:\n    print(\"ಬೆಸ\")",
+    "id": "q5-24"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಚಿಕ್ಕದು",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು\nಚಿಕ್ಕದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಮುದ್ರಿಸುವುದಿಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 12\nif x > 18:\n    print(\"ದೊಡ್ಡದು\")\nelse:\n    print(\"ಚಿಕ್ಕದು\")",
+    "id": "q5-25"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಬೆಸ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಸಮ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 7\nif n % 2 == 0:\n    print(\"ಸಮ\")\nelse:\n    print(\"ಬೆಸ\")",
+    "id": "q5-26"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "False",
+      "isCorrect": false
+     },
+     {
+      "answerText": "17",
+      "isCorrect": true
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 6\nb = 17\nif a > b and a > 0:\n    print(a)\nelse:\n    print(b)",
+    "id": "q5-27"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಚಿಕ್ಕದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಮುದ್ರಿಸುವುದಿಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು\nಚಿಕ್ಕದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು",
+      "isCorrect": true
+     }
+    ],
+    "code": "x = 17\nif x > 14:\n    print(\"ದೊಡ್ಡದು\")\nelse:\n    print(\"ಚಿಕ್ಕದು\")",
+    "id": "q5-28"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಸಮ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಬೆಸ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 1\nif n % 2 == 0:\n    print(\"ಸಮ\")\nelse:\n    print(\"ಬೆಸ\")",
+    "id": "q5-29"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ದೊಡ್ಡದು\nಚಿಕ್ಕದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಏನೂ ಮುದ್ರಿಸುವುದಿಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಚಿಕ್ಕದು",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 6\nif x > 3:\n    print(\"ದೊಡ್ಡದು\")\nelse:\n    print(\"ಚಿಕ್ಕದು\")",
+    "id": "q5-30"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಋಣ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ\nಸೊನ್ನೆ",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 7\nif n > 0:\n    print(\"ಧನ\")\nelif n < 0:\n    print(\"ಋಣ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+    "id": "q5-31"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ದೊಡ್ಡದು\nಚಿಕ್ಕದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಚಿಕ್ಕದು",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಮುದ್ರಿಸುವುದಿಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = -8\nif x > 16:\n    print(\"ದೊಡ್ಡದು\")\nelse:\n    print(\"ಚಿಕ್ಕದು\")",
+    "id": "q5-32"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಬೆಸ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಸಮ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 2\nif n % 2 == 0:\n    print(\"ಸಮ\")\nelse:\n    print(\"ಬೆಸ\")",
+    "id": "q5-33"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಸಮ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಬೆಸ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 8\nif n % 2 == 0:\n    print(\"ಸಮ\")\nelse:\n    print(\"ಬೆಸ\")",
+    "id": "q5-34"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಋಣ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಧನ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ\nಸೊನ್ನೆ",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = -5\nif n > 0:\n    print(\"ಧನ\")\nelif n < 0:\n    print(\"ಋಣ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+    "id": "q5-35"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "24",
+      "isCorrect": true
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     },
+     {
+      "answerText": "19",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = 24\nb = 19\nif a > b and a > 0:\n    print(a)\nelse:\n    print(b)",
+    "id": "q5-36"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಋಣ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ\nಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ",
+      "isCorrect": true
+     }
+    ],
+    "code": "n = 11\nif n > 0:\n    print(\"ಧನ\")\nelif n < 0:\n    print(\"ಋಣ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+    "id": "q5-37"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "C",
+      "isCorrect": false
+     },
+     {
+      "answerText": "A",
+      "isCorrect": false
+     },
+     {
+      "answerText": "B",
+      "isCorrect": true
+     },
+     {
+      "answerText": "Fail",
+      "isCorrect": false
+     }
+    ],
+    "code": "marks = 79\nif marks >= 85:\n    print(\"A\")\nelif marks >= 60:\n    print(\"B\")\nelif marks >= 35:\n    print(\"C\")\nelse:\n    print(\"Fail\")",
+    "id": "q5-38"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "Fail",
+      "isCorrect": true
+     },
+     {
+      "answerText": "C",
+      "isCorrect": false
+     },
+     {
+      "answerText": "A",
+      "isCorrect": false
+     },
+     {
+      "answerText": "B",
+      "isCorrect": false
+     }
+    ],
+    "code": "marks = 25\nif marks >= 85:\n    print(\"A\")\nelif marks >= 60:\n    print(\"B\")\nelif marks >= 35:\n    print(\"C\")\nelse:\n    print(\"Fail\")",
+    "id": "q5-39"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಚಿಕ್ಕದು",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು\nಚಿಕ್ಕದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಮುದ್ರಿಸುವುದಿಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 14\nif x > 16:\n    print(\"ದೊಡ್ಡದು\")\nelse:\n    print(\"ಚಿಕ್ಕದು\")",
+    "id": "q5-40"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಸಮ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಬೆಸ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 5\nif n % 2 == 0:\n    print(\"ಸಮ\")\nelse:\n    print(\"ಬೆಸ\")",
+    "id": "q5-41"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "7",
+      "isCorrect": true
+     },
+     {
+      "answerText": "-2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": false
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = -2\nb = 7\nif a > b and a > 0:\n    print(a)\nelse:\n    print(b)",
+    "id": "q5-42"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಧನ\nಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಋಣ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 6\nif n > 0:\n    print(\"ಧನ\")\nelif n < 0:\n    print(\"ಋಣ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+    "id": "q5-43"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಧನ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಋಣ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಧನ\nಸೊನ್ನೆ",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 26\nif n > 0:\n    print(\"ಧನ\")\nelif n < 0:\n    print(\"ಋಣ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+    "id": "q5-44"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "17",
+      "isCorrect": true
+     },
+     {
+      "answerText": "True",
+      "isCorrect": false
+     },
+     {
+      "answerText": "False",
+      "isCorrect": false
+     },
+     {
+      "answerText": "-6",
+      "isCorrect": false
+     }
+    ],
+    "code": "a = -6\nb = 17\nif a > b and a > 0:\n    print(a)\nelse:\n    print(b)",
+    "id": "q5-45"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಬೆಸ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಸಮ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 10\nif n % 2 == 0:\n    print(\"ಸಮ\")\nelse:\n    print(\"ಬೆಸ\")",
+    "id": "q5-46"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ದೊಡ್ಡದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಚಿಕ್ಕದು",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಏನೂ ಮುದ್ರಿಸುವುದಿಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು\nಚಿಕ್ಕದು",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = -8\nif x > 20:\n    print(\"ದೊಡ್ಡದು\")\nelse:\n    print(\"ಚಿಕ್ಕದು\")",
+    "id": "q5-47"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ದೊಡ್ಡದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು\nಚಿಕ್ಕದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಮುದ್ರಿಸುವುದಿಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಚಿಕ್ಕದು",
+      "isCorrect": true
+     }
+    ],
+    "code": "x = -9\nif x > 15:\n    print(\"ದೊಡ್ಡದು\")\nelse:\n    print(\"ಚಿಕ್ಕದು\")",
+    "id": "q5-48"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ಧನ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಸೊನ್ನೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಋಣ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಧನ\nಸೊನ್ನೆ",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = -8\nif n > 0:\n    print(\"ಧನ\")\nelif n < 0:\n    print(\"ಋಣ\")\nelse:\n    print(\"ಸೊನ್ನೆ\")",
+    "id": "q5-49"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ದೊಡ್ಡದು\nಚಿಕ್ಕದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಚಿಕ್ಕದು",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೊಡ್ಡದು",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಮುದ್ರಿಸುವುದಿಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 9\nif x > 16:\n    print(\"ದೊಡ್ಡದು\")\nelse:\n    print(\"ಚಿಕ್ಕದು\")",
+    "id": "q5-50"
+   }
+  ]
+ },
+ "6": {
+  "title": "ಲೂಪ್ ಹೇಳಿಕೆಗಳು (loops)",
+  "questions": [
+   {
+    "question": "ನಿರ್ದಿಷ್ಟ ಸಂಖ್ಯೆಯ ಬಾರಿ ಕೋಡ್ ಪುನರಾವರ್ತಿಸಲು ಹೆಚ್ಚಾಗಿ ಯಾವ ಲೂಪ್?",
+    "options": [
+     {
+      "answerText": "for",
+      "isCorrect": true
+     },
+     {
+      "answerText": "while",
+      "isCorrect": false
+     },
+     {
+      "answerText": "if",
+      "isCorrect": false
+     },
+     {
+      "answerText": "loop",
+      "isCorrect": false
+     }
+    ],
+    "id": "q6-1"
+   },
+   {
+    "question": "ಷರತ್ತು ನಿಜವಾಗಿರುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಲು ಯಾವ ಲೂಪ್?",
+    "options": [
+     {
+      "answerText": "if",
+      "isCorrect": false
+     },
+     {
+      "answerText": "for",
+      "isCorrect": false
+     },
+     {
+      "answerText": "repeat",
+      "isCorrect": false
+     },
+     {
+      "answerText": "while",
+      "isCorrect": true
+     }
+    ],
+    "id": "q6-2"
+   },
+   {
+    "question": "range(5) ಯಾವ ಸಂಖ್ಯೆಗಳನ್ನು ಕೊಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "0 ರಿಂದ 5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1, 2, 3, 4, 5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0, 1, 2, 3, 4",
+      "isCorrect": true
+     },
+     {
+      "answerText": "5 ಮಾತ್ರ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q6-3"
+   },
+   {
+    "question": "range(2, 6) ಯಾವ ಸಂಖ್ಯೆಗಳನ್ನು ಕೊಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "2, 3, 4, 5, 6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3, 4, 5, 6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2, 6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2, 3, 4, 5",
+      "isCorrect": true
+     }
+    ],
+    "id": "q6-4"
+   },
+   {
+    "question": "ಲೂಪ್ ಅನ್ನು ತಕ್ಷಣ ನಿಲ್ಲಿಸಲು ಯಾವ ಕೀವರ್ಡ್?",
+    "options": [
+     {
+      "answerText": "exit",
+      "isCorrect": false
+     },
+     {
+      "answerText": "stop",
+      "isCorrect": false
+     },
+     {
+      "answerText": "break",
+      "isCorrect": true
+     },
+     {
+      "answerText": "continue",
+      "isCorrect": false
+     }
+    ],
+    "id": "q6-5"
+   },
+   {
+    "question": "ಈ ಸುತ್ತು ಬಿಟ್ಟು ಮುಂದಿನ ಸುತ್ತಿಗೆ ಹೋಗಲು ಯಾವ ಕೀವರ್ಡ್?",
+    "options": [
+     {
+      "answerText": "next",
+      "isCorrect": false
+     },
+     {
+      "answerText": "pass",
+      "isCorrect": false
+     },
+     {
+      "answerText": "continue",
+      "isCorrect": true
+     },
+     {
+      "answerText": "break",
+      "isCorrect": false
+     }
+    ],
+    "id": "q6-6"
+   },
+   {
+    "question": "while ಲೂಪ್‌ನ ಷರತ್ತು ಎಂದಿಗೂ False ಆಗದಿದ್ದರೆ ಏನಾಗುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ಒಮ್ಮೆ ಮಾತ್ರ ಚಲಿಸುತ್ತದೆ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಚಲಿಸುವುದೇ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಅನಂತ ಲೂಪ್ (infinite loop)",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q6-7"
+   },
+   {
+    "question": "range(10, 0, -2) ಏನು ಕೊಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "0, 2, 4, 6, 8",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10, 8, 6, 4, 2, 0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10, 8, 6, 4, 2",
+      "isCorrect": true
+     }
+    ],
+    "id": "q6-8"
+   },
+   {
+    "question": "ಪಟ್ಟಿಯ ಪ್ರತಿ ಅಂಶದ ಮೇಲೆ ಹೋಗಲು ಸರಿಯಾದ ಸಾಲು?",
+    "options": [
+     {
+      "answerText": "for x = nums:",
+      "isCorrect": false
+     },
+     {
+      "answerText": "for x in nums:",
+      "isCorrect": true
+     },
+     {
+      "answerText": "while x in nums",
+      "isCorrect": false
+     },
+     {
+      "answerText": "for nums in x:",
+      "isCorrect": false
+     }
+    ],
+    "id": "q6-9"
+   },
+   {
+    "question": "ಲೂಪ್ ಒಳಗೆ ಇನ್ನೊಂದು ಲೂಪ್ ಅನ್ನು ಏನೆನ್ನುತ್ತಾರೆ?",
+    "options": [
+     {
+      "answerText": "ಎಲಿಫ್",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಡಬಲ್ ಲೂಪ್ ದೋಷ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ನೆಸ್ಟೆಡ್ ಲೂಪ್",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಫಂಕ್ಷನ್",
+      "isCorrect": false
+     }
+    ],
+    "id": "q6-10"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0 1 2 3 4",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(5):\n    if i == 1:\n        break\n    print(i, end=\" \")",
+    "id": "q6-11"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2 3 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1 2 3",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1 2 3 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "123",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(1, 4):\n    print(i, end=\" \")",
+    "id": "q6-12"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0 1 2 3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1 3",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0 2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(4):\n    if i % 2 == 0:\n        continue\n    print(i, end=\" \")",
+    "id": "q6-13"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "120",
+      "isCorrect": true
+     },
+     {
+      "answerText": "15",
+      "isCorrect": false
+     },
+     {
+      "answerText": "720",
+      "isCorrect": false
+     }
+    ],
+    "code": "fact = 1\nfor i in range(1, 6):\n    fact *= i\nprint(fact)",
+    "id": "q6-14"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "28",
+      "isCorrect": false
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "20",
+      "isCorrect": false
+     },
+     {
+      "answerText": "21",
+      "isCorrect": true
+     }
+    ],
+    "code": "total = 0\nfor i in range(1, 7):\n    total += i\nprint(total)",
+    "id": "q6-15"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     }
+    ],
+    "code": "total = 0\nfor i in range(1, 3):\n    total += i\nprint(total)",
+    "id": "q6-16"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0 2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(3):\n    if i % 2 == 0:\n        continue\n    print(i, end=\" \")",
+    "id": "q6-17"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "4 5",
+      "isCorrect": true
+     },
+     {
+      "answerText": "45",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4 5 6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5 6",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(4, 6):\n    print(i, end=\" \")",
+    "id": "q6-18"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2",
+      "isCorrect": true
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     }
+    ],
+    "code": "fact = 1\nfor i in range(1, 3):\n    fact *= i\nprint(fact)",
+    "id": "q6-19"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "6",
+      "isCorrect": true
+     },
+     {
+      "answerText": "24",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4",
+      "isCorrect": false
+     }
+    ],
+    "code": "fact = 1\nfor i in range(1, 4):\n    fact *= i\nprint(fact)",
+    "id": "q6-20"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "",
+      "isCorrect": true
+     },
+     {
+      "answerText": "4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಮುದ್ರಿಸುವುದಿಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(4, 4):\n    print(i, end=\" \")",
+    "id": "q6-21"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3 4 5 6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1 3 5",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0 2 4 6",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(7):\n    if i % 2 == 0:\n        continue\n    print(i, end=\" \")",
+    "id": "q6-22"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ab",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": true
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     }
+    ],
+    "code": "count = 0\nfor ch in \"ababab\":\n    count += 1\nprint(count)",
+    "id": "q6-23"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": true
+     },
+     {
+      "answerText": "4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10",
+      "isCorrect": false
+     }
+    ],
+    "code": "total = 0\nfor i in range(1, 4):\n    total += i\nprint(total)",
+    "id": "q6-24"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "10",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "120",
+      "isCorrect": false
+     },
+     {
+      "answerText": "24",
+      "isCorrect": true
+     }
+    ],
+    "code": "fact = 1\nfor i in range(1, 5):\n    fact *= i\nprint(fact)",
+    "id": "q6-25"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ab",
+      "isCorrect": false
+     }
+    ],
+    "code": "count = 0\nfor ch in \"ab\":\n    count += 1\nprint(count)",
+    "id": "q6-26"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಏನೂ ಮುದ್ರಿಸುವುದಿಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(3, 3):\n    print(i, end=\" \")",
+    "id": "q6-27"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2",
+      "isCorrect": true
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 6\nwhile n > 2:\n    n -= 1\nprint(n)",
+    "id": "q6-28"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "4",
+      "isCorrect": true
+     },
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ab",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2",
+      "isCorrect": false
+     }
+    ],
+    "code": "count = 0\nfor ch in \"abab\":\n    count += 1\nprint(count)",
+    "id": "q6-29"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0 1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3 4 5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": true
+     }
+    ],
+    "code": "for i in range(6):\n    if i == 1:\n        break\n    print(i, end=\" \")",
+    "id": "q6-30"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0 1 2 3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3 4 5",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(6):\n    if i == 3:\n        break\n    print(i, end=\" \")",
+    "id": "q6-31"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2 3 4 5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3 4 5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "234",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2 3 4",
+      "isCorrect": true
+     }
+    ],
+    "code": "for i in range(2, 5):\n    print(i, end=\" \")",
+    "id": "q6-32"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3 4 5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1",
+      "isCorrect": true
+     }
+    ],
+    "code": "for i in range(6):\n    if i == 2:\n        break\n    print(i, end=\" \")",
+    "id": "q6-33"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5 6 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5 6",
+      "isCorrect": true
+     },
+     {
+      "answerText": "6 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "56",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(5, 7):\n    print(i, end=\" \")",
+    "id": "q6-34"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0 1 2",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(3):\n    if i == 1:\n        break\n    print(i, end=\" \")",
+    "id": "q6-35"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "15",
+      "isCorrect": false
+     },
+     {
+      "answerText": "9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "10",
+      "isCorrect": true
+     }
+    ],
+    "code": "total = 0\nfor i in range(1, 5):\n    total += i\nprint(total)",
+    "id": "q6-36"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 3\nwhile n > 2:\n    n -= 1\nprint(n)",
+    "id": "q6-37"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "3 4 5 6",
+      "isCorrect": true
+     },
+     {
+      "answerText": "3456",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4 5 6 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3 4 5 6 7",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(3, 7):\n    print(i, end=\" \")",
+    "id": "q6-38"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "21",
+      "isCorrect": false
+     },
+     {
+      "answerText": "720",
+      "isCorrect": true
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5040",
+      "isCorrect": false
+     }
+    ],
+    "code": "fact = 1\nfor i in range(1, 7):\n    fact *= i\nprint(fact)",
+    "id": "q6-39"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4",
+      "isCorrect": true
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "7",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = 7\nwhile n > 4:\n    n -= 1\nprint(n)",
+    "id": "q6-40"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "9",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "8",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ab",
+      "isCorrect": false
+     }
+    ],
+    "code": "count = 0\nfor ch in \"abababab\":\n    count += 1\nprint(count)",
+    "id": "q6-41"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0 1 2 3 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 2 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "1 3",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(5):\n    if i % 2 == 0:\n        continue\n    print(i, end=\" \")",
+    "id": "q6-42"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "3 4 5 6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3 4 5",
+      "isCorrect": true
+     },
+     {
+      "answerText": "345",
+      "isCorrect": false
+     },
+     {
+      "answerText": "4 5 6",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(3, 6):\n    print(i, end=\" \")",
+    "id": "q6-43"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0 1 2 3 4 5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3 4",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(6):\n    if i == 5:\n        break\n    print(i, end=\" \")",
+    "id": "q6-44"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "1 3 5",
+      "isCorrect": true
+     },
+     {
+      "answerText": "0",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 2 4",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3 4 5",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(6):\n    if i % 2 == 0:\n        continue\n    print(i, end=\" \")",
+    "id": "q6-45"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3 4 5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3 4",
+      "isCorrect": true
+     }
+    ],
+    "code": "for i in range(5):\n    if i == 5:\n        break\n    print(i, end=\" \")",
+    "id": "q6-46"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "0 1 2 3 4 5 6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2",
+      "isCorrect": true
+     }
+    ],
+    "code": "for i in range(7):\n    if i == 3:\n        break\n    print(i, end=\" \")",
+    "id": "q6-47"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "2 3 4 5 6 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "3 4 5 6 7",
+      "isCorrect": false
+     },
+     {
+      "answerText": "2 3 4 5 6",
+      "isCorrect": true
+     },
+     {
+      "answerText": "23456",
+      "isCorrect": false
+     }
+    ],
+    "code": "for i in range(2, 7):\n    print(i, end=\" \")",
+    "id": "q6-48"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "21",
+      "isCorrect": false
+     },
+     {
+      "answerText": "14",
+      "isCorrect": false
+     },
+     {
+      "answerText": "6",
+      "isCorrect": false
+     },
+     {
+      "answerText": "15",
+      "isCorrect": true
+     }
+    ],
+    "code": "total = 0\nfor i in range(1, 6):\n    total += i\nprint(total)",
+    "id": "q6-49"
+   },
+   {
+    "question": "ಈ ಕೋಡ್‌ನ ಔಟ್‌ಪುಟ್ ಏನು?",
+    "options": [
+     {
+      "answerText": "ದೋಷ (Error)",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3 4 5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "5",
+      "isCorrect": false
+     },
+     {
+      "answerText": "0 1 2 3",
+      "isCorrect": true
+     }
+    ],
+    "code": "for i in range(4):\n    if i == 5:\n        break\n    print(i, end=\" \")",
+    "id": "q6-50"
+   }
+  ]
+ },
+ "7": {
+  "title": "ದೋಷ ಪ್ರಕಾರಗಳು (errors)",
+  "questions": [
+   {
+    "question": "ಕೋಡ್ ಬರೆಯುವ ನಿಯಮ ತಪ್ಪಿದರೆ (ಉದಾ: : ಮರೆತರೆ) ಯಾವ ದೋಷ?",
+    "options": [
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     }
+    ],
+    "id": "q7-1"
+   },
+   {
+    "question": "ವ್ಯಾಖ್ಯಾನಿಸದ ವೇರಿಯಬಲ್ ಬಳಸಿದರೆ ಯಾವ ದೋಷ?",
+    "options": [
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     }
+    ],
+    "id": "q7-2"
+   },
+   {
+    "question": "ಸಂಖ್ಯೆಯನ್ನು 0 ಯಿಂದ ಭಾಗಿಸಿದರೆ ಯಾವ ದೋಷ?",
+    "options": [
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "MathError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     }
+    ],
+    "id": "q7-3"
+   },
+   {
+    "question": "ದೋಷ ಬಂದರೂ ಪ್ರೋಗ್ರಾಂ ನಿಲ್ಲದಂತೆ ಮಾಡಲು ಯಾವ ರಚನೆ?",
+    "options": [
+     {
+      "answerText": "for / in",
+      "isCorrect": false
+     },
+     {
+      "answerText": "try / except",
+      "isCorrect": true
+     },
+     {
+      "answerText": "if / else",
+      "isCorrect": false
+     },
+     {
+      "answerText": "while / break",
+      "isCorrect": false
+     }
+    ],
+    "id": "q7-4"
+   },
+   {
+    "question": "finally ಬ್ಲಾಕ್ ಯಾವಾಗ ಚಲಿಸುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ಎಂದಿಗೂ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಯಾವಾಗಲೂ (ದೋಷ ಬಂದರೂ ಬರದಿದ್ದರೂ)",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ ಬರದಿದ್ದಾಗ ಮಾತ್ರ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಬಂದಾಗ ಮಾತ್ರ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q7-5"
+   },
+   {
+    "question": "int(\"abc\") ಯಾವ ದೋಷ ಕೊಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": true
+     }
+    ],
+    "id": "q7-6"
+   },
+   {
+    "question": "\"5\" + 5 ಯಾವ ದೋಷ ಕೊಡುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ, 10",
+      "isCorrect": false
+     }
+    ],
+    "id": "q7-7"
+   },
+   {
+    "question": "ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲದ ಸ್ಥಾನ ಕೇಳಿದರೆ ಯಾವ ದೋಷ?",
+    "options": [
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": true
+     }
+    ],
+    "id": "q7-8"
+   },
+   {
+    "question": "ಡಿಕ್ಷನರಿಯಲ್ಲಿ ಇಲ್ಲದ ಕೀ ಕೇಳಿದರೆ ಯಾವ ದೋಷ?",
+    "options": [
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     }
+    ],
+    "id": "q7-9"
+   },
+   {
+    "question": "ತಪ್ಪಾದ ಸ್ಪೇಸ್ (ಇಂಡೆಂಟೇಶನ್) ಇದ್ದರೆ ಯಾವ ದೋಷ?",
+    "options": [
+     {
+      "answerText": "IndentationError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SpaceError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     }
+    ],
+    "id": "q7-10"
+   },
+   {
+    "question": "ಸಿಂಟ್ಯಾಕ್ಸ್ ದೋಷ ಯಾವಾಗ ಪತ್ತೆಯಾಗುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ಎಂದಿಗೂ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕೊನೆಯ ಸಾಲು ಚಲಿಸಿದ ನಂತರ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ಕೋಡ್ ಚಲಿಸುವ ಮೊದಲೇ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ಇನ್‌ಪುಟ್ ಕೊಟ್ಟಾಗ ಮಾತ್ರ",
+      "isCorrect": false
+     }
+    ],
+    "id": "q7-11"
+   },
+   {
+    "question": "ಒಂದು ನಿರ್ದಿಷ್ಟ ದೋಷ ಹಿಡಿಯಲು ಸರಿಯಾದ ಸಾಲು?",
+    "options": [
+     {
+      "answerText": "error ZeroDivisionError:",
+      "isCorrect": false
+     },
+     {
+      "answerText": "except: ZeroDivisionError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "except ZeroDivisionError:",
+      "isCorrect": true
+     },
+     {
+      "answerText": "catch ZeroDivisionError:",
+      "isCorrect": false
+     }
+    ],
+    "id": "q7-12"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     }
+    ],
+    "code": "if True:\nprint(4)",
+    "id": "q7-13"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndexError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     }
+    ],
+    "code": "nums = [4, 9, 4]\nprint(nums[3])",
+    "id": "q7-14"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "code": "n = int(\"ten\")",
+    "id": "q7-15"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     }
+    ],
+    "code": "try:\n    print(7 / 0)\nexcept ZeroDivisionError:\n    print(\"ತಪ್ಪು\")",
+    "id": "q7-16"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     }
+    ],
+    "code": "nums = [2, 5, 6]\nprint(nums[5])",
+    "id": "q7-17"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 8\nprint(x / 0)",
+    "id": "q7-18"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "TypeError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(len(7))",
+    "id": "q7-19"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndexError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     }
+    ],
+    "code": "nums = [1, 2, 1]\nprint(nums[3])",
+    "id": "q7-20"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": true
+     }
+    ],
+    "code": "d = {\"a\": 3}\nprint(d[\"b\"])",
+    "id": "q7-21"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print((6 + 4)",
+    "id": "q7-22"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(value7)",
+    "id": "q7-23"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "TypeError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"total\" + 7)",
+    "id": "q7-24"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": true
+     }
+    ],
+    "code": "nums = [9, 7, 4]\nprint(nums[5])",
+    "id": "q7-25"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": true
+     }
+    ],
+    "code": "if 7 > 7\n    print(\"ok\")",
+    "id": "q7-26"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print((5 + 2)",
+    "id": "q7-27"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "NameError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(value5)",
+    "id": "q7-28"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": true
+     }
+    ],
+    "code": "word = \"python\"\nword[0] = \"P\"",
+    "id": "q7-29"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 3\nprint(x / 0)",
+    "id": "q7-30"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     }
+    ],
+    "code": "try:\n    print(8 / 0)\nexcept ZeroDivisionError:\n    print(\"ತಪ್ಪು\")",
+    "id": "q7-31"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     }
+    ],
+    "code": "if True:\nprint(7)",
+    "id": "q7-32"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     }
+    ],
+    "code": "if 5 > 5\n    print(\"ok\")",
+    "id": "q7-33"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(\"total\" + 4)",
+    "id": "q7-34"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(len(8))",
+    "id": "q7-35"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndexError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     }
+    ],
+    "code": "nums = [8, 5, 6]\nprint(nums[3])",
+    "id": "q7-36"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "KeyError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     }
+    ],
+    "code": "d = {\"a\": 2}\nprint(d[\"b\"])",
+    "id": "q7-37"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(\"hi\".upperr())",
+    "id": "q7-38"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     }
+    ],
+    "code": "try:\n    print(5 / 0)\nexcept ZeroDivisionError:\n    print(\"ತಪ್ಪು\")",
+    "id": "q7-39"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(len(3))",
+    "id": "q7-40"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 9\nprint(x * 4)",
+    "id": "q7-41"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": true
+     }
+    ],
+    "code": "print(len(5))",
+    "id": "q7-42"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": true
+     }
+    ],
+    "code": "print((7 + 6)",
+    "id": "q7-43"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     }
+    ],
+    "code": "nums = [6, 5]\nprint(nums[-1])",
+    "id": "q7-44"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(2 // 3)",
+    "id": "q7-45"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "NameError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(value9)",
+    "id": "q7-46"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "KeyError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "TypeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": false
+     }
+    ],
+    "code": "d = {\"a\": 8}\nprint(d[\"b\"])",
+    "id": "q7-47"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "IndexError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "AttributeError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "KeyError",
+      "isCorrect": true
+     }
+    ],
+    "code": "d = {\"a\": 3}\nprint(d[\"c\"])",
+    "id": "q7-48"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": true
+     },
+     {
+      "answerText": "IndentationError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ValueError",
+      "isCorrect": false
+     }
+    ],
+    "code": "print(value1)",
+    "id": "q7-49"
+   },
+   {
+    "question": "ಈ ಕೋಡ್ ಚಲಾಯಿಸಿದಾಗ ಯಾವ ದೋಷ (error) ಬರುತ್ತದೆ?",
+    "options": [
+     {
+      "answerText": "SyntaxError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "NameError",
+      "isCorrect": false
+     },
+     {
+      "answerText": "ದೋಷ ಇಲ್ಲ",
+      "isCorrect": true
+     },
+     {
+      "answerText": "ZeroDivisionError",
+      "isCorrect": false
+     }
+    ],
+    "code": "x = 3\nprint(x * 2)",
+    "id": "q7-50"
+   }
+  ]
+ }
+}
