@@ -1,15 +1,7 @@
-// About (/about): what KalikeMate is, how the Kannada -> Python pipeline works, honest test numbers, the team.
-import { Avatar, Box, Container, Flex, Heading, HStack, SimpleGrid, Text, VStack, Wrap, WrapItem } from "@chakra-ui/react";
+// About (/about): what KalikeMate is, how the Kannada -> Python pipeline works, honest test numbers.
+import { Box, Container, Flex, Heading, SimpleGrid, Text, VStack } from "@chakra-ui/react";
 import Header from "../components/Header";
 import { gridBg } from "../theme";
-import AryaH from "../assets/AryaH.png";
-import AryaV from "../assets/AryaV.jpg";
-import Chandana from "../assets/Chandana.jpg";
-import Goutami from "../assets/Goutami.jpg";
-import Manvith from "../assets/Manvith.jpg";
-import Nihar from "../assets/Nihar.jpg";
-import Siri from "../assets/Siri.jpg";
-import Ahana from "../assets/ahana.jpg";
 
 const PIPELINE: [string, string, string][] = [
   ["1", "ಹೆಸರುಗಳ ರಕ್ಷಣೆ", "ವೇರಿಯಬಲ್ ಹೆಸರುಗಳು ಮತ್ತು \"ಉದ್ಧರಣ\" ಒಳಗಿನ ಪಠ್ಯವನ್ನು ಅನುವಾದದ ಮುನ್ನ ಮರೆಮಾಡಲಾಗುತ್ತದೆ, ಹಾಗಾಗಿ ಅವು ಬದಲಾಗುವುದಿಲ್ಲ."],
@@ -24,11 +16,6 @@ const NUMBERS: [string, string, string][] = [
   ["90.8%", "ಕನ್ನಡ ವಾಕ್ಯ → ಸರಿಯಾದ ಕೋಡ್", "109 ಅಭಿವೃದ್ಧಿ ವಾಕ್ಯಗಳು, ಆನ್‌ಲೈನ್"],
   ["≈52%", "ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದಾಗ (ಆಫ್‌ಲೈನ್)", "ಅದೇ 109 ವಾಕ್ಯಗಳು — ಆಫ್‌ಲೈನ್ ಪದಕೋಶ ಇನ್ನೂ ದುರ್ಬಲ"],
   ["93%", "ದೋಷ ಪ್ರಕಾರ ಗುರುತಿಸುವಿಕೆ", "73 ನಿಜವಾದ ಪೈಥಾನ್ ದೋಷಗಳು, hybrid ಮಾದರಿ"],
-];
-
-const TEAM: [string, string][] = [
-  ["Arya H", AryaH], ["Arya V", AryaV], ["Chandana", Chandana], ["Goutami", Goutami],
-  ["Manvith", Manvith], ["Nihar", Nihar], ["Siri", Siri], ["Ahana", Ahana],
 ];
 
 export default function About() {
@@ -76,18 +63,6 @@ export default function About() {
           <Text>• ಪಾಠಗಳಲ್ಲಿನ ಪ್ರತಿ ಕನ್ನಡ ಅಲ್ಗಾರಿದಮ್ ಹಂತವನ್ನು ಈ ಆಪ್‌ನಲ್ಲೇ ಓಡಿಸಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ.</Text>
         </VStack>
 
-        <Heading size="lg" mt={12} mb={5}>ತಂಡ</Heading>
-        <Text color="gray.600" mb={5}>ಆರ್.ವಿ. ಕಾಲೇಜ್ ಆಫ್ ಎಂಜಿನಿಯರಿಂಗ್</Text>
-        <Wrap spacing={6}>
-          {TEAM.map(([name, img]) => (
-            <WrapItem key={name}>
-              <VStack w="110px">
-                <Avatar src={img} name={name} size="xl" />
-                <HStack><Text fontWeight="semibold" data-no-translate>{name}</Text></HStack>
-              </VStack>
-            </WrapItem>
-          ))}
-        </Wrap>
       </Container>
     </Box>
   );

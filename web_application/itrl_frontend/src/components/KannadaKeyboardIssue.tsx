@@ -31,6 +31,7 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = ({ steps = [] 
   const [generatedPyCode, setGeneratedPyCode] = useState<string[]>([]);
   const [showFirstSection, setShowFirstSection] = useState(true);
   const [isListening, setIsListening] = useState(false);
+  const [voiceMsg, setVoiceMsg] = useState<string | null>(null);
   const [mode, setMode] = useState<"kannada" | "kanglish">("kannada");
   const [kanglish, setKanglish] = useState("");
   const [understood, setUnderstood] = useState<{ english: string; source: string; missing: string[] } | null>(null);
@@ -201,45 +202,69 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = ({ steps = [] 
       setIsListening(false);
       return;
     }
+    setVoiceMsg(null);
 
     const SpeechRecognitionCtor =
       (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
+    if (!SpeechRecognitionCtor) {
+      setVoiceMsg("ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಧ್ವನಿ ಇನ್‌ಪುಟ್ ಇಲ್ಲ. Google Chrome ಅಥವಾ Microsoft Edge ನಲ್ಲಿ ತೆರೆಯಿರಿ. (Voice input needs Chrome or Edge.)");
+      return;
+    }
+    if (!window.isSecureContext) {
+      // the microphone only works on https:// or http://localhost, not on a LAN address like http://192.168.x.x
+      setVoiceMsg(`ಮೈಕ್ರೊಫೋನ್ http://localhost ಅಥವಾ https:// ನಲ್ಲಿ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ. http://localhost:${location.port || 5173} ತೆರೆಯಿರಿ.`);
+      return;
+    }
 
-    if (SpeechRecognitionCtor) {
-      const recognitionInstance = new SpeechRecognitionCtor();
-      recognitionInstance.lang = "kn-IN";
-      recognitionInstance.interimResults = false;
-      recognitionInstance.continuous = false;
-      recognitionInstance.maxAlternatives = 1;
+    const recognitionInstance = new SpeechRecognitionCtor();
+    recognitionInstance.lang = "kn-IN";
+    recognitionInstance.interimResults = true; // show the words while the student is speaking
+    recognitionInstance.continuous = false;
+    recognitionInstance.maxAlternatives = 1;
+    const startText = voiceInput;
 
-      recognitionInstance.onstart = () => {
-        setIsListening(true);
+    recognitionInstance.onstart = () => {
+      setIsListening(true);
+      setVoiceMsg("🎤 ಕೇಳುತ್ತಿದೆ… ಕನ್ನಡದಲ್ಲಿ ಮಾತನಾಡಿ (Listening, speak in Kannada)");
+    };
+
+    recognitionInstance.onresult = (event: any) => {
+      let heard = "";
+      for (let i = 0; i < event.results.length; i++) heard += event.results[i][0].transcript;
+      heard = heard.trim();
+      setVoiceInput(startText ? `${startText} ${heard}` : heard);
+      if (event.results[event.results.length - 1].isFinal) {
+        setRecognizedText((prevText) => [...prevText, heard]);
+        setVoiceMsg(null);
+      }
+    };
+
+    recognitionInstance.onerror = (event: any) => {
+      console.error("Speech recognition error:", event.error);
+      setIsListening(false);
+      const msgs: Record<string, string> = {
+        "not-allowed":
+          "ಮೈಕ್ರೊಫೋನ್ ಅನುಮತಿ ಇಲ್ಲ. ವಿಳಾಸ ಪಟ್ಟಿಯ 🔒 ಒತ್ತಿ Microphone → Allow ಮಾಡಿ. (Claude ಆ್ಯಪ್‌ನ ಒಳಗಿನ ಬ್ರೌಸರ್ ಮೈಕ್ರೊಫೋನ್ ಬಳಸಲು ಬಿಡುವುದಿಲ್ಲ: Chrome/Edge ನಲ್ಲಿ ತೆರೆಯಿರಿ.)",
+        "service-not-allowed": "ಈ ಬ್ರೌಸರ್ ಧ್ವನಿ ಗುರುತಿಸುವಿಕೆಯನ್ನು ತಡೆದಿದೆ. Google Chrome ಅಥವಾ Microsoft Edge ನಲ್ಲಿ ತೆರೆಯಿರಿ.",
+        "audio-capture": "ಮೈಕ್ರೊಫೋನ್ ಸಿಗಲಿಲ್ಲ. ಮೈಕ್ರೊಫೋನ್ ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+        "no-speech": "ಧ್ವನಿ ಕೇಳಿಸಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಮಾತನಾಡಿ.",
+        network: "ಧ್ವನಿ ಗುರುತಿಸುವಿಕೆಗೆ ಇಂಟರ್ನೆಟ್ ಬೇಕು. ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ.",
+        "language-not-supported": "ಈ ಬ್ರೌಸರ್ ಕನ್ನಡ ಧ್ವನಿಯನ್ನು ಬೆಂಬಲಿಸುವುದಿಲ್ಲ. Google Chrome ಬಳಸಿ.",
       };
+      if (event.error !== "aborted") setVoiceMsg(msgs[event.error] ?? `ಧ್ವನಿ ದೋಷ: ${event.error}`);
+    };
 
-      recognitionInstance.onresult = (event: any) => {
-        const transcript = event.results[0][0].transcript;
-        setRecognizedText((prevText) => [...prevText, transcript]);
-        setVoiceInput((prev) => (prev ? `${prev} ${transcript}` : transcript));
-      };
+    recognitionInstance.onend = () => {
+      setIsListening(false);
+      setVoiceMsg((m) => (m && m.startsWith("🎤") ? null : m));
+    };
 
-      recognitionInstance.onerror = (event: any) => {
-        console.error("Speech recognition error:", event.error);
-        setIsListening(false);
-        if (event.error === "not-allowed") {
-          alert("ದಯವಿಟ್ಟು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮೈಕ್ರೊಫೋನ್ (Microphone) ಅನುಮತಿ ನೀಡಿ.");
-        } else if (event.error === "no-speech") {
-          alert("ಧ್ವನಿ ಕೇಳಿಸಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಮಾತನಾಡಿ.");
-        }
-      };
-
-      recognitionInstance.onend = () => {
-        setIsListening(false);
-      };
-
-      recognitionRef.current = recognitionInstance;
+    recognitionRef.current = recognitionInstance;
+    try {
       recognitionInstance.start();
-    } else {
-      alert("Speech recognition not supported in your browser. Please use Google Chrome or Microsoft Edge.");
+    } catch (e) {
+      console.error(e);
+      setVoiceMsg("ಧ್ವನಿ ಪ್ರಾರಂಭಿಸಲು ಆಗಲಿಲ್ಲ. ಮತ್ತೆ ಒತ್ತಿ.");
     }
   };
 
@@ -457,6 +482,13 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = ({ steps = [] 
           />
         </HStack>
 
+        {voiceMsg && (
+          <Text fontSize="sm" maxW="760px" px={3} py={1.5} borderRadius="md" data-testid="voice-msg" role="status"
+            bg={isListening ? "teal.50" : "orange.50"} color={isListening ? "teal.800" : "orange.800"}>
+            {voiceMsg}
+          </Text>
+        )}
+
         {steps.length > 0 && (
           <Box w="100%" maxW="900px" textAlign="left" bg="purple.50" borderLeft="4px solid" borderColor="purple.400" borderRadius="md" p={3} data-testid="example-steps">
             <Text fontSize="sm" fontWeight="bold" mb={2}>ಪಾಠದ ಅಲ್ಗಾರಿದಮ್ ಹಂತಗಳು — ಒಂದನ್ನು ಒತ್ತಿ, ನಂತರ ‘ಸಲ್ಲಿಸಿ’:</Text>
@@ -550,6 +582,7 @@ const KannadaKeyboardIssue: React.FC<KannadaKeyboardIssueProps> = ({ steps = [] 
               <Box
                 className="algorithms-field"
                 id="collectedInputField"
+                data-no-translate // the student's own Kannada steps stay as written
                 borderWidth="1px"
                 borderRadius="lg"
                 p="4"

@@ -538,7 +538,7 @@ await __ns__["__user_main__"]()
         borderBottom="1px solid #d4d4d4"
         h="38px"
       >
-        <HStack spacing={0} h="100%">
+        <HStack spacing={0} h="100%" flex="1" minW={0} overflowX="auto" overflowY="hidden" sx={{ scrollbarWidth: "thin", "& > *": { flexShrink: 0 } }}>
           {/* Logo / Python Badge */}
           <Flex
             align="center"
@@ -682,7 +682,7 @@ await __ns__["__user_main__"]()
         </HStack>
 
         {/* Right Toolbar Actions */}
-        <HStack spacing={0} h="100%">
+        <HStack spacing={0} h="100%" flexShrink={0}>
           <Tooltip label="Download main.py">
             <IconButton
               aria-label="Download main.py"

@@ -52,9 +52,16 @@ export function TranslateProvider({ children }: { children: ReactNode }) {
   const cache = useRef<Record<string, string>>({ ...loadCache(), ...COURSE_ENGLISH, ...UI_ENGLISH });
   const observer = useRef<MutationObserver | null>(null);
   const applying = useRef(false);
+  // texts the translator gave back unchanged (offline, rate limit ...): don't ask again for them in this session,
+  // otherwise every re-render asks again and the page loops (the button's spinner itself counts as a change)
+  const failed = useRef(new Set<string>());
+  const running = useRef(false);
+  const again = useRef(false);
 
   const fetchMissing = useCallback(async (texts: string[]) => {
-    const missing = [...new Set(texts.filter((t) => !(t in cache.current)))];
+    const missing = [...new Set(texts.filter((t) => !(t in cache.current) && !failed.current.has(t)))];
+    if (!missing.length) return;
+    setBusy(true);
     for (let i = 0; i < missing.length; i += 60) {
       const chunk = missing.slice(i, i + 60);
       try {
@@ -68,11 +75,14 @@ export function TranslateProvider({ children }: { children: ReactNode }) {
         chunk.forEach((t, j) => {
           const tr = keepName(data.translations?.[j]);
           if (tr && tr !== t) cache.current[t] = tr;
+          else failed.current.add(t);
         });
       } catch {
         /* offline and nothing cached: leave the Kannada */
+        chunk.forEach((t) => failed.current.add(t));
       }
     }
+    setBusy(false);
     try {
       localStorage.setItem(STORE_CACHE, JSON.stringify(cache.current));
     } catch {
@@ -92,7 +102,7 @@ export function TranslateProvider({ children }: { children: ReactNode }) {
     return nodes;
   }, []);
 
-  const translateRoot = useCallback(
+  const translateOnce = useCallback(
     async (root: Node) => {
       const nodes = collect(root);
       const inputs = (root instanceof Element ? [...root.querySelectorAll("input[placeholder], textarea[placeholder]")] : []).filter(
@@ -103,9 +113,7 @@ export function TranslateProvider({ children }: { children: ReactNode }) {
         ...nodes.map((t) => originals.current.get(t) ?? t.data.trim()),
         ...inputs.map((el) => attrOriginals.current.get(el) ?? (el.getAttribute("placeholder") || "")),
       ];
-      setBusy(true);
       await fetchMissing(texts);
-      setBusy(false);
       applying.current = true;
       for (const t of nodes) {
         const kn = originals.current.get(t) ?? t.data;
@@ -131,6 +139,26 @@ export function TranslateProvider({ children }: { children: ReactNode }) {
     [collect, fetchMissing]
   );
 
+  const translateRoot = useCallback(
+    async (root: Node) => {
+      if (running.current) {
+        again.current = true; // one run at a time; run once more when this one ends
+        return;
+      }
+      running.current = true;
+      try {
+        await translateOnce(root);
+      } finally {
+        running.current = false;
+      }
+      if (again.current) {
+        again.current = false;
+        translateRoot(root);
+      }
+    },
+    [translateOnce]
+  );
+
   const restore = useCallback(() => {
     applying.current = true;
     originals.current.forEach((kn, node) => {
@@ -145,6 +173,7 @@ export function TranslateProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     localStorage.setItem(STORE_MODE, english ? "en" : "kn");
     document.documentElement.lang = english ? "en" : "kn";
+    failed.current.clear(); // switching on again retries texts that failed before
     if (!english) {
       observer.current?.disconnect();
       restore();
@@ -154,6 +183,12 @@ export function TranslateProvider({ children }: { children: ReactNode }) {
     let pending: number | undefined;
     observer.current = new MutationObserver((muts) => {
       if (applying.current) return;
+      // changes only inside untranslated parts (code, keyboard, this button's spinner) need no work
+      const relevant = muts.some((m) => {
+        const el = m.target instanceof Element ? m.target : m.target.parentElement;
+        return !el?.closest("[data-no-translate]");
+      });
+      if (!relevant) return;
       // React re-rendered a translated node with Kannada again: forget the old mapping
       for (const m of muts) {
         if (m.type === "characterData" && m.target instanceof Text && KANNADA.test(m.target.data)) {

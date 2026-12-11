@@ -29,7 +29,7 @@ function App() {
       <Box bg="blue.600">
         <Question onQuestionChange={handleQuestionChange} exampleId={example ? exId : null} />
       </Box>
-      <Grid templateColumns={{ base: "minmax(0, 1fr)", xl: "minmax(0, 60%) minmax(0, 40%)" }} gap={1}>
+      <Grid templateColumns={{ base: "minmax(0, 1fr)", md: "minmax(0, 60%) minmax(0, 40%)" }} gap={1}>
         <GridItem w="100%" overflowX="auto">
           <KannadaKeyboardIssue key={`kb-${k}`} />
         </GridItem>
